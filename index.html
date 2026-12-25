@@ -1070,15 +1070,15 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
             <div class="must"><dt>What the file must carry</dt><dd>A physician identifier that means one person, with the role stated, such as the operating physician.</dd></div>
           </dl>
         </li>
+        <li class="err">
+          <h4><span aria-hidden="true">5</span>Totals from a file that leaves out small counts</h4>
+          <dl>
+            <div><dt>The error</dt><dd>The study adds up the rows of a public summary file that leaves out every row built from a small count. Medicare's public hospital file, for one, excludes any hospital and diagnosis group pairing with 10 or fewer discharges. Its documentation says such records “are excluded from the Inpatient dataset” to protect patient privacy.<sup><a href="https://data.cms.gov/sites/default/files/2024-06/MUP_INP_RY24_20240523_Methodology_508.pdf" target="_blank" rel="noopener" aria-label="Source 7, opens in a new tab">7</a></sup></dd></div>
+            <div><dt>What it does to the headline number</dt><dd>The total comes out low, by an amount that depends on how many pairings fall under the threshold. A large hospital has small pairings too, for its less common diagnosis groups, so hospital counts and volume rankings can shift as well. A trend in the published total can differ from the trend in care: a pairing that goes from 11 discharges to 10 takes all 11 out of the file.</dd></div>
+            <div class="must"><dt>What the file must carry</dt><dd>Every record. A record-level state file counts each stay, whatever the size of the hospital or the group.</dd></div>
+          </dl>
+        </li>
       </ol>
-      <div class="errs-more">
-        <h4>A further distorting factor: rows left out for small counts</h4>
-        <dl>
-          <div><dt>The error</dt><dd>The study adds up the rows of a public summary file that leaves out every row built from a small count. Medicare's public hospital file, for one, excludes any hospital and diagnosis group pairing with 10 or fewer discharges. Its documentation says such records “are excluded from the Inpatient dataset” to protect patient privacy.<sup><a href="https://data.cms.gov/sites/default/files/2024-06/MUP_INP_RY24_20240523_Methodology_508.pdf" target="_blank" rel="noopener" aria-label="Source 7, opens in a new tab">7</a></sup></dd></div>
-          <div><dt>What it does to the headline number</dt><dd>The total comes out low, by an amount that depends on how many pairings fall under the threshold. A large hospital has small pairings too, for its less common diagnosis groups, so hospital counts and volume rankings can shift as well. A trend in the published total can differ from the trend in care: a pairing that goes from 11 discharges to 10 takes all 11 out of the file.</dd></div>
-          <div class="must"><dt>What the file must carry</dt><dd>Every record. A record-level state file counts each stay, whatever the size of the hospital or the group.</dd></div>
-        </dl>
-      </div>
       <p class="errs-end">Use the <a href="#/find">study finder</a> to see which states show a patient link or a physician identifier.</p>
       <p class="errs-print">Sources: 1 https://pmc.ncbi.nlm.nih.gov/articles/PMC5742631/ · 2 https://doi.org/10.3171/2014.1.JNS131264 · 3 https://pubmed.ncbi.nlm.nih.gov/24176955/ · 4 https://doi.org/10.1001/jamasurg.2014.2071 · 5 https://hcup-us.ahrq.gov/db/nation/nis/nischecklist.jsp · 6 https://hcup-us.ahrq.gov/db/nation/nis/nis_statelevelestimates.jsp · 7 https://hcup-us.ahrq.gov/nisoverview.jsp · 7 https://data.cms.gov/sites/default/files/2024-06/MUP_INP_RY24_20240523_Methodology_508.pdf</p>
     </section>
