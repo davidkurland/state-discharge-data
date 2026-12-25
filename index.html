@@ -13,7 +13,7 @@
 <meta property="og:description" content="We read the public pages for all 50 states and DC and show what a researcher can request from each state&#x27;s hospital discharge data, with the source where we found one.">
 <script>
 (function(){var t=null;try{t=localStorage.getItem('sds-theme')}catch(e){}
-if(!t)t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t!=='dark'&&t!=='light')t='light';
 document.documentElement.setAttribute('data-theme',t)})();
 </script>
 <style>
@@ -939,6 +939,13 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
 .errs-more dt{font-weight:600;margin-top:8px}
 .errs-more dd{margin:2px 0 0}
 
+
+.cite{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;margin:0 0 18px;color:var(--ink)}
+.cite h2{font-size:var(--t3);margin:0 0 6px}
+.cite #cite-text{font-size:var(--t3);line-height:1.5;margin:0 0 10px;max-width:80ch;overflow-wrap:anywhere}
+.cite p{margin:0}
+@media print{.cite button{display:none}}
+
 @media print{@page{@bottom-left{content:"State discharge data scorecard. Unofficial. Read 24 December 2026 to 25 December 2026.";font:8pt sans-serif}@bottom-right{content:counter(page) " / " counter(pages);font:8pt sans-serif}}}
 </style>
 </head>
@@ -1308,6 +1315,11 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
 </main>
 
 <footer class="foot"><div class="wrap">
+  <section class="cite" aria-labelledby="h-cite">
+    <h2 id="h-cite">How to cite</h2>
+    <p id="cite-text">Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://davidkurland.github.io/state-discharge-data/</p>
+    <p><button type="button" class="btn ghost" id="cite-copy">Copy citation</button> <span id="cite-done" class="soft" role="status" aria-live="polite"></span></p>
+  </section>
   <p><b>Unofficial.</b> Read 24 December 2026 to 25 December 2026. No state agency or HCUP reviewed or endorsed this site. Confirm with the agency.</p>
   <p><a href="#/method">Method and limits</a> · <a href="#/method" data-about>About</a> · <a href="summary.csv" download="state_discharge_summary.csv">Download summary (CSV)</a></p>
 </div></footer>
@@ -2174,6 +2186,22 @@ drawBars();
 drawTable();
 drawExample();
 route(true);
+
+// Copy the citation shown in the footer.
+(() => {
+  const b = document.getElementById('cite-copy'), src = document.getElementById('cite-text'), out = document.getElementById('cite-done');
+  if (!b || !src) return;
+  b.onclick = async () => {
+    const text = src.innerText.trim();
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
+      const r = document.createRange(); r.selectNodeContents(src);
+      const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      try { ok = document.execCommand('copy'); } catch (e2) {}
+    }
+    out.textContent = ok ? 'Copied.' : 'Select the text above and copy it.';
+  };
+})();
 
 </script>
 </body>
