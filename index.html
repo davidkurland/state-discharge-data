@@ -942,9 +942,19 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
 
 .cite{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;margin:0 0 18px;color:var(--ink)}
 .cite h2{font-size:var(--t3);margin:0 0 6px}
-.cite #cite-text{font-size:var(--t3);line-height:1.5;margin:0 0 10px;max-width:80ch;overflow-wrap:anywhere}
+.cite .cite-text{font-size:var(--t3);line-height:1.5;margin:0 0 10px;max-width:80ch;overflow-wrap:anywhere}
 .cite p{margin:0}
 @media print{.cite button{display:none}}
+
+
+.herocite{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);max-width:52ch}
+.herocite .hc-k{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0 0 6px}
+.herocite .cite-text{font-size:var(--t2,15px);line-height:1.5;color:var(--soft);margin:0 0 6px;overflow-wrap:anywhere}
+.herocite p{margin:0}
+.linkbtn{background:none;border:0;padding:6px 0;font:inherit;font-size:var(--t2,15px);font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:32px}
+.linkbtn:hover{color:var(--accent)}
+.linkbtn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media print{.herocite button{display:none}}
 
 @media print{@page{@bottom-left{content:"State discharge data scorecard. Unofficial. Read 24 December 2026 to 25 December 2026.";font:8pt sans-serif}@bottom-right{content:counter(page) " / " counter(pages);font:8pt sans-serif}}}
 </style>
@@ -996,6 +1006,11 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
     <div class="actions">
       <a class="btn primary" href="#/find">Find states for your study</a>
       <a class="btn ghost" href="#/states">See all 51</a>
+    </div>
+    <div class="herocite citeblock">
+      <p class="hc-k">How to cite</p>
+      <p class="cite-text">Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://davidkurland.github.io/state-discharge-data/</p>
+      <p><button type="button" class="cite-copy linkbtn">Copy citation</button> <span class="cite-done soft" role="status" aria-live="polite"></span></p>
     </div>
     </div>
     <figure class="heromap" aria-labelledby="map-cap">
@@ -1315,10 +1330,10 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
 </main>
 
 <footer class="foot"><div class="wrap">
-  <section class="cite" aria-labelledby="h-cite">
+  <section class="cite citeblock" aria-labelledby="h-cite">
     <h2 id="h-cite">How to cite</h2>
-    <p id="cite-text">Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://davidkurland.github.io/state-discharge-data/</p>
-    <p><button type="button" class="btn ghost" id="cite-copy">Copy citation</button> <span id="cite-done" class="soft" role="status" aria-live="polite"></span></p>
+    <p class="cite-text">Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://davidkurland.github.io/state-discharge-data/</p>
+    <p><button type="button" class="btn ghost cite-copy">Copy citation</button> <span class="cite-done soft" role="status" aria-live="polite"></span></p>
   </section>
   <p><b>Unofficial.</b> Read 24 December 2026 to 25 December 2026. No state agency or HCUP reviewed or endorsed this site. Confirm with the agency.</p>
   <p><a href="#/method">Method and limits</a> · <a href="#/method" data-about>About</a> · <a href="summary.csv" download="state_discharge_summary.csv">Download summary (CSV)</a></p>
@@ -2187,9 +2202,9 @@ drawTable();
 drawExample();
 route(true);
 
-// Copy the citation shown in the footer.
-(() => {
-  const b = document.getElementById('cite-copy'), src = document.getElementById('cite-text'), out = document.getElementById('cite-done');
+// Copy a citation: one handler for each block (home hero and footer).
+document.querySelectorAll('.citeblock').forEach(blk => {
+  const b = blk.querySelector('.cite-copy'), src = blk.querySelector('.cite-text'), out = blk.querySelector('.cite-done');
   if (!b || !src) return;
   b.onclick = async () => {
     const text = src.innerText.trim();
@@ -2199,9 +2214,9 @@ route(true);
       const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
       try { ok = document.execCommand('copy'); } catch (e2) {}
     }
-    out.textContent = ok ? 'Copied.' : 'Select the text above and copy it.';
+    out.textContent = ok ? 'Copied.' : 'Select the text and copy it.';
   };
-})();
+});
 
 </script>
 </body>
