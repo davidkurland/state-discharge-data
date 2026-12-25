@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://gc.zgo.at; connect-src https://davidkurland.goatcounter.com/count; img-src data:">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='6' height='6' fill='%2322509a'/%3E%3Crect x='9' y='1' width='6' height='6' fill='%233f86c4'/%3E%3Crect x='1' y='9' width='6' height='6' fill='%23bf560f'/%3E%3Crect x='9.5' y='9.5' width='5' height='5' fill='none' stroke='%23666' stroke-dasharray='2 1'/%3E%3C/svg%3E">
+<meta name="google-site-verification" content="XD9We3vVPHHwya2PtQBCAqVONtBCaPnetZ2N4NebGRM">
 <title>State hospital discharge data for researchers: access, identifiers and linkage in all 50 states and DC</title>
 <link rel="canonical" href="https://davidkurland.github.io/state-discharge-data/">
 <meta property="og:type" content="website">
@@ -1330,7 +1331,8 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
     <p><b>Corrections.</b> If a fact is wrong or out of date, <a href="https://github.com/davidkurland/state-discharge-data/issues/new" target="_blank" rel="noopener noreferrer">send us the source ↗</a>. GitHub issues are public. We open and check each source before the site changes.</p>
     <p><b>How to cite.</b> Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://davidkurland.github.io/state-discharge-data/</p>
 
-    
+    <h2 id="privacy">Privacy</h2>
+    <p>We count page views and a few clicks with <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">GoatCounter</a>, without cookies. GoatCounter says it does not store IP addresses, the full browser header or a tracker ID. It keeps totals by page, linking site, browser, system, screen width, language and location. To count a repeat visit once, it holds the IP address and browser header in memory for up to 8 hours. We send no search text and nothing a visitor types. We do not count visitors who set Do Not Track or Global Privacy Control.</p>
     <h2>Keyboard</h2>
     <p><kbd>/</kbd> searches from any page. Arrow keys move across the map. On a state page, <kbd>&larr;</kbd> and <kbd>&rarr;</kbd> go to the previous and next state.</p>
   </article>
@@ -2230,6 +2232,62 @@ document.querySelectorAll('.citeblock').forEach(blk => {
   };
 });
 
+</script>
+<script>
+/* Visit counts. For a visitor who set Do Not Track or Global Privacy Control nothing loads and nothing is sent. */
+const count = (() => {
+  if (navigator.globalPrivacyControl === true || [navigator.doNotTrack, window.doNotTrack].some(v => v === '1' || v === 'yes')) return () => {};
+  const waiting = [];
+  let ready = false, from = '';
+  /* The linking site's address only, never the page or the search behind it. */
+  try { const u = new URL(document.referrer); if (u.origin !== location.origin) from = u.origin; } catch (e) { /* no referrer */ }
+  const send = v => { try { window.goatcounter.count(v); } catch (e) { /* storage is blocked */ } };
+  window.goatcounter = {no_onload:true, no_events:true};
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = 'https://davidkurland.goatcounter.com/count';
+  s.onload = () => {
+    const all = window.goatcounter.get_data;
+    window.goatcounter.get_data = v => { const d = all(v); delete d.q; return d; };   // the address's query string is not sent
+    ready = true;
+    waiting.splice(0).forEach(send);
+  };
+  document.head.append(s);
+  return (path, event = false, title = path) => {
+    const v = {path, title, event, referrer:event ? '' : from};
+    if (!event) from = '';
+    ready ? send(v) : waiting.push(v);
+  };
+})();
+</script>
+<script>
+/* The interactive page: one view per route, and four kinds of click. Search text and typed text are never read here. */
+{
+  let last = null;
+  const view = () => {
+    const [a = '', b = ''] = location.hash.slice(1).split('?')[0].split('/').filter(Boolean);
+    const code = b.toUpperCase(), s = a === 'state' && BY[code];
+    const path = s ? '/state/' + code : ['find', 'states', 'compare', 'method'].includes(a) ? '/' + a : '/';
+    if (path !== last) count(path, false, s ? s.name : path);
+    last = path;
+  };
+  view();
+  window.addEventListener('hashchange', view);
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]');
+    if (!a) return;
+    if (a.getAttribute('href') === 'summary.csv') count('download-summary', true);
+    else if (D.issues && a.href.startsWith(D.issues)) {
+      /* The link's own title holds "State: field". */
+      const [name, label] = (new URL(a.href).searchParams.get('title') || '').split(': ');
+      const s = D.states.find(x => x.name === name);
+      count('send-source-' + (s ? s.code : 'site') + '-' + (KEYS.find(k => LABEL[k] === label) || 'page'), true);
+    }
+  });
+  document.querySelectorAll('.cite-done').forEach(el => new MutationObserver(() => { if (el.textContent === 'Copied.') count('citation-copied', true); }).observe(el, {childList:true}));
+  $('panel').addEventListener('change', e => { if (e.target.type === 'checkbox') count('finder-tick-' + (e.target.name === 'need' ? e.target.value : e.target.id.replace('opt-', '')), true); });
+}
 </script>
 </body>
 </html>

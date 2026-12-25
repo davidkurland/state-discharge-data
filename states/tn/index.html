@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; script-src 'sha256-zNTKB9rXUF51q4YYuEjP/mfvCWszr5AdF34QBCxSIZ4=' https://gc.zgo.at; connect-src https://davidkurland.goatcounter.com/count">
 <meta name="referrer" content="no-referrer">
 <title>Tennessee hospital discharge data for researchers: access, cost and identifiers</title>
 <meta name="description" content="Tennessee: Hospital Discharge Data System (HDDS). Physician identifier: Partly, unconfirmed. Patient linkage: Unknown. Academic access: Partly, unconfirmed. Cost, one year: $1,200 per year (rule). Unofficial summary of public pages, with sources.">
@@ -94,6 +94,33 @@ footer h2{font-size:20px;margin-top:.4em}
 <p><b>Unofficial.</b> Read 24 December 2026 to 25 December 2026. No state agency or HCUP reviewed or endorsed this site. Confirm with the agency.</p>
 <p><a href="../../method/#about">About</a> · <a href="../../summary.csv">Summary (CSV)</a> · <a href="../../states.json">All facts (JSON)</a> · <a href="../../llms.txt">llms.txt</a></p>
 </div></footer>
+<script>/* Visit counts. For a visitor who set Do Not Track or Global Privacy Control nothing loads and nothing is sent. */
+const count = (() => {
+  if (navigator.globalPrivacyControl === true || [navigator.doNotTrack, window.doNotTrack].some(v => v === '1' || v === 'yes')) return () => {};
+  const waiting = [];
+  let ready = false, from = '';
+  /* The linking site's address only, never the page or the search behind it. */
+  try { const u = new URL(document.referrer); if (u.origin !== location.origin) from = u.origin; } catch (e) { /* no referrer */ }
+  const send = v => { try { window.goatcounter.count(v); } catch (e) { /* storage is blocked */ } };
+  window.goatcounter = {no_onload:true, no_events:true};
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = 'https://davidkurland.goatcounter.com/count';
+  s.onload = () => {
+    const all = window.goatcounter.get_data;
+    window.goatcounter.get_data = v => { const d = all(v); delete d.q; return d; };   // the address's query string is not sent
+    ready = true;
+    waiting.splice(0).forEach(send);
+  };
+  document.head.append(s);
+  return (path, event = false, title = path) => {
+    const v = {path, title, event, referrer:event ? '' : from};
+    if (!event) from = '';
+    ready ? send(v) : waiting.push(v);
+  };
+})();
 
+count("/states/tn/");</script>
 </body>
 </html>
