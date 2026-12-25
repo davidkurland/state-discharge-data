@@ -1,0 +1,84 @@
+# State discharge data scorecard
+
+> We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.
+
+Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 25 December 2026. Version 1.0, built 2026-12-25.
+
+The marks describe only a file requested from the state or its appointed organization, never the HCUP copy.
+
+- **Physician identifier.** Yes: an official document about the researcher file shows a field that identifies an individual physician, in any role, and a researcher can get it, with or without an extra approval. Partly: hospitals report the field and release is not confirmed, a document says the field is withheld or rarely given, sources conflict, or the kind of identifier is not stated. No: an official document about the researcher file shows the field absent. Terms that bar naming physicians do not lower this mark. We show the operating physician as a separate fact.
+- **Patient linkage.** Yes: a key can link one patient's visits across hospitals, with or without an extra approval. Partly: the key works inside one hospital or a short window, or release is not confirmed. A record number that each hospital assigns, as the only patient key, is Partly. No: an official document about the researcher file shows no key. The mark rates whether one patient can be followed across hospitals over time. A state marked Partly may still serve a short-window readmission study: Virginia's page says how. Each state page also shows, as a separate fact, what the file gives for the dates between stays.
+- **Academic access.** Yes: academic researchers can apply or buy, with or without an extra approval. Partly: conditions narrow who qualifies, or terms are not confirmed. No: record files are closed to outside academics.
+- **Unknown** means the pages checked do not settle the question. Unknown does not mean no.
+- **Two kinds of Partly.** "Partly, limited" means the file or field is released with a stated limit. "Partly, unconfirmed" means it is collected or reported and release to researchers is not confirmed, the access terms are not confirmed, or sources conflict.
+
+8 of 51 show all three marks as Yes: Maine, Maryland, Massachusetts, New York, Pennsylvania, South Carolina, Texas, Washington.
+
+Cite as: Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://davidkurland.github.io/state-discharge-data/
+
+## Site
+
+- [All 51](https://davidkurland.github.io/state-discharge-data/states/): one table of marks, cost and turnaround
+- [Method](https://davidkurland.github.io/state-discharge-data/method/): mark definitions, limits, About, how to cite
+- [Errors](https://davidkurland.github.io/state-discharge-data/errors/): 5 errors we see in published work, with sources
+- [Interactive site](https://davidkurland.github.io/state-discharge-data/): map, study finder and comparison (needs JavaScript)
+
+## Data
+
+- [states.json](https://davidkurland.github.io/state-discharge-data/states.json): every state's marks, reasons and fields with source, quote and date
+- [summary.csv](https://davidkurland.github.io/state-discharge-data/summary.csv): one row per state
+- [llms-full.txt](https://davidkurland.github.io/state-discharge-data/llms-full.txt): every state's facts as markdown
+
+## States
+
+- [Alabama](https://davidkurland.github.io/state-discharge-data/states/al/): Physician identifier: Partly, unconfirmed; Patient linkage: Unknown; Academic access: Yes
+- [Alaska](https://davidkurland.github.io/state-discharge-data/states/ak/): Physician identifier: No; Patient linkage: Yes; Academic access: Yes
+- [Arizona](https://davidkurland.github.io/state-discharge-data/states/az/): Physician identifier: Partly, unconfirmed; Patient linkage: Partly, unconfirmed; Academic access: Yes
+- [Arkansas](https://davidkurland.github.io/state-discharge-data/states/ar/): Physician identifier: No; Patient linkage: No; Academic access: Yes
+- [California](https://davidkurland.github.io/state-discharge-data/states/ca/): Physician identifier: No; Patient linkage: Yes; Academic access: Yes
+- [Colorado](https://davidkurland.github.io/state-discharge-data/states/co/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: Partly, unconfirmed
+- [Connecticut](https://davidkurland.github.io/state-discharge-data/states/ct/): Physician identifier: Partly, unconfirmed; Patient linkage: Partly, unconfirmed; Academic access: Yes
+- [Delaware](https://davidkurland.github.io/state-discharge-data/states/de/): Physician identifier: Unknown; Patient linkage: Partly, unconfirmed; Academic access: Partly, unconfirmed
+- [District of Columbia](https://davidkurland.github.io/state-discharge-data/states/dc/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: No
+- [Florida](https://davidkurland.github.io/state-discharge-data/states/fl/): Physician identifier: Yes; Patient linkage: Partly, unconfirmed; Academic access: Yes
+- [Georgia](https://davidkurland.github.io/state-discharge-data/states/ga/): Physician identifier: Partly, unconfirmed; Patient linkage: Partly, unconfirmed; Academic access: Partly, unconfirmed
+- [Hawaii](https://davidkurland.github.io/state-discharge-data/states/hi/): Physician identifier: Unknown; Patient linkage: Partly, unconfirmed; Academic access: Partly, unconfirmed
+- [Idaho](https://davidkurland.github.io/state-discharge-data/states/id/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: Unknown
+- [Illinois](https://davidkurland.github.io/state-discharge-data/states/il/): Physician identifier: No; Patient linkage: Partly, unconfirmed; Academic access: Yes
+- [Indiana](https://davidkurland.github.io/state-discharge-data/states/in/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: Partly, unconfirmed
+- [Iowa](https://davidkurland.github.io/state-discharge-data/states/ia/): Physician identifier: Partly, unconfirmed; Patient linkage: Partly, unconfirmed; Academic access: Partly, unconfirmed
+- [Kansas](https://davidkurland.github.io/state-discharge-data/states/ks/): Physician identifier: Partly, limited; Patient linkage: No; Academic access: Partly, unconfirmed
+- [Kentucky](https://davidkurland.github.io/state-discharge-data/states/ky/): Physician identifier: Partly, unconfirmed; Patient linkage: No; Academic access: Yes
+- [Louisiana](https://davidkurland.github.io/state-discharge-data/states/la/): Physician identifier: Partly, unconfirmed; Patient linkage: Yes; Academic access: Partly, unconfirmed
+- [Maine](https://davidkurland.github.io/state-discharge-data/states/me/): Physician identifier: Yes; Patient linkage: Yes; Academic access: Yes
+- [Maryland](https://davidkurland.github.io/state-discharge-data/states/md/): Physician identifier: Yes; Patient linkage: Yes; Academic access: Yes
+- [Massachusetts](https://davidkurland.github.io/state-discharge-data/states/ma/): Physician identifier: Yes; Patient linkage: Yes; Academic access: Yes
+- [Michigan](https://davidkurland.github.io/state-discharge-data/states/mi/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: Partly, unconfirmed
+- [Minnesota](https://davidkurland.github.io/state-discharge-data/states/mn/): Physician identifier: Unknown; Patient linkage: Partly, unconfirmed; Academic access: Partly, unconfirmed
+- [Mississippi](https://davidkurland.github.io/state-discharge-data/states/ms/): Physician identifier: Unknown; Patient linkage: Partly, unconfirmed; Academic access: Yes
+- [Missouri](https://davidkurland.github.io/state-discharge-data/states/mo/): Physician identifier: Partly, limited; Patient linkage: Partly, unconfirmed; Academic access: Partly, limited
+- [Montana](https://davidkurland.github.io/state-discharge-data/states/mt/): Physician identifier: Partly, unconfirmed; Patient linkage: No; Academic access: Partly, unconfirmed
+- [Nebraska](https://davidkurland.github.io/state-discharge-data/states/ne/): Physician identifier: Unknown; Patient linkage: Partly, unconfirmed; Academic access: Partly, unconfirmed
+- [Nevada](https://davidkurland.github.io/state-discharge-data/states/nv/): Physician identifier: Partly, unconfirmed; Patient linkage: Partly, unconfirmed; Academic access: Yes
+- [New Hampshire](https://davidkurland.github.io/state-discharge-data/states/nh/): Physician identifier: Yes; Patient linkage: Partly, limited; Academic access: Yes
+- [New Jersey](https://davidkurland.github.io/state-discharge-data/states/nj/): Physician identifier: Partly, unconfirmed; Patient linkage: Yes; Academic access: Yes
+- [New Mexico](https://davidkurland.github.io/state-discharge-data/states/nm/): Physician identifier: Partly, unconfirmed; Patient linkage: Partly, unconfirmed; Academic access: Partly, unconfirmed
+- [New York](https://davidkurland.github.io/state-discharge-data/states/ny/): Physician identifier: Yes; Patient linkage: Yes; Academic access: Yes
+- [North Carolina](https://davidkurland.github.io/state-discharge-data/states/nc/): Physician identifier: Partly, unconfirmed; Patient linkage: Unknown; Academic access: Partly, unconfirmed
+- [North Dakota](https://davidkurland.github.io/state-discharge-data/states/nd/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: Unknown
+- [Ohio](https://davidkurland.github.io/state-discharge-data/states/oh/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: No
+- [Oklahoma](https://davidkurland.github.io/state-discharge-data/states/ok/): Physician identifier: No; Patient linkage: No; Academic access: Yes
+- [Oregon](https://davidkurland.github.io/state-discharge-data/states/or/): Physician identifier: Unknown; Patient linkage: Partly, unconfirmed; Academic access: Yes
+- [Pennsylvania](https://davidkurland.github.io/state-discharge-data/states/pa/): Physician identifier: Yes; Patient linkage: Yes; Academic access: Yes
+- [Rhode Island](https://davidkurland.github.io/state-discharge-data/states/ri/): Physician identifier: Yes; Patient linkage: Partly, limited; Academic access: Yes
+- [South Carolina](https://davidkurland.github.io/state-discharge-data/states/sc/): Physician identifier: Yes; Patient linkage: Yes; Academic access: Yes
+- [South Dakota](https://davidkurland.github.io/state-discharge-data/states/sd/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: Unknown
+- [Tennessee](https://davidkurland.github.io/state-discharge-data/states/tn/): Physician identifier: Partly, unconfirmed; Patient linkage: Unknown; Academic access: Partly, unconfirmed
+- [Texas](https://davidkurland.github.io/state-discharge-data/states/tx/): Physician identifier: Yes; Patient linkage: Yes; Academic access: Yes
+- [Utah](https://davidkurland.github.io/state-discharge-data/states/ut/): Physician identifier: Partly, unconfirmed; Patient linkage: Partly, unconfirmed; Academic access: Yes
+- [Vermont](https://davidkurland.github.io/state-discharge-data/states/vt/): Physician identifier: Partly, unconfirmed; Patient linkage: No; Academic access: Yes
+- [Virginia](https://davidkurland.github.io/state-discharge-data/states/va/): Physician identifier: Yes; Patient linkage: Partly, limited; Academic access: Yes
+- [Washington](https://davidkurland.github.io/state-discharge-data/states/wa/): Physician identifier: Yes; Patient linkage: Yes; Academic access: Yes
+- [West Virginia](https://davidkurland.github.io/state-discharge-data/states/wv/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: Yes
+- [Wisconsin](https://davidkurland.github.io/state-discharge-data/states/wi/): Physician identifier: Yes; Patient linkage: No; Academic access: Yes
+- [Wyoming](https://davidkurland.github.io/state-discharge-data/states/wy/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: Unknown
