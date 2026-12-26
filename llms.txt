@@ -2,7 +2,7 @@
 
 > We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.
 
-Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 25 December 2026. Version 1.0, built 2026-12-25.
+Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 25 December 2026. Version 1.0, built 2026-12-26.
 
 The marks describe only a file requested from the state or its appointed organization, never the HCUP copy.
 
@@ -20,6 +20,7 @@ Cite as: Kurland DB. State hospital discharge data for researchers: what each st
 
 - [All 51](https://davidkurland.github.io/state-discharge-data/states/): one table of marks, cost and turnaround
 - [Method](https://davidkurland.github.io/state-discharge-data/method/): mark definitions, limits, About, how to cite
+- Licence: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Non-commercial reuse with credit; quoted agency passages remain their owners'.
 - [Errors](https://davidkurland.github.io/state-discharge-data/errors/): 5 errors we see in published work, with sources
 - [Interactive site](https://davidkurland.github.io/state-discharge-data/): map, study finder and comparison (needs JavaScript)
 

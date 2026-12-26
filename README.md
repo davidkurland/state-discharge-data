@@ -15,4 +15,8 @@ Open an issue with a link to a public document, or the office's written reply pa
 - `index.html`: the whole site in one page.
 - `summary.csv`: one row per state.
 
+## Licence
+
+CC BY-NC 4.0: non-commercial reuse with credit. Passages quoted from state and federal documents remain their owners'. For commercial use, ask the author first. See `LICENSE`.
+
 Version 1.0, December 2026. David B. Kurland, MD, PhD.
