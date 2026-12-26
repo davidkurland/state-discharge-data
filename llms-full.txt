@@ -292,8 +292,8 @@ Arizona Hospital Discharge Data. Arizona Department of Health Services (ADHS). S
 - Cost, one year: Not published
 - Turnaround: Reply aimed within 10 business days
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 1990-2025. 2023 file: physician number listed, revisit link not listed.
-- Ask the office (physician identifier): Does the Limited Data Set include the operating provider NPI, and is a data dictionary available? Office: Arizona Department of Health Services, Hospital Discharge Data program. Contact: 602-542-1025. Page: https://data.azdhs.gov/data-assets/submit-request
-- Ask the office (patient linkage): Can a Limited Data Set, or a file approved by a review board, include a key that links one patient across hospitals and years? Office: Arizona Department of Health Services, Hospital Discharge Data program. Contact: 602-542-1025. Page: https://data.azdhs.gov/data-assets/submit-request
+- Ask the office (physician identifier): Does the Limited Data Set include the operating provider NPI, and is a data dictionary available? Office: Arizona Department of Health Services, Hospital Discharge Data program. Contact: 602-542-1025; dataportal@azdhs.gov. Page: https://data.azdhs.gov/data-assets/submit-request
+- Ask the office (patient linkage): Can a Limited Data Set, or a file approved by a review board, include a key that links one patient across hospitals and years? Office: Arizona Department of Health Services, Hospital Discharge Data program. Contact: 602-542-1025; dataportal@azdhs.gov. Page: https://data.azdhs.gov/data-assets/submit-request
 
 ### Arizona: Access route
 
@@ -1092,8 +1092,8 @@ No DC Health research release program found; DC files sold through HCUP (partner
 - Cost, one year: Not published
 - Turnaround: Not published
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2013-2024. 2023 file: physician number listed, revisit link not listed.
-- Ask the office (physician identifier): Does the inpatient discharge file available to researchers carry the operating physician NPI? Office: District of Columbia Hospital Association, data line. Contact: 202-682-1581. Page: https://dcha.org/data-publications/
-- Ask the office (patient linkage): Does the sequence number in the inpatient file follow one patient across visits, and can researchers receive it? Office: District of Columbia Hospital Association, data line. Contact: 202-682-1581. Page: https://dcha.org/data-publications/
+- Ask the office (physician identifier): Does the inpatient discharge file available to researchers carry the operating physician NPI? Office: District of Columbia Hospital Association, data line. Contact: 202-682-1581; info@dcha.org. Page: https://dcha.org/data-publications/
+- Ask the office (patient linkage): Does the sequence number in the inpatient file follow one patient across visits, and can researchers receive it? Office: District of Columbia Hospital Association, data line. Contact: 202-682-1581; info@dcha.org. Page: https://dcha.org/data-publications/
 
 ### District of Columbia: Access route
 
@@ -1217,7 +1217,7 @@ Florida hospital inpatient, ambulatory and emergency department patient data (Li
 - Cost, one year: $100 per year (2007 list)
 - Turnaround: Under 5 days after payment
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 1990-2024. 2023 file: physician number listed, revisit link listed.
-- Ask the office (patient linkage): Can a researcher receive the research linkage number that state rule provides for, and does it follow a patient across hospitals and years? Office: Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency. Page: https://fhfstore.blob.core.windows.net/documents/researchers/OrderData/documents/Data_Catalog%20202rv726.pdf
+- Ask the office (patient linkage): Can a researcher receive the research linkage number that state rule provides for, and does it follow a patient across hospitals and years? Office: Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency. Contact: contactus@ahca.myflorida.com. Page: https://fhfstore.blob.core.windows.net/documents/researchers/OrderData/documents/Data_Catalog%20202rv726.pdf
 
 ### Florida: Access route
 
@@ -1351,9 +1351,9 @@ Georgia Discharge Data System (GDDS), run by GHA for state-mandated reporting. G
 - Cost, one year: Not published
 - Turnaround: Not published
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2010-2024. 2023 file: physician number listed, revisit link listed. HCUP says Georgia data are not available to for-profit entities or students, and the Georgia Hospital Association must approve a release.
-- Ask the office (physician identifier): Does the Hospital Marketshare Database carry the operating physician number, and can a researcher receive it? Office: Georgia Department of Community Health, Office of Health Planning. Contact: 404-656-0409. Page: https://dch.georgia.gov/node/7671
-- Ask the office (patient linkage): Can a researcher receive the longitudinal patient code that links stays in the discharge data? Office: Georgia Department of Community Health, Office of Health Planning. Contact: 404-656-0409. Page: https://dch.georgia.gov/node/7671
-- Ask the office (academic access): Can a university researcher sign a data agreement for record-level discharge data, and what are the fee and delivery time? Office: Georgia Department of Community Health, Office of Health Planning. Contact: 404-656-0409. Page: https://dch.georgia.gov/node/7671
+- Ask the office (physician identifier): Does the Hospital Marketshare Database carry the operating physician number, and can a researcher receive it? Office: Georgia Department of Community Health, Office of Health Planning. Contact: 404-656-0409; HealthPlanningInfo@dch.ga.gov. Page: https://dch.georgia.gov/node/7671
+- Ask the office (patient linkage): Can a researcher receive the longitudinal patient code that links stays in the discharge data? Office: Georgia Department of Community Health, Office of Health Planning. Contact: 404-656-0409; HealthPlanningInfo@dch.ga.gov. Page: https://dch.georgia.gov/node/7671
+- Ask the office (academic access): Can a university researcher sign a data agreement for record-level discharge data, and what are the fee and delivery time? Office: Georgia Department of Community Health, Office of Health Planning. Contact: 404-656-0409; HealthPlanningInfo@dch.ga.gov. Page: https://dch.georgia.gov/node/7671
 
 ### Georgia: Access route
 
@@ -1603,9 +1603,9 @@ None found (no statewide hospital discharge data program located). None identifi
 - Cost, one year: Not stated
 - Turnaround: Not stated
 - HCUP version (federal copy): Not sold through the HCUP Central Distributor.
-- Ask the office (physician identifier): If the association holds inpatient discharge records, do they carry an operating physician identifier that researchers can receive? Office: Idaho Hospital Association. Page: https://teamiha.org
-- Ask the office (patient linkage): If the association holds inpatient discharge records, do they carry a patient key that links visits? Office: Idaho Hospital Association. Page: https://teamiha.org
-- Ask the office (academic access): Does Idaho hold a statewide hospital discharge file, and can an academic researcher from another state request record-level data? Office: Idaho Department of Health and Welfare. Page: https://healthandwelfare.idaho.gov/about-dhw/reports-and-statistics
+- Ask the office (physician identifier): If the association holds inpatient discharge records, do they carry an operating physician identifier that researchers can receive? Office: Idaho Hospital Association. Contact: info@teamiha.org. Page: https://teamiha.org
+- Ask the office (patient linkage): If the association holds inpatient discharge records, do they carry a patient key that links visits? Office: Idaho Hospital Association. Contact: info@teamiha.org. Page: https://teamiha.org
+- Ask the office (academic access): Does Idaho hold a statewide hospital discharge file, and can an academic researcher from another state request record-level data? Office: Idaho Department of Health and Welfare. Contact: info@teamiha.org. Page: https://healthandwelfare.idaho.gov/about-dhw/reports-and-statistics
 
 ### Idaho: Access route
 
@@ -2378,8 +2378,8 @@ Louisiana Hospital Inpatient Discharge Database (LAHIDD). Louisiana Department o
 - Cost, one year: Not published
 - Turnaround: Not published
 - HCUP version (federal copy): Not sold through the HCUP Central Distributor.
-- Ask the office (physician identifier): Does the external file identify the operating physician on each procedure, and are the Medicaid and Medicare provider numbers the physician's or the hospital's? Office: Louisiana Department of Health. Page: https://www.ldh.la.gov/page/lahidd
-- Ask the office (academic access): Can a university researcher based in another state request record-level discharge data, and what approval is required? Office: Louisiana Department of Health. Page: https://www.ldh.la.gov/page/lahidd
+- Ask the office (physician identifier): Does the external file identify the operating physician on each procedure, and are the Medicaid and Medicare provider numbers the physician's or the hospital's? Office: Louisiana Department of Health. Contact: healthinformatics@la.gov. Page: https://www.ldh.la.gov/page/lahidd
+- Ask the office (academic access): Can a university researcher based in another state request record-level discharge data, and what approval is required? Office: Louisiana Department of Health. Contact: healthinformatics@la.gov. Page: https://www.ldh.la.gov/page/lahidd
 
 ### Louisiana: Access route
 
@@ -3034,9 +3034,9 @@ Minnesota Hospital Discharge Data (MNHDD). Minnesota Hospital Association (MHA),
 - Cost, one year: Not determined
 - Turnaround: Not determined
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2010-2025. 2023 file: physician number not listed, revisit link not listed.
-- Ask the office (physician identifier): Does the discharge file for academic researchers carry an operating physician NPI or a masked number? Office: Minnesota Hospital Association, data office. Page: https://www.mnhospitals.org/data-reporting/
-- Ask the office (patient linkage): Can researchers receive birthdate or an encrypted key to link one patient across hospitals? Office: Minnesota Hospital Association, data office. Page: https://www.mnhospitals.org/data-reporting/
-- Ask the office (academic access): Can an academic researcher from another state license record-level inpatient data, and what are the price and terms? Office: Minnesota Hospital Association, data office. Page: https://www.mnhospitals.org/data-reporting/
+- Ask the office (physician identifier): Does the discharge file for academic researchers carry an operating physician NPI or a masked number? Office: Minnesota Hospital Association, data office. Contact: info@mnhospitals.org. Page: https://www.mnhospitals.org/data-reporting/
+- Ask the office (patient linkage): Can researchers receive birthdate or an encrypted key to link one patient across hospitals? Office: Minnesota Hospital Association, data office. Contact: info@mnhospitals.org. Page: https://www.mnhospitals.org/data-reporting/
+- Ask the office (academic access): Can an academic researcher from another state license record-level inpatient data, and what are the price and terms? Office: Minnesota Hospital Association, data office. Contact: info@mnhospitals.org. Page: https://www.mnhospitals.org/data-reporting/
 
 ### Minnesota: Access route
 
@@ -3431,7 +3431,7 @@ Montana Hospital Discharge Data System (MHDDS). Montana DPHHS, Public Health and
 - Cost, one year: Not published
 - Turnaround: Not stated
 - HCUP version (federal copy): Not sold through the HCUP Central Distributor.
-- Ask the office (physician identifier): Can a licensed research file carry the operating clinician NPI or a masked number? Office: Montana Hospital Association, data and information services. Page: https://mtha.org/about-mha/our-services/data-information-services/
+- Ask the office (physician identifier): Can a licensed research file carry the operating clinician NPI or a masked number? Office: Montana Hospital Association, data and information services. Contact: syndromic@mt.gov. Page: https://mtha.org/about-mha/our-services/data-information-services/
 - Ask the office (academic access): Can a university researcher from another state receive raw discharge data under a data use agreement, or is access limited to public health staff? Office: Montana Department of Public Health and Human Services, hospital systems epidemiology. Contact: syndromic@mt.gov. Page: https://dphhs.mt.gov/publichealth/epidemiology/oess-mhdds
 
 ### Montana: Access route
@@ -4344,9 +4344,9 @@ NC Hospital Discharge Data (research access through UNC Sheps Center). NC DHHS D
 - Cost, one year: $600 per year for funded UNC projects; outside rate not stated
 - Turnaround: About 3-6 weeks
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2000-2024. 2023 file: physician number not listed, revisit link not listed.
-- Ask the office (physician identifier): Can a researcher request an operating or attending physician field beyond the standard research file? Office: UNC Cecil G. Sheps Center. Page: https://www.shepscenter.unc.edu/wp-content/uploads/2024/02/NCDischarge_Internal-DUA_2024.pdf
-- Ask the office (patient linkage): Can a researcher request a masked patient key that links visits across hospitals and years? Office: UNC Cecil G. Sheps Center. Page: https://www.shepscenter.unc.edu/wp-content/uploads/2024/02/NCDischarge_Internal-DUA_2024.pdf
-- Ask the office (academic access): Can a university researcher based in another state request record-level discharge data, and what approval is required? Office: UNC Cecil G. Sheps Center. Page: https://www.shepscenter.unc.edu/wp-content/uploads/2024/02/NCDischarge_Internal-DUA_2024.pdf
+- Ask the office (physician identifier): Can a researcher request an operating or attending physician field beyond the standard research file? Office: UNC Cecil G. Sheps Center. Contact: ccqi@schsr.unc.edu. Page: https://www.shepscenter.unc.edu/wp-content/uploads/2024/02/NCDischarge_Internal-DUA_2024.pdf
+- Ask the office (patient linkage): Can a researcher request a masked patient key that links visits across hospitals and years? Office: UNC Cecil G. Sheps Center. Contact: ccqi@schsr.unc.edu. Page: https://www.shepscenter.unc.edu/wp-content/uploads/2024/02/NCDischarge_Internal-DUA_2024.pdf
+- Ask the office (academic access): Can a university researcher based in another state request record-level discharge data, and what approval is required? Office: UNC Cecil G. Sheps Center. Contact: ccqi@schsr.unc.edu. Page: https://www.shepscenter.unc.edu/wp-content/uploads/2024/02/NCDischarge_Internal-DUA_2024.pdf
 
 ### North Carolina: Access route
 
@@ -4476,9 +4476,9 @@ No state discharge database or researcher release program found. North Dakota De
 - Cost, one year: Not stated
 - Turnaround: Not stated
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2018-2025. 2023 file: physician number listed, revisit link not listed.
-- Ask the office (physician identifier): Do North Dakota discharge records held by the association carry the operating physician NPI, and can researchers receive it? Office: Minnesota Hospital Association, data office. Page: https://www.mnhospitals.org/data-reporting
-- Ask the office (patient linkage): Do North Dakota discharge records held by the association carry a patient number that links visits? Office: Minnesota Hospital Association, data office. Page: https://www.mnhospitals.org/data-reporting
-- Ask the office (academic access): Does the department receive hospital discharge data, and can an outside researcher request record-level files? Office: North Dakota Health and Human Services. Page: https://www.hhs.nd.gov/health/injury-data
+- Ask the office (physician identifier): Do North Dakota discharge records held by the association carry the operating physician NPI, and can researchers receive it? Office: Minnesota Hospital Association, data office. Contact: info@mnhospitals.org. Page: https://www.mnhospitals.org/data-reporting
+- Ask the office (patient linkage): Do North Dakota discharge records held by the association carry a patient number that links visits? Office: Minnesota Hospital Association, data office. Contact: info@mnhospitals.org. Page: https://www.mnhospitals.org/data-reporting
+- Ask the office (academic access): Does the department receive hospital discharge data, and can an outside researcher request record-level files? Office: North Dakota Health and Human Services. Contact: info@mnhospitals.org. Page: https://www.hhs.nd.gov/health/injury-data
 
 ### North Dakota: Access route
 
@@ -5376,8 +5376,8 @@ SDAHO Statewide Inpatient and Outpatient Databases (no public research data prog
 - Cost, one year: Not published
 - Turnaround: Not published
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2007-2024. 2023 file: physician number listed, revisit link not listed.
-- Ask the office (physician identifier): Do the statewide inpatient records carry an operating physician identifier that researchers can receive? Office: South Dakota Association of Healthcare Organizations, inpatient and outpatient data. Page: https://sdaho.org/data/
-- Ask the office (patient linkage): Do the statewide inpatient records carry a patient key across visits? Office: South Dakota Association of Healthcare Organizations, inpatient and outpatient data. Page: https://sdaho.org/data/
+- Ask the office (physician identifier): Do the statewide inpatient records carry an operating physician identifier that researchers can receive? Office: South Dakota Association of Healthcare Organizations, inpatient and outpatient data. Contact: DOHDataRequest@state.sd.us. Page: https://sdaho.org/data/
+- Ask the office (patient linkage): Do the statewide inpatient records carry a patient key across visits? Office: South Dakota Association of Healthcare Organizations, inpatient and outpatient data. Contact: DOHDataRequest@state.sd.us. Page: https://sdaho.org/data/
 - Ask the office (academic access): Does the department release record-level hospital discharge data to researchers, or must requests go to the hospital association? Office: South Dakota Department of Health, Office of Health Statistics. Contact: 605-773-3361; DOHDataRequest@state.sd.us. Page: https://doh.sd.gov/health-data-reports/office-of-health-statistics/
 
 ### South Dakota: Access route
@@ -5500,8 +5500,8 @@ Hospital Discharge Data System (HDDS). Tennessee Department of Health. State pag
 - Cost, one year: $1,200 per year (rule)
 - Turnaround: Not confirmed
 - HCUP version (federal copy): Not sold through the HCUP Central Distributor.
-- Ask the office (physician identifier): Does the inpatient file sold to researchers include the operating physician NPI or state licence number? Office: Tennessee Department of Health, Office of Healthcare Statistics. Page: https://healthdata.tn.gov/stories/s/puqi-g78j
-- Ask the office (patient linkage): Does any researcher file carry an encrypted patient number that links hospital visits, and what approval does it need? Office: Tennessee Department of Health, Office of Healthcare Statistics. Page: https://healthdata.tn.gov/stories/s/puqi-g78j
+- Ask the office (physician identifier): Does the inpatient file sold to researchers include the operating physician NPI or state licence number? Office: Tennessee Department of Health, Office of Healthcare Statistics. Contact: Health.PRRC@tn.gov. Page: https://healthdata.tn.gov/stories/s/puqi-g78j
+- Ask the office (patient linkage): Does any researcher file carry an encrypted patient number that links hospital visits, and what approval does it need? Office: Tennessee Department of Health, Office of Healthcare Statistics. Contact: Health.PRRC@tn.gov. Page: https://healthdata.tn.gov/stories/s/puqi-g78j
 - Ask the office (academic access): Can a researcher at a university in another state buy record-level discharge files, or is proof of Tennessee citizenship required? Office: Tennessee Department of Health, Public Records Request Coordinator. Contact: 615-532-7663; Health.PRRC@tn.gov. Page: https://www.tn.gov/content/dam/tn/health/documents/2021-Public-Records-Requests.pdf
 
 ### Tennessee: Access route
@@ -6295,8 +6295,8 @@ Hospital Inpatient Data System (Uniform Billing data). West Virginia Health Care
 - Cost, one year: $125 (2018 form); statute now caps custom requests at $50
 - Turnaround: Not stated
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2000-2025. 2023 file: physician number not listed, revisit link not listed.
-- Ask the office (physician identifier): Does the current researcher file carry an operating or attending physician identifier? Office: West Virginia Health Care Authority. Page: https://hca.wv.gov/data/requestdata/pages/default.aspx
-- Ask the office (patient linkage): Does the current researcher file carry a masked patient key that links visits across hospitals and years? Office: West Virginia Health Care Authority. Page: https://hca.wv.gov/data/requestdata/pages/default.aspx
+- Ask the office (physician identifier): Does the current researcher file carry an operating or attending physician identifier? Office: West Virginia Health Care Authority. Contact: dhhrreportrequests@wv.gov. Page: https://hca.wv.gov/data/requestdata/pages/default.aspx
+- Ask the office (patient linkage): Does the current researcher file carry a masked patient key that links visits across hospitals and years? Office: West Virginia Health Care Authority. Contact: dhhrreportrequests@wv.gov. Page: https://hca.wv.gov/data/requestdata/pages/default.aspx
 
 ### West Virginia: Access route
 
@@ -6424,7 +6424,7 @@ WHAIC quarterly discharge data sets (WIpop). Wisconsin Hospital Association Info
 - Cost, one year: $3,376 per year; physician files priced separately
 - Turnaround: Not stated
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2012-2025. 2023 file: physician number not listed, revisit link listed. HCUP says Wisconsin 1990-2011 data are not available for purchase.
-- Ask the office (physician identifier): Can the researcher file carry an operating physician identifier, as an NPI or a masked number? Office: Wisconsin Hospital Association Information Center. Page: https://www.whainfocenter.com/data-products/data-sets
+- Ask the office (physician identifier): Can the researcher file carry an operating physician identifier, as an NPI or a masked number? Office: Wisconsin Hospital Association Information Center. Contact: whainfocenter@wha.org. Page: https://www.whainfocenter.com/data-products/data-sets
 
 ### Wisconsin: Access route
 
@@ -6558,9 +6558,9 @@ Wyoming Hospital Association Discharge Dataset (hospital reporting voluntary per
 - Cost, one year: Not published
 - Turnaround: Not published
 - HCUP version (federal copy): Not sold through the HCUP Central Distributor.
-- Ask the office (physician identifier): Does the discharge file include an operating physician NPI, and can researchers receive it? Office: Wyoming Hospital Association. Page: https://www.wyohospitals.com/
-- Ask the office (patient linkage): Does the discharge file carry a patient number that links stays across hospitals? Office: Wyoming Hospital Association. Page: https://www.wyohospitals.com/
-- Ask the office (academic access): Can a university researcher from another state obtain record-level inpatient data, and what does the application require? Office: Wyoming Hospital Association. Page: https://www.wyohospitals.com/
+- Ask the office (physician identifier): Does the discharge file include an operating physician NPI, and can researchers receive it? Office: Wyoming Hospital Association. Contact: wha@wyohospitals.com. Page: https://www.wyohospitals.com/
+- Ask the office (patient linkage): Does the discharge file carry a patient number that links stays across hospitals? Office: Wyoming Hospital Association. Contact: wha@wyohospitals.com. Page: https://www.wyohospitals.com/
+- Ask the office (academic access): Can a university researcher from another state obtain record-level inpatient data, and what does the application require? Office: Wyoming Hospital Association. Contact: wha@wyohospitals.com. Page: https://www.wyohospitals.com/
 
 ### Wyoming: Access route
 

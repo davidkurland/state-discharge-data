@@ -450,13 +450,13 @@
     "physician": {
      "question": "Does the Limited Data Set include the operating provider NPI, and is a data dictionary available?",
      "office": "Arizona Department of Health Services, Hospital Discharge Data program",
-     "contact": "602-542-1025",
+     "contact": "602-542-1025; dataportal@azdhs.gov",
      "url": "https://data.azdhs.gov/data-assets/submit-request"
     },
     "linkage": {
      "question": "Can a Limited Data Set, or a file approved by a review board, include a key that links one patient across hospitals and years?",
      "office": "Arizona Department of Health Services, Hospital Discharge Data program",
-     "contact": "602-542-1025",
+     "contact": "602-542-1025; dataportal@azdhs.gov",
      "url": "https://data.azdhs.gov/data-assets/submit-request"
     }
    },
@@ -1654,13 +1654,13 @@
     "physician": {
      "question": "Does the inpatient discharge file available to researchers carry the operating physician NPI?",
      "office": "District of Columbia Hospital Association, data line",
-     "contact": "202-682-1581",
+     "contact": "202-682-1581; info@dcha.org",
      "url": "https://dcha.org/data-publications/"
     },
     "linkage": {
      "question": "Does the sequence number in the inpatient file follow one patient across visits, and can researchers receive it?",
      "office": "District of Columbia Hospital Association, data line",
-     "contact": "202-682-1581",
+     "contact": "202-682-1581; info@dcha.org",
      "url": "https://dcha.org/data-publications/"
     }
    },
@@ -1857,7 +1857,7 @@
     "linkage": {
      "question": "Can a researcher receive the research linkage number that state rule provides for, and does it follow a patient across hospitals and years?",
      "office": "Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency",
-     "contact": "",
+     "contact": "contactus@ahca.myflorida.com",
      "url": "https://fhfstore.blob.core.windows.net/documents/researchers/OrderData/documents/Data_Catalog%20202rv726.pdf"
     }
    },
@@ -2054,19 +2054,19 @@
     "physician": {
      "question": "Does the Hospital Marketshare Database carry the operating physician number, and can a researcher receive it?",
      "office": "Georgia Department of Community Health, Office of Health Planning",
-     "contact": "404-656-0409",
+     "contact": "404-656-0409; HealthPlanningInfo@dch.ga.gov",
      "url": "https://dch.georgia.gov/node/7671"
     },
     "linkage": {
      "question": "Can a researcher receive the longitudinal patient code that links stays in the discharge data?",
      "office": "Georgia Department of Community Health, Office of Health Planning",
-     "contact": "404-656-0409",
+     "contact": "404-656-0409; HealthPlanningInfo@dch.ga.gov",
      "url": "https://dch.georgia.gov/node/7671"
     },
     "academic": {
      "question": "Can a university researcher sign a data agreement for record-level discharge data, and what are the fee and delivery time?",
      "office": "Georgia Department of Community Health, Office of Health Planning",
-     "contact": "404-656-0409",
+     "contact": "404-656-0409; HealthPlanningInfo@dch.ga.gov",
      "url": "https://dch.georgia.gov/node/7671"
     }
    },
@@ -2472,19 +2472,19 @@
     "physician": {
      "question": "If the association holds inpatient discharge records, do they carry an operating physician identifier that researchers can receive?",
      "office": "Idaho Hospital Association",
-     "contact": "",
+     "contact": "info@teamiha.org",
      "url": "https://teamiha.org"
     },
     "linkage": {
      "question": "If the association holds inpatient discharge records, do they carry a patient key that links visits?",
      "office": "Idaho Hospital Association",
-     "contact": "",
+     "contact": "info@teamiha.org",
      "url": "https://teamiha.org"
     },
     "academic": {
      "question": "Does Idaho hold a statewide hospital discharge file, and can an academic researcher from another state request record-level data?",
      "office": "Idaho Department of Health and Welfare",
-     "contact": "",
+     "contact": "info@teamiha.org",
      "url": "https://healthandwelfare.idaho.gov/about-dhw/reports-and-statistics"
     }
    },
@@ -3696,13 +3696,13 @@
     "physician": {
      "question": "Does the external file identify the operating physician on each procedure, and are the Medicaid and Medicare provider numbers the physician's or the hospital's?",
      "office": "Louisiana Department of Health",
-     "contact": "",
+     "contact": "healthinformatics@la.gov",
      "url": "https://www.ldh.la.gov/page/lahidd"
     },
     "academic": {
      "question": "Can a university researcher based in another state request record-level discharge data, and what approval is required?",
      "office": "Louisiana Department of Health",
-     "contact": "",
+     "contact": "healthinformatics@la.gov",
      "url": "https://www.ldh.la.gov/page/lahidd"
     }
    },
@@ -4678,19 +4678,19 @@
     "physician": {
      "question": "Does the discharge file for academic researchers carry an operating physician NPI or a masked number?",
      "office": "Minnesota Hospital Association, data office",
-     "contact": "",
+     "contact": "info@mnhospitals.org",
      "url": "https://www.mnhospitals.org/data-reporting/"
     },
     "linkage": {
      "question": "Can researchers receive birthdate or an encrypted key to link one patient across hospitals?",
      "office": "Minnesota Hospital Association, data office",
-     "contact": "",
+     "contact": "info@mnhospitals.org",
      "url": "https://www.mnhospitals.org/data-reporting/"
     },
     "academic": {
      "question": "Can an academic researcher from another state license record-level inpatient data, and what are the price and terms?",
      "office": "Minnesota Hospital Association, data office",
-     "contact": "",
+     "contact": "info@mnhospitals.org",
      "url": "https://www.mnhospitals.org/data-reporting/"
     }
    },
@@ -5299,7 +5299,7 @@
     "physician": {
      "question": "Can a licensed research file carry the operating clinician NPI or a masked number?",
      "office": "Montana Hospital Association, data and information services",
-     "contact": "",
+     "contact": "syndromic@mt.gov",
      "url": "https://mtha.org/about-mha/our-services/data-information-services/"
     },
     "academic": {
@@ -6707,19 +6707,19 @@
     "physician": {
      "question": "Can a researcher request an operating or attending physician field beyond the standard research file?",
      "office": "UNC Cecil G. Sheps Center",
-     "contact": "",
+     "contact": "ccqi@schsr.unc.edu",
      "url": "https://www.shepscenter.unc.edu/wp-content/uploads/2024/02/NCDischarge_Internal-DUA_2024.pdf"
     },
     "linkage": {
      "question": "Can a researcher request a masked patient key that links visits across hospitals and years?",
      "office": "UNC Cecil G. Sheps Center",
-     "contact": "",
+     "contact": "ccqi@schsr.unc.edu",
      "url": "https://www.shepscenter.unc.edu/wp-content/uploads/2024/02/NCDischarge_Internal-DUA_2024.pdf"
     },
     "academic": {
      "question": "Can a university researcher based in another state request record-level discharge data, and what approval is required?",
      "office": "UNC Cecil G. Sheps Center",
-     "contact": "",
+     "contact": "ccqi@schsr.unc.edu",
      "url": "https://www.shepscenter.unc.edu/wp-content/uploads/2024/02/NCDischarge_Internal-DUA_2024.pdf"
     }
    },
@@ -6916,19 +6916,19 @@
     "physician": {
      "question": "Do North Dakota discharge records held by the association carry the operating physician NPI, and can researchers receive it?",
      "office": "Minnesota Hospital Association, data office",
-     "contact": "",
+     "contact": "info@mnhospitals.org",
      "url": "https://www.mnhospitals.org/data-reporting"
     },
     "linkage": {
      "question": "Do North Dakota discharge records held by the association carry a patient number that links visits?",
      "office": "Minnesota Hospital Association, data office",
-     "contact": "",
+     "contact": "info@mnhospitals.org",
      "url": "https://www.mnhospitals.org/data-reporting"
     },
     "academic": {
      "question": "Does the department receive hospital discharge data, and can an outside researcher request record-level files?",
      "office": "North Dakota Health and Human Services",
-     "contact": "",
+     "contact": "info@mnhospitals.org",
      "url": "https://www.hhs.nd.gov/health/injury-data"
     }
    },
@@ -8305,13 +8305,13 @@
     "physician": {
      "question": "Do the statewide inpatient records carry an operating physician identifier that researchers can receive?",
      "office": "South Dakota Association of Healthcare Organizations, inpatient and outpatient data",
-     "contact": "",
+     "contact": "DOHDataRequest@state.sd.us",
      "url": "https://sdaho.org/data/"
     },
     "linkage": {
      "question": "Do the statewide inpatient records carry a patient key across visits?",
      "office": "South Dakota Association of Healthcare Organizations, inpatient and outpatient data",
-     "contact": "",
+     "contact": "DOHDataRequest@state.sd.us",
      "url": "https://sdaho.org/data/"
     },
     "academic": {
@@ -8514,13 +8514,13 @@
     "physician": {
      "question": "Does the inpatient file sold to researchers include the operating physician NPI or state licence number?",
      "office": "Tennessee Department of Health, Office of Healthcare Statistics",
-     "contact": "",
+     "contact": "Health.PRRC@tn.gov",
      "url": "https://healthdata.tn.gov/stories/s/puqi-g78j"
     },
     "linkage": {
      "question": "Does any researcher file carry an encrypted patient number that links hospital visits, and what approval does it need?",
      "office": "Tennessee Department of Health, Office of Healthcare Statistics",
-     "contact": "",
+     "contact": "Health.PRRC@tn.gov",
      "url": "https://healthdata.tn.gov/stories/s/puqi-g78j"
     },
     "academic": {
@@ -9700,13 +9700,13 @@
     "physician": {
      "question": "Does the current researcher file carry an operating or attending physician identifier?",
      "office": "West Virginia Health Care Authority",
-     "contact": "",
+     "contact": "dhhrreportrequests@wv.gov",
      "url": "https://hca.wv.gov/data/requestdata/pages/default.aspx"
     },
     "linkage": {
      "question": "Does the current researcher file carry a masked patient key that links visits across hospitals and years?",
      "office": "West Virginia Health Care Authority",
-     "contact": "",
+     "contact": "dhhrreportrequests@wv.gov",
      "url": "https://hca.wv.gov/data/requestdata/pages/default.aspx"
     }
    },
@@ -9903,7 +9903,7 @@
     "physician": {
      "question": "Can the researcher file carry an operating physician identifier, as an NPI or a masked number?",
      "office": "Wisconsin Hospital Association Information Center",
-     "contact": "",
+     "contact": "whainfocenter@wha.org",
      "url": "https://www.whainfocenter.com/data-products/data-sets"
     }
    },
@@ -10100,19 +10100,19 @@
     "physician": {
      "question": "Does the discharge file include an operating physician NPI, and can researchers receive it?",
      "office": "Wyoming Hospital Association",
-     "contact": "",
+     "contact": "wha@wyohospitals.com",
      "url": "https://www.wyohospitals.com/"
     },
     "linkage": {
      "question": "Does the discharge file carry a patient number that links stays across hospitals?",
      "office": "Wyoming Hospital Association",
-     "contact": "",
+     "contact": "wha@wyohospitals.com",
      "url": "https://www.wyohospitals.com/"
     },
     "academic": {
      "question": "Can a university researcher from another state obtain record-level inpatient data, and what does the application require?",
      "office": "Wyoming Hospital Association",
-     "contact": "",
+     "contact": "wha@wyohospitals.com",
      "url": "https://www.wyohospitals.com/"
     }
    },
