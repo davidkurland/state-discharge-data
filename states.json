@@ -2484,7 +2484,7 @@
     "academic": {
      "question": "Does Idaho hold a statewide hospital discharge file, and can an academic researcher from another state request record-level data?",
      "office": "Idaho Department of Health and Welfare",
-     "contact": "info@teamiha.org",
+     "contact": "",
      "url": "https://healthandwelfare.idaho.gov/about-dhw/reports-and-statistics"
     }
    },
@@ -5299,7 +5299,7 @@
     "physician": {
      "question": "Can a licensed research file carry the operating clinician NPI or a masked number?",
      "office": "Montana Hospital Association, data and information services",
-     "contact": "syndromic@mt.gov",
+     "contact": "",
      "url": "https://mtha.org/about-mha/our-services/data-information-services/"
     },
     "academic": {
@@ -6928,7 +6928,7 @@
     "academic": {
      "question": "Does the department receive hospital discharge data, and can an outside researcher request record-level files?",
      "office": "North Dakota Health and Human Services",
-     "contact": "info@mnhospitals.org",
+     "contact": "",
      "url": "https://www.hhs.nd.gov/health/injury-data"
     }
    },
@@ -8305,13 +8305,13 @@
     "physician": {
      "question": "Do the statewide inpatient records carry an operating physician identifier that researchers can receive?",
      "office": "South Dakota Association of Healthcare Organizations, inpatient and outpatient data",
-     "contact": "DOHDataRequest@state.sd.us",
+     "contact": "",
      "url": "https://sdaho.org/data/"
     },
     "linkage": {
      "question": "Do the statewide inpatient records carry a patient key across visits?",
      "office": "South Dakota Association of Healthcare Organizations, inpatient and outpatient data",
-     "contact": "DOHDataRequest@state.sd.us",
+     "contact": "",
      "url": "https://sdaho.org/data/"
     },
     "academic": {
@@ -8514,13 +8514,13 @@
     "physician": {
      "question": "Does the inpatient file sold to researchers include the operating physician NPI or state licence number?",
      "office": "Tennessee Department of Health, Office of Healthcare Statistics",
-     "contact": "Health.PRRC@tn.gov",
+     "contact": "",
      "url": "https://healthdata.tn.gov/stories/s/puqi-g78j"
     },
     "linkage": {
      "question": "Does any researcher file carry an encrypted patient number that links hospital visits, and what approval does it need?",
      "office": "Tennessee Department of Health, Office of Healthcare Statistics",
-     "contact": "Health.PRRC@tn.gov",
+     "contact": "",
      "url": "https://healthdata.tn.gov/stories/s/puqi-g78j"
     },
     "academic": {
