@@ -19,4 +19,4 @@ Open an issue with a link to a public document, or the office's written reply pa
 
 CC BY-NC 4.0: non-commercial reuse with credit. Passages quoted from state and federal documents remain their owners'. For commercial use, ask the author first. See `LICENSE`.
 
-Version 1.0, December 2026. David B. Kurland, MD, PhD.
+Version 1.0, December 2026. [David B. Kurland, MD, PhD](https://davidkurlandmd.com).
