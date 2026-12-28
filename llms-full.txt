@@ -2,7 +2,7 @@
 
 > We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.
 
-Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 25 December 2026. Version 1.0, built 2026-12-26.
+Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 28 December 2026. Version 1.0, built 2026-12-28.
 
 The marks describe only a file requested from the state or its appointed organization, never the HCUP copy.
 
@@ -1207,17 +1207,16 @@ Source: HCUP SID Overview https://hcup-us.ahrq.gov/sidoverview.jsp
 
 ## Florida
 
-Florida hospital inpatient, ambulatory and emergency department patient data (Limited Data Set). Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency. State pages last read 24 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/fl/
+Florida hospital inpatient, ambulatory and emergency department patient data (Limited Data Set). Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency. State pages last read 28 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/fl/
 
 - Physician identifier: Yes. Operating licence number and NPI
 - Operating physician: Yes. Operating licence number and NPI
-- Patient linkage: Partly, unconfirmed. State rule provides for a research linkage number; the released layouts carry none
+- Patient linkage: No. Office reply: the record number cannot link a patient's records
 - Dates between stays: Year and quarter only. Dates in the released file are reduced to year and quarter.
 - Academic access: Yes. Research or public health use
 - Cost, one year: $100 per year (2007 list)
 - Turnaround: Under 5 days after payment
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 1990-2024. 2023 file: physician number listed, revisit link listed.
-- Ask the office (patient linkage): Can a researcher receive the research linkage number that state rule provides for, and does it follow a patient across hospitals and years? Office: Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency. Contact: contactus@ahca.myflorida.com. Page: https://fhfstore.blob.core.windows.net/documents/researchers/OrderData/documents/Data_Catalog%20202rv726.pdf
 
 ### Florida: Access route
 
@@ -1283,11 +1282,9 @@ Source: Hospital Inpatient Data File, Limited Data Set File Layout https://fhfst
 
 Status: Read on source
 
-No linkage field in the 2023 released layouts, although state rule says a research linkage number shall be assigned. Record ID is explicitly not unique to a patient, and the agreement bars linking an individual's data. Rules 59E-7.029 and 59B-9.039 provide for a linkage number (read via Cornell LII). Ask AHCA whether it can be supplied.
+No. The agency told us by email on 28 December 2026 that its data give each record a unique number that cannot link a patient's records. State rule says a research linkage number shall be assigned; the 2023 released layouts carry none, and the reply did not mention it. (source: https://fhfstore.blob.core.windows.net/documents/researchers/OrderData/documents/Inpatient%20Data%20Layout%202023.pdf)
 
-Source: Hospital Inpatient Data File, Limited Data Set File Layout https://fhfstore.blob.core.windows.net/documents/researchers/OrderData/documents/Inpatient%20Data%20Layout%202023.pdf (source date Effective August 2023; revised December 2023)
-
-> "A unique numeric system record identification (ID) number. (NOTE: The number is not unique to a patient.)"
+Source: Office reply by email, 28 December 2026 (source date 2026-12-28)
 
 ### Florida: Hospital identifier
 
@@ -3421,28 +3418,26 @@ Source: Patient Abstract System File Specifications https://health.mo.gov/PS10/E
 
 ## Montana
 
-Montana Hospital Discharge Data System (MHDDS). Montana DPHHS, Public Health and Safety Division; data supplied by the Montana Hospital Association. State pages last read 24 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/mt/
+Montana Hospital Discharge Data System (MHDDS). Montana DPHHS, Public Health and Safety Division; data supplied by the Montana Hospital Association. State pages last read 28 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/mt/
 
 - Physician identifier: Partly, unconfirmed. Hospitals submit attending and operating NPIs; release to researchers is not confirmed.
 - Operating physician: Partly, unconfirmed. Hospitals submit operating NPI; release not confirmed
 - Patient linkage: No. State file cannot be deduplicated (2022 report)
 - Dates between stays: Not stated. The pages checked do not state which stay dates the researcher file carries.
-- Academic access: Partly, unconfirmed (sources conflict). Official sources conflict; one university study used association data
+- Academic access: Partly, unconfirmed (sources conflict). State department cannot pass on raw data; one university study used association data; outside access not confirmed
 - Cost, one year: Not published
 - Turnaround: Not stated
 - HCUP version (federal copy): Not sold through the HCUP Central Distributor.
 - Ask the office (physician identifier): Can a licensed research file carry the operating clinician NPI or a masked number? Office: Montana Hospital Association, data and information services. Page: https://mtha.org/about-mha/our-services/data-information-services/
-- Ask the office (academic access): Can a university researcher from another state receive raw discharge data under a data use agreement, or is access limited to public health staff? Office: Montana Department of Public Health and Human Services, hospital systems epidemiology. Contact: syndromic@mt.gov. Page: https://dphhs.mt.gov/publichealth/epidemiology/oess-mhdds
+- Ask the office (academic access): Does the association license record-level discharge data to a university researcher from another state, and on what terms? Office: Montana Hospital Association, data and information services. Page: https://mtha.org/about-mha/our-services/data-information-services/
 
 ### Montana: Access route
 
 Status: Read on source
 
-Official sources conflict. Program page limits raw data to public health staff; a 2025 process takes raw data requests from the public. Closed: program page (undated) and the July 2025 bureau access process. A 2009 state report says the hospital association agreement does not permit sharing data sets outside the department. Open: the April 2025 request process, "for anyone interested", lists hospital discharge data and takes raw data requests, subject to approval and a data use agreement. The June 2026 outside-researcher policy omits discharge data. A 2026 University of Montana study obtained visit data from the Montana Hospital Association (PMID 43006105).
+The state health department told us by email on 28 December 2026 that it cannot pass on raw hospital discharge data under its agreement with the Montana Hospital Association. Requests for raw data go to the association. Whether the association licenses record-level data to outside researchers is not confirmed. Before the reply, public pages showed: Official sources conflict. Program page limits raw data to public health staff; a 2025 process takes raw data requests from the public. (source: https://dphhs.mt.gov/publichealth/epidemiology/oess-mhdds)
 
-Source: Montana Hospital Discharge Data System program page https://dphhs.mt.gov/publichealth/epidemiology/oess-mhdds
-
-> "Raw data access is only available to epidemiologists and analysts who work in the Public Health and Safety Division (PHSD)"
+Source: Office reply by email, 28 December 2026 (source date 2026-12-28)
 
 ### Montana: Who may apply
 
@@ -4840,18 +4835,16 @@ Source: Data Dictionary PUDF Inpatient Hospitalizations (2023) https://oklahoma.
 
 ## Oregon
 
-Hospital and Emergency Department Discharge Data (Hospital Reporting Program). Oregon Health Authority, Office of Health Analytics (data vendor: Apprise Health Insights). State pages last read 24 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/or/
+Hospital and Emergency Department Discharge Data (Hospital Reporting Program). Oregon Health Authority, Office of Health Analytics (data vendor: Apprise Health Insights). State pages last read 28 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/or/
 
-- Physician identifier: Unknown. Rule lists none; limited set fields unpublished
-- Operating physician: Unknown. Rule lists none; limited set fields unpublished
-- Patient linkage: Partly, unconfirmed. Published study used state-linked records; key not documented
+- Physician identifier: No. Office reply: no operating or attending physician identifier in the limited data set
+- Operating physician: No. Office reply: no operating or attending physician identifier in the limited data set
+- Patient linkage: Yes. Office reply: unique patient ID across stays and emergency visits; cannot link to other data sources
 - Dates between stays: Not stated. The pages checked do not state which stay dates the researcher file carries.
 - Academic access: Yes. Record-level limited sets offered; academic custom files
 - Cost, one year: $75/hour or $250; conflicting
 - Turnaround: Not stated
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 1993-2025. 2023 file: physician number listed, revisit link not listed.
-- Ask the office (physician identifier): Does the record-level limited data set include an operating or attending physician identifier? Office: Oregon Health Authority, Hospital Reporting Program. Contact: HDD.Admin@odhsoha.oregon.gov. Page: https://www.oregon.gov/oha/HPA/ANALYTICS/Pages/Hospital-Discharge-Data.aspx
-- Ask the office (patient linkage): Does the record-level limited data set include a patient key across visits? Office: Oregon Health Authority, Hospital Reporting Program. Contact: HDD.Admin@odhsoha.oregon.gov. Page: https://www.oregon.gov/oha/HPA/ANALYTICS/Pages/Hospital-Discharge-Data.aspx
 
 ### Oregon: Access route
 
@@ -4905,19 +4898,17 @@ Source: Requesting Health Analytics Data https://www.oregon.gov/oha/HPA/ANALYTIC
 
 Status: Read on source
 
-None in the public use file. No physician field appears in the state rule or data profile. Limited data set fields are not published. OHA requires its vendor to collect the elements in OAR 409-022-0020. That rule (read on oregon.public.law, an unofficial copy) lists no physician, practitioner or NPI field for inpatient, emergency or ambulatory surgery records. The rule is not a full layout: the public file has fields it does not list for inpatient records, such as primary payer.
+No. The Oregon Health Authority told us by email on 28 December 2026 that the record-level limited data set has no operating or attending physician identifier. The public use file has none either. Before the reply, public pages showed: None in the public use file. No physician field appears in the state rule or data profile. Limited data set fields are not published. (source: https://www.oregon.gov/oha/HPA/ANALYTICS/Documents/Dataprofile_HospitalEDDischarge.pdf)
 
-Source: Hospital and Emergency Department Discharge Data, HPA Data Profile https://www.oregon.gov/oha/HPA/ANALYTICS/Documents/Dataprofile_HospitalEDDischarge.pdf (source date 2026-03)
+Source: Office reply by email, 28 December 2026 (source date 2026-12-28)
 
 ### Oregon: Patient linkage
 
-Status: Unverified
+Status: Read on source
 
-Public use file: no. The state has given academic researchers de-identified linked records, per a published study. PMID 41286739 followed mothers for 365 days after delivery in Michigan, Oregon and South Carolina, 2008 to 2020, with linked data supplied by the state health departments. PMID 28976421 describes an Oregon state analyst who matched patients by name, birth date and ZIP code, then released a de-identified set. Patient name and birth date are collected under OAR 409-022-0020. Whether a standard limited data set carries a patient key is not stated.
+Yes. The Oregon Health Authority told us by email on 28 December 2026 that the record-level limited data set carries a unique patient ID that follows a patient across hospital stays and emergency visits. The office builds the ID by probabilistic matching on patient identifiers. The ID exists only in the discharge data and cannot link to other data sources. The public use file has no patient ID. Before the reply, public pages showed: Public use file: no. The state has given academic researchers de-identified linked records, per a published study. (source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12642368/)
 
-Source: Association between preterm birth subtypes and severe maternal morbidity: a retrospective cohort study https://pmc.ncbi.nlm.nih.gov/articles/PMC12642368/ (source date 2025)
-
-> "The state health departments provided the de-identified linked data."
+Source: Office reply by email, 28 December 2026 (source date 2026-12-28)
 
 ### Oregon: Hospital identifier
 
@@ -5102,17 +5093,17 @@ Source: Inpatient Discharge Data & Supporting Documentation File Layouts, 1990-P
 
 ## Rhode Island
 
-Rhode Island Hospital Discharge Data Program. Rhode Island Department of Health (RIDOH), Center for Health Data & Analysis. State pages last read 24 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/ri/
+Rhode Island Hospital Discharge Data Program. Rhode Island Department of Health (RIDOH), Center for Health Data & Analysis. State pages last read 28 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/ri/
 
 - Physician identifier: Yes. Surgeon licence number in public use file
 - Operating physician: Yes. Surgeon licence number in public use file
-- Patient linkage: Partly, limited. Hospital-only record number; names and birthdates for approved users
+- Patient linkage: Partly, limited. No encrypted patient ID; limited use file carries name, birthdate and a hospital-specific record number
 - Dates between stays: Not stated. The pages checked do not state which stay dates the researcher file carries.
 - Academic access: Yes. Research request form, IRB and data use agreement
 - Cost, one year: $100 per file
 - Turnaround: Not published
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2002-2024. 2023 file: physician number listed, revisit link not listed.
-- Ask the office (patient linkage): Can an approved researcher receive an encrypted patient ID that works across hospitals and years, or build one from name and birthdate? Office: Rhode Island Department of Health, Center for Health Data & Analysis. Page: https://health.ri.gov/data/hospital-discharge-data
+- Ask the office (patient linkage): May an approved researcher match a patient's stays across hospitals using name and birthdate from the limited use file? Office: Rhode Island Department of Health, Center for Health Data & Analysis. Page: https://health.ri.gov/data/hospital-discharge-data
 
 ### Rhode Island: Access route
 
@@ -5178,11 +5169,9 @@ Source: Data Request and Release Assurances Form, Appendix 2: Variables in publi
 
 Status: Read on source
 
-No patient key across hospitals is listed. Limited use file: name, full birthdate, address, and a record number unique to each hospital. The public use file lists no patient identifier. The limited use fields go to approved users, and protected health information needs a strong justification. Matching one patient across hospitals would rest on name, birthdate and address; the form does not say whether that is allowed. The department's data use agreement template (https://health.ri.gov/forms/agreements/Data-Use-Agreement.pdf) bars attempts to identify individuals and bars links to other data sources unless approved in Exhibit A. A 2014 state readmissions report used insurer data because the department's hospital discharge dataset included no patient identifiers (https://ohic.ri.gov/sites/g/files/xkgbur736/files/documents/RI-Potentially-Preventable-Readmissions-2014-04-28.pdf).
+Partly. The department told us by email on 28 December 2026 that it has no software to encrypt patient identifiers, so it offers no encrypted patient ID. Its request form shows the limited use file carries name, full birthdate, address and a record number unique to each hospital. Research use needs the department's Research Data Request Form, its Data Request and Release Assurances Form and approval by the department's review board. Whether an approved researcher may match a patient across hospitals by name and birthdate is not confirmed. Before the reply, public pages showed: No patient key across hospitals is listed. Limited use file: name, full birthdate, address, and a record number unique to each hospital. (source: https://health.ri.gov/forms/datarequest/HospitalDischargeData.pdf)
 
-Source: Data Request and Release Assurances Form, Appendix 3: Variables in limited use datasets https://health.ri.gov/forms/datarequest/HospitalDischargeData.pdf (source date Revised 7/3/2026)
-
-> "Medical Record Number (note: unique by provider (hospital))"
+Source: Office reply by email, 28 December 2026 (source date 2026-12-28)
 
 ### Rhode Island: Hospital identifier
 
@@ -5366,29 +5355,27 @@ Source: SC DOC Release Protocol https://rfa.sc.gov/media/10871 (source date Febr
 
 ## South Dakota
 
-SDAHO Statewide Inpatient and Outpatient Databases (no public research data program found). South Dakota Association of Healthcare Organizations (SDAHO), intermediary for the South Dakota Department of Health. State pages last read 24 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/sd/
+SDAHO Statewide Inpatient and Outpatient Databases (no public research data program found). South Dakota Association of Healthcare Organizations (SDAHO), intermediary for the South Dakota Department of Health. State pages last read 28 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/sd/
 
 - Physician identifier: Unknown. Rule lists none; association file unpublished
 - Operating physician: Unknown. Rule lists none; association file unpublished
 - Patient linkage: Unknown. No patient key or release described
 - Dates between stays: Not stated. The pages checked do not state which stay dates the researcher file carries.
-- Academic access: Unknown. No researcher route published
+- Academic access: Unknown. Department refers requests to the hospital association, where no published researcher route was found
 - Cost, one year: Not published
 - Turnaround: Not published
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2007-2024. 2023 file: physician number listed, revisit link not listed.
 - Ask the office (physician identifier): Do the statewide inpatient records carry an operating physician identifier that researchers can receive? Office: South Dakota Association of Healthcare Organizations, inpatient and outpatient data. Page: https://sdaho.org/data/
 - Ask the office (patient linkage): Do the statewide inpatient records carry a patient key across visits? Office: South Dakota Association of Healthcare Organizations, inpatient and outpatient data. Page: https://sdaho.org/data/
-- Ask the office (academic access): Does the department release record-level hospital discharge data to researchers, or must requests go to the hospital association? Office: South Dakota Department of Health, Office of Health Statistics. Contact: 605-773-3361; DOHDataRequest@state.sd.us. Page: https://doh.sd.gov/health-data-reports/office-of-health-statistics/
+- Ask the office (academic access): Does the association license record-level discharge data to a university researcher from another state, and on what terms? Office: South Dakota Association of Healthcare Organizations, inpatient and outpatient data. Page: https://sdaho.org/data/
 
 ### South Dakota: Access route
 
-Status: Not published
+Status: Read on source
 
-No public request process or researcher file tier found. SDAHO describes member use of its statewide databases. SDAHO data page lists no researcher route. DOH Office of Health Statistics takes general 'data requests' at DOHDataRequest@state.sd.us, with no mention of discharge data.
+The Department of Health told us by email on 28 December 2026 that requests go to the South Dakota Association of Healthcare Organizations. No published request process or researcher file tier was found at the association. Before the reply, public pages showed: No public request process or researcher file tier found. SDAHO describes member use of its statewide databases. (source: https://sdaho.org/data/)
 
-Source: SDAHO: Data https://sdaho.org/data/
-
-> "SDAHO developed a comprehensive Internet-based solution to greatly enhance our member's use of the SDAHO Statewide …"
+Source: Office reply by email, 28 December 2026 (source date 2026-12-28)
 
 ### South Dakota: Who may apply
 

@@ -2,7 +2,7 @@
  "name": "State discharge data scorecard",
  "url": "https://davidkurland.github.io/state-discharge-data/",
  "version": "1.0",
- "built": "2026-12-26",
+ "built": "2026-12-28",
  "caution": "Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay.",
  "citation": "Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://davidkurland.github.io/state-discharge-data/",
  "mark_definitions": {
@@ -1817,7 +1817,7 @@
    "program": "Florida hospital inpatient, ambulatory and emergency department patient data (Limited Data Set)",
    "agency": "Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency",
    "url": "https://davidkurland.github.io/state-discharge-data/states/fl/",
-   "state_pages_last_read": "2026-12-24",
+   "state_pages_last_read": "2026-12-28",
    "marks": {
     "physician": {
      "label": "Physician identifier",
@@ -1828,9 +1828,9 @@
     },
     "linkage": {
      "label": "Patient linkage",
-     "mark": "Partly",
-     "partly_kind": "unconfirmed",
-     "reason": "State rule provides for a research linkage number; the released layouts carry none",
+     "mark": "No",
+     "partly_kind": null,
+     "reason": "Office reply: the record number cannot link a patient's records",
      "sources_conflict": false
     },
     "academic": {
@@ -1853,14 +1853,7 @@
    "cost_one_year": "$100 per year (2007 list)",
    "turnaround": "Under 5 days after payment",
    "hcup_version": "Sold through the HCUP Central Distributor, 1990-2024. 2023 file: physician number listed, revisit link listed.",
-   "questions_for_the_office": {
-    "linkage": {
-     "question": "Can a researcher receive the research linkage number that state rule provides for, and does it follow a patient across hospitals and years?",
-     "office": "Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency",
-     "contact": "contactus@ahca.myflorida.com",
-     "url": "https://fhfstore.blob.core.windows.net/documents/researchers/OrderData/documents/Data_Catalog%20202rv726.pdf"
-    }
-   },
+   "questions_for_the_office": {},
    "fields": {
     "access_route": {
      "label": "Access route",
@@ -1972,13 +1965,13 @@
     },
     "patient_linkage": {
      "label": "Patient linkage",
-     "value": "No linkage field in the 2023 released layouts, although state rule says a research linkage number shall be assigned.",
-     "detail": "Record ID is explicitly not unique to a patient, and the agreement bars linking an individual's data. Rules 59E-7.029 and 59B-9.039 provide for a linkage number (read via Cornell LII). Ask AHCA whether it can be supplied.",
+     "value": "No. The agency told us by email on 28 December 2026 that its data give each record a unique number that cannot link a patient's records.",
+     "detail": "State rule says a research linkage number shall be assigned; the 2023 released layouts carry none, and the reply did not mention it. (source: https://fhfstore.blob.core.windows.net/documents/researchers/OrderData/documents/Inpatient%20Data%20Layout%202023.pdf)",
      "status": "Read on source",
-     "source_url": "https://fhfstore.blob.core.windows.net/documents/researchers/OrderData/documents/Inpatient%20Data%20Layout%202023.pdf",
-     "source_title": "Hospital Inpatient Data File, Limited Data Set File Layout",
-     "source_date": "Effective August 2023; revised December 2023",
-     "quote": "A unique numeric system record identification (ID) number. (NOTE: The number is not unique to a patient.)",
+     "source_url": null,
+     "source_title": "Office reply by email, 28 December 2026",
+     "source_date": "2026-12-28",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
@@ -5259,7 +5252,7 @@
    "program": "Montana Hospital Discharge Data System (MHDDS)",
    "agency": "Montana DPHHS, Public Health and Safety Division; data supplied by the Montana Hospital Association",
    "url": "https://davidkurland.github.io/state-discharge-data/states/mt/",
-   "state_pages_last_read": "2026-12-24",
+   "state_pages_last_read": "2026-12-28",
    "marks": {
     "physician": {
      "label": "Physician identifier",
@@ -5279,7 +5272,7 @@
      "label": "Academic access",
      "mark": "Partly",
      "partly_kind": "unconfirmed",
-     "reason": "Official sources conflict; one university study used association data",
+     "reason": "State department cannot pass on raw data; one university study used association data; outside access not confirmed",
      "sources_conflict": true
     }
    },
@@ -5303,22 +5296,22 @@
      "url": "https://mtha.org/about-mha/our-services/data-information-services/"
     },
     "academic": {
-     "question": "Can a university researcher from another state receive raw discharge data under a data use agreement, or is access limited to public health staff?",
-     "office": "Montana Department of Public Health and Human Services, hospital systems epidemiology",
-     "contact": "syndromic@mt.gov",
-     "url": "https://dphhs.mt.gov/publichealth/epidemiology/oess-mhdds"
+     "question": "Does the association license record-level discharge data to a university researcher from another state, and on what terms?",
+     "office": "Montana Hospital Association, data and information services",
+     "contact": "",
+     "url": "https://mtha.org/about-mha/our-services/data-information-services/"
     }
    },
    "fields": {
     "access_route": {
      "label": "Access route",
-     "value": "Official sources conflict. Program page limits raw data to public health staff; a 2025 process takes raw data requests from the public.",
-     "detail": "Closed: program page (undated) and the July 2025 bureau access process. A 2009 state report says the hospital association agreement does not permit sharing data sets outside the department. Open: the April 2025 request process, \"for anyone interested\", lists hospital discharge data and takes raw data requests, subject to approval and a data use agreement. The June 2026 outside-researcher policy omits discharge data. A 2026 University of Montana study obtained visit data from the Montana Hospital Association (PMID 43006105).",
+     "value": "The state health department told us by email on 28 December 2026 that it cannot pass on raw hospital discharge data under its agreement with the Montana Hospital Association. Requests for raw data go to the association.",
+     "detail": "Whether the association licenses record-level data to outside researchers is not confirmed. Before the reply, public pages showed: Official sources conflict. Program page limits raw data to public health staff; a 2025 process takes raw data requests from the public. (source: https://dphhs.mt.gov/publichealth/epidemiology/oess-mhdds)",
      "status": "Read on source",
-     "source_url": "https://dphhs.mt.gov/publichealth/epidemiology/oess-mhdds",
-     "source_title": "Montana Hospital Discharge Data System program page",
-     "source_date": null,
-     "quote": "Raw data access is only available to epidemiologists and analysts who work in the Public Health and Safety Division (PHSD)",
+     "source_url": null,
+     "source_title": "Office reply by email, 28 December 2026",
+     "source_date": "2026-12-28",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
@@ -7478,20 +7471,20 @@
    "program": "Hospital and Emergency Department Discharge Data (Hospital Reporting Program)",
    "agency": "Oregon Health Authority, Office of Health Analytics (data vendor: Apprise Health Insights)",
    "url": "https://davidkurland.github.io/state-discharge-data/states/or/",
-   "state_pages_last_read": "2026-12-24",
+   "state_pages_last_read": "2026-12-28",
    "marks": {
     "physician": {
      "label": "Physician identifier",
-     "mark": "Unknown",
+     "mark": "No",
      "partly_kind": null,
-     "reason": "Rule lists none; limited set fields unpublished",
+     "reason": "Office reply: no operating or attending physician identifier in the limited data set",
      "sources_conflict": false
     },
     "linkage": {
      "label": "Patient linkage",
-     "mark": "Partly",
-     "partly_kind": "unconfirmed",
-     "reason": "Published study used state-linked records; key not documented",
+     "mark": "Yes",
+     "partly_kind": null,
+     "reason": "Office reply: unique patient ID across stays and emergency visits; cannot link to other data sources",
      "sources_conflict": false
     },
     "academic": {
@@ -7503,9 +7496,9 @@
     }
    },
    "operating_physician": {
-    "value": "Unknown",
+    "value": "No",
     "partly_kind": null,
-    "reason": "Rule lists none; limited set fields unpublished"
+    "reason": "Office reply: no operating or attending physician identifier in the limited data set"
    },
    "dates_between_stays": {
     "value": "Not stated",
@@ -7514,20 +7507,7 @@
    "cost_one_year": "$75/hour or $250; conflicting",
    "turnaround": "Not stated",
    "hcup_version": "Sold through the HCUP Central Distributor, 1993-2025. 2023 file: physician number listed, revisit link not listed.",
-   "questions_for_the_office": {
-    "physician": {
-     "question": "Does the record-level limited data set include an operating or attending physician identifier?",
-     "office": "Oregon Health Authority, Hospital Reporting Program",
-     "contact": "HDD.Admin@odhsoha.oregon.gov",
-     "url": "https://www.oregon.gov/oha/HPA/ANALYTICS/Pages/Hospital-Discharge-Data.aspx"
-    },
-    "linkage": {
-     "question": "Does the record-level limited data set include a patient key across visits?",
-     "office": "Oregon Health Authority, Hospital Reporting Program",
-     "contact": "HDD.Admin@odhsoha.oregon.gov",
-     "url": "https://www.oregon.gov/oha/HPA/ANALYTICS/Pages/Hospital-Discharge-Data.aspx"
-    }
-   },
+   "questions_for_the_office": {},
    "fields": {
     "access_route": {
      "label": "Access route",
@@ -7615,12 +7595,12 @@
     },
     "surgeon_id": {
      "label": "Physician identifier",
-     "value": "None in the public use file. No physician field appears in the state rule or data profile. Limited data set fields are not published.",
-     "detail": "OHA requires its vendor to collect the elements in OAR 409-022-0020. That rule (read on oregon.public.law, an unofficial copy) lists no physician, practitioner or NPI field for inpatient, emergency or ambulatory surgery records. The rule is not a full layout: the public file has fields it does not list for inpatient records, such as primary payer.",
+     "value": "No. The Oregon Health Authority told us by email on 28 December 2026 that the record-level limited data set has no operating or attending physician identifier.",
+     "detail": "The public use file has none either. Before the reply, public pages showed: None in the public use file. No physician field appears in the state rule or data profile. Limited data set fields are not published. (source: https://www.oregon.gov/oha/HPA/ANALYTICS/Documents/Dataprofile_HospitalEDDischarge.pdf)",
      "status": "Read on source",
-     "source_url": "https://www.oregon.gov/oha/HPA/ANALYTICS/Documents/Dataprofile_HospitalEDDischarge.pdf",
-     "source_title": "Hospital and Emergency Department Discharge Data, HPA Data Profile",
-     "source_date": "2026-03",
+     "source_url": null,
+     "source_title": "Office reply by email, 28 December 2026",
+     "source_date": "2026-12-28",
      "quote": null,
      "reading_note": null,
      "readings": 2
@@ -7639,13 +7619,13 @@
     },
     "patient_linkage": {
      "label": "Patient linkage",
-     "value": "Public use file: no. The state has given academic researchers de-identified linked records, per a published study.",
-     "detail": "PMID 41286739 followed mothers for 365 days after delivery in Michigan, Oregon and South Carolina, 2008 to 2020, with linked data supplied by the state health departments. PMID 28976421 describes an Oregon state analyst who matched patients by name, birth date and ZIP code, then released a de-identified set. Patient name and birth date are collected under OAR 409-022-0020. Whether a standard limited data set carries a patient key is not stated.",
-     "status": "Unverified",
-     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12642368/",
-     "source_title": "Association between preterm birth subtypes and severe maternal morbidity: a retrospective cohort study",
-     "source_date": "2025",
-     "quote": "The state health departments provided the de-identified linked data.",
+     "value": "Yes. The Oregon Health Authority told us by email on 28 December 2026 that the record-level limited data set carries a unique patient ID that follows a patient across hospital stays and emergency visits.",
+     "detail": "The office builds the ID by probabilistic matching on patient identifiers. The ID exists only in the discharge data and cannot link to other data sources. The public use file has no patient ID. Before the reply, public pages showed: Public use file: no. The state has given academic researchers de-identified linked records, per a published study. (source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12642368/)",
+     "status": "Read on source",
+     "source_url": null,
+     "source_title": "Office reply by email, 28 December 2026",
+     "source_date": "2026-12-28",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
@@ -7871,7 +7851,7 @@
    "program": "Rhode Island Hospital Discharge Data Program",
    "agency": "Rhode Island Department of Health (RIDOH), Center for Health Data & Analysis",
    "url": "https://davidkurland.github.io/state-discharge-data/states/ri/",
-   "state_pages_last_read": "2026-12-24",
+   "state_pages_last_read": "2026-12-28",
    "marks": {
     "physician": {
      "label": "Physician identifier",
@@ -7884,7 +7864,7 @@
      "label": "Patient linkage",
      "mark": "Partly",
      "partly_kind": "limited",
-     "reason": "Hospital-only record number; names and birthdates for approved users",
+     "reason": "No encrypted patient ID; limited use file carries name, birthdate and a hospital-specific record number",
      "sources_conflict": false
     },
     "academic": {
@@ -7909,7 +7889,7 @@
    "hcup_version": "Sold through the HCUP Central Distributor, 2002-2024. 2023 file: physician number listed, revisit link not listed.",
    "questions_for_the_office": {
     "linkage": {
-     "question": "Can an approved researcher receive an encrypted patient ID that works across hospitals and years, or build one from name and birthdate?",
+     "question": "May an approved researcher match a patient's stays across hospitals using name and birthdate from the limited use file?",
      "office": "Rhode Island Department of Health, Center for Health Data & Analysis",
      "contact": "",
      "url": "https://health.ri.gov/data/hospital-discharge-data"
@@ -8026,13 +8006,13 @@
     },
     "patient_linkage": {
      "label": "Patient linkage",
-     "value": "No patient key across hospitals is listed. Limited use file: name, full birthdate, address, and a record number unique to each hospital.",
-     "detail": "The public use file lists no patient identifier. The limited use fields go to approved users, and protected health information needs a strong justification. Matching one patient across hospitals would rest on name, birthdate and address; the form does not say whether that is allowed. The department's data use agreement template (https://health.ri.gov/forms/agreements/Data-Use-Agreement.pdf) bars attempts to identify individuals and bars links to other data sources unless approved in Exhibit A. A 2014 state readmissions report used insurer data because the department's hospital discharge dataset included no patient identifiers (https://ohic.ri.gov/sites/g/files/xkgbur736/files/documents/RI-Potentially-Preventable-Readmissions-2014-04-28.pdf).",
+     "value": "Partly. The department told us by email on 28 December 2026 that it has no software to encrypt patient identifiers, so it offers no encrypted patient ID. Its request form shows the limited use file carries name, full birthdate, address and a record number unique to each hospital.",
+     "detail": "Research use needs the department's Research Data Request Form, its Data Request and Release Assurances Form and approval by the department's review board. Whether an approved researcher may match a patient across hospitals by name and birthdate is not confirmed. Before the reply, public pages showed: No patient key across hospitals is listed. Limited use file: name, full birthdate, address, and a record number unique to each hospital. (source: https://health.ri.gov/forms/datarequest/HospitalDischargeData.pdf)",
      "status": "Read on source",
-     "source_url": "https://health.ri.gov/forms/datarequest/HospitalDischargeData.pdf",
-     "source_title": "Data Request and Release Assurances Form, Appendix 3: Variables in limited use datasets",
-     "source_date": "Revised 7/3/2026",
-     "quote": "Medical Record Number (note: unique by provider (hospital))",
+     "source_url": null,
+     "source_title": "Office reply by email, 28 December 2026",
+     "source_date": "2026-12-28",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
@@ -8265,7 +8245,7 @@
    "program": "SDAHO Statewide Inpatient and Outpatient Databases (no public research data program found)",
    "agency": "South Dakota Association of Healthcare Organizations (SDAHO), intermediary for the South Dakota Department of Health",
    "url": "https://davidkurland.github.io/state-discharge-data/states/sd/",
-   "state_pages_last_read": "2026-12-24",
+   "state_pages_last_read": "2026-12-28",
    "marks": {
     "physician": {
      "label": "Physician identifier",
@@ -8285,7 +8265,7 @@
      "label": "Academic access",
      "mark": "Unknown",
      "partly_kind": null,
-     "reason": "No researcher route published",
+     "reason": "Department refers requests to the hospital association, where no published researcher route was found",
      "sources_conflict": false
     }
    },
@@ -8315,22 +8295,22 @@
      "url": "https://sdaho.org/data/"
     },
     "academic": {
-     "question": "Does the department release record-level hospital discharge data to researchers, or must requests go to the hospital association?",
-     "office": "South Dakota Department of Health, Office of Health Statistics",
-     "contact": "605-773-3361; DOHDataRequest@state.sd.us",
-     "url": "https://doh.sd.gov/health-data-reports/office-of-health-statistics/"
+     "question": "Does the association license record-level discharge data to a university researcher from another state, and on what terms?",
+     "office": "South Dakota Association of Healthcare Organizations, inpatient and outpatient data",
+     "contact": "",
+     "url": "https://sdaho.org/data/"
     }
    },
    "fields": {
     "access_route": {
      "label": "Access route",
-     "value": "No public request process or researcher file tier found. SDAHO describes member use of its statewide databases.",
-     "detail": "SDAHO data page lists no researcher route. DOH Office of Health Statistics takes general 'data requests' at DOHDataRequest@state.sd.us, with no mention of discharge data.",
-     "status": "Not published",
-     "source_url": "https://sdaho.org/data/",
-     "source_title": "SDAHO: Data",
-     "source_date": null,
-     "quote": "SDAHO developed a comprehensive Internet-based solution to greatly enhance our member's use of the SDAHO Statewide …",
+     "value": "The Department of Health told us by email on 28 December 2026 that requests go to the South Dakota Association of Healthcare Organizations. No published request process or researcher file tier was found at the association.",
+     "detail": "Before the reply, public pages showed: No public request process or researcher file tier found. SDAHO describes member use of its statewide databases. (source: https://sdaho.org/data/)",
+     "status": "Read on source",
+     "source_url": null,
+     "source_title": "Office reply by email, 28 December 2026",
+     "source_date": "2026-12-28",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
