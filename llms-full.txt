@@ -2,7 +2,7 @@
 
 > We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.
 
-Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 28 December 2026. Version 1.0, built 2026-12-28.
+Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 29 December 2026. Version 1.0, built 2026-12-29.
 
 The marks describe only a file requested from the state or its appointed organization, never the HCUP copy.
 
@@ -282,17 +282,16 @@ Source: HFDR Program Guidelines V3.1, Appendix B-2 https://health.alaska.gov/med
 
 ## Arizona
 
-Arizona Hospital Discharge Data. Arizona Department of Health Services (ADHS). State pages last read 24 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/az/
+Arizona Hospital Discharge Data. Arizona Department of Health Services (ADHS). State pages last read 29 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/az/
 
-- Physician identifier: Partly, unconfirmed. Hospitals must submit the operating provider's NPI; its release in the Limited Data Set is not confirmed.
-- Operating physician: Partly, unconfirmed. Operating NPI collected; Limited Data Set release not confirmed
+- Physician identifier: Yes. Office reply: operating provider NPI can be released in the Limited Data Set
+- Operating physician: Yes. Office reply: operating provider NPI can be released in the Limited Data Set
 - Patient linkage: Partly, unconfirmed. Patient identifiers collected; release of linking key not confirmed
 - Dates between stays: Not stated. The pages checked do not state which stay dates the researcher file carries.
 - Academic access: Yes. 2025 state profile allows external research with review board approval
 - Cost, one year: Not published
 - Turnaround: Reply aimed within 10 business days
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 1990-2025. 2023 file: physician number listed, revisit link not listed.
-- Ask the office (physician identifier): Does the Limited Data Set include the operating provider NPI, and is a data dictionary available? Office: Arizona Department of Health Services, Hospital Discharge Data program. Contact: 602-542-1025; dataportal@azdhs.gov. Page: https://data.azdhs.gov/data-assets/submit-request
 - Ask the office (patient linkage): Can a Limited Data Set, or a file approved by a review board, include a key that links one patient across hospitals and years? Office: Arizona Department of Health Services, Hospital Discharge Data program. Contact: 602-542-1025; dataportal@azdhs.gov. Page: https://data.azdhs.gov/data-assets/submit-request
 
 ### Arizona: Access route
@@ -345,11 +344,9 @@ Source: No source link
 
 Status: Read on source
 
-Collected: operating provider name, NPI and licence number. Release in the Limited Data Set is not confirmed. Hospitals must send the operating NPI for inpatient stays with a procedure. Collected is not released. The Public Use File carries licensing-board codes only, with no physician identifier.
+Yes. The department told us by email on 29 December 2026 that the operating provider NPI can be released to requesters of the Limited Data Set. The department keeps no data dictionary of its own for provider NPI values; it says they can be searched online. The Public Use File carries licensing-board codes only, with no physician identifier. Before the reply, public pages showed: Collected: operating provider name, NPI and license number. Release in the Limited Data Set is not confirmed. (source: https://www.azdhs.gov/documents/preparedness/public-health-statistics/hospital-discharge-data/reporting-requirements/hospital-discharge-data-reporting.pdf)
 
-Source: Arizona Hospital Discharge Data Reporting Specifications Manual https://www.azdhs.gov/documents/preparedness/public-health-statistics/hospital-discharge-data/reporting-requirements/hospital-discharge-data-reporting.pdf (source date 2023 Transmittal, 10/17/23)
-
-> "The unique National Provider Identification number assigned to the Operating Provider."
+Source: Office reply by email, 29 December 2026 (source date 2026-12-29)
 
 ### Arizona: Patient linkage
 
@@ -3675,13 +3672,13 @@ Source: Xu et al., Annals of Global Health 2018 (PMID 30835394) https://doi.org/
 
 ## Nevada
 
-Hospital Universal Billing (UB-04) database, limited data sets; Nevada Compare Care website. Nevada DHHS / Nevada Health Authority (formerly DHCFP program); data vendor Comagine Health since 2023 (previously UNLV CHIA). State pages last read 24 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/nv/
+Hospital Universal Billing (UB-04) database, limited data sets; Nevada Compare Care website. Nevada DHHS / Nevada Health Authority (formerly DHCFP program); data vendor Comagine Health since 2023 (previously UNLV CHIA). State pages last read 29 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/nv/
 
 - Physician identifier: Partly, unconfirmed. Hospitals submit operating, attending and one other NPI; release to researchers is not confirmed.
 - Operating physician: Partly, unconfirmed. Operating NPI collected; release not confirmed
 - Patient linkage: Partly, unconfirmed. Patient identifiers collected; released key not confirmed
 - Dates between stays: Not stated. The pages checked do not state which stay dates the researcher file carries.
-- Academic access: Yes. State report: limited data sets available to researchers
+- Academic access: Yes. State is moving researcher files to HCUP, which sells them
 - Cost, one year: Not published
 - Turnaround: Not published
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2002-2020.
@@ -3692,11 +3689,9 @@ Hospital Universal Billing (UB-04) database, limited data sets; Nevada Compare C
 
 Status: Read on source
 
-Limited data set by request to the state, through a data sharing/use agreement. Separate public quarterly claims downloads on Nevada Compare Care. Request contact in the report: data@dhhs.nv.gov. No request form or application page found. The public downloads are described as files for comparing hospitals and surgeons by volume, stay and charges.
+The state told us by email on 29 December 2026 that it will stop providing limited data sets to researchers and is moving them to the federal HCUP program, which will sell them. The reply gave no date for the move. The office signs as the Nevada Health Authority. The office has asked HCUP whether the files carry a physician identifier and a patient key. Before the reply, public pages showed: Limited data set by request to the state, through a data sharing/use agreement. Separate public quarterly claims downloads on Nevada Compare Care. (source: https://www.leg.state.nv.us/Division/Research/Documents/RTTL_NRS449.520_2025.pdf)
 
-Source: Report on Activities and Operations of Nevada Hospitals, October 1, 2025 https://www.leg.state.nv.us/Division/Research/Documents/RTTL_NRS449.520_2025.pdf (source date 2025)
-
-> "Limited data sets are available to researchers through a data sharing/use agreement (DSA/DUA). To request limited data sets, please contact data@dhhs.nv.gov."
+Source: Office reply by email, 29 December 2026 (source date 2026-12-29)
 
 ### Nevada: Who may apply
 
@@ -5289,7 +5284,7 @@ Source: RFA application for encounter data, Data Use Agreement https://rfa.sc.go
 
 Status: Read on source
 
-Standard file: specialty code only. Restricted, with DOC approval: actual or encrypted ID for attending and other professionals. The restricted-data application offers Attending and Other, each actual or encrypted; no operating field is listed. Hospitals report Attending, Other and Other by NPI, SC licence or Social Security number. The standard file's specialty code covers attending, surgical and other physicians. In August 2021 the Council approved release of the health care professional NPI to Harvard researchers (https://rfa.sc.gov/media/7336). No document read states that an Other slot is the operating physician.
+Standard file: specialty code only. Restricted, with DOC approval: actual or encrypted ID for attending and other professionals. The restricted-data application offers Attending and Other, each actual or encrypted; no operating field is listed. Hospitals report Attending, Other and Other by NPI, SC licence or Social Security number. The standard file's specialty code covers attending, surgical and other physicians. In August 2021 the Council approved release of the health care professional NPI to Harvard researchers (https://rfa.sc.gov/media/7336). No document read states that an Other slot is the operating physician. The office confirmed by email on 29 December 2026 that physician information is restricted and released with Data Oversight Council approval.
 
 Source: SC DOC Release Protocol, restricted elements and Appendix A (choices from RFA Application for Restricted Data, https://rfa.sc.gov/media/4033) https://rfa.sc.gov/media/10871 (source date February 2026)
 
@@ -6401,17 +6396,16 @@ Source: Request for Hospital Inpatient Uniform Billing Data https://hca.wv.gov/d
 
 ## Wisconsin
 
-WHAIC quarterly discharge data sets (WIpop). Wisconsin Hospital Association Information Center (WHAIC), collecting under Wis. Stat. ch. 153. State pages last read 24 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/wi/
+WHAIC quarterly discharge data sets (WIpop). Wisconsin Hospital Association Information Center (WHAIC), collecting under Wis. Stat. ch. 153. State pages last read 29 December 2026. Page: https://davidkurland.github.io/state-discharge-data/states/wi/
 
-- Physician identifier: Yes. Files sold at a separate price carry NPIs for the attending and two other physicians; none labelled operating.
-- Operating physician: Partly, limited. Attending and other NPI; none operating
+- Physician identifier: Yes. Files sold at a separate price carry NPIs for the attending and two procedure physicians; the office says it has the attending or operating physician.
+- Operating physician: Yes. Office reply: enhanced file has the attending or operating physician; no field is labeled operating
 - Patient linkage: No. No patient identifier in layouts
 - Dates between stays: Not stated. The pages checked do not state which stay dates the researcher file carries.
 - Academic access: Yes. Purchase quarterly files
 - Cost, one year: $3,376 per year; physician files priced separately
 - Turnaround: Not stated
 - HCUP version (federal copy): Sold through the HCUP Central Distributor, 2012-2025. 2023 file: physician number not listed, revisit link listed. HCUP says Wisconsin 1990-2011 data are not available for purchase.
-- Ask the office (physician identifier): Can the researcher file carry an operating physician identifier, as an NPI or a masked number? Office: Wisconsin Hospital Association Information Center. Contact: whainfocenter@wha.org. Page: https://www.whainfocenter.com/data-products/data-sets
 
 ### Wisconsin: Access route
 
@@ -6467,11 +6461,9 @@ Source: Wis. Stat. 153.45 https://docs.legis.wisconsin.gov/statutes/statutes/153
 
 Status: Read on source
 
-Physician-enhanced files: attending and two 'other (procedure)' physicians with NPI, Wisconsin licence, UPIN, name, specialty. Enhancement priced separately ($1,188 per data type, Tier 1). No field labelled operating in the released layout. Standard files carry specialty codes only. tblPhysician note mentions OHO availability from 2023 Q1.
+Yes. The WHA Information Center told us by email on 29 December 2026 that its physician-enhanced data set carries the attending or operating physician's NPI. The layout names the fields attending physician and first and second Other (Procedure) Physician. Each physician field comes with NPI, Wisconsin license number, UPIN, name and specialty code. The layout has no field labeled operating; reading a procedure physician field as the operating physician is an inference from the office's reply. The enhancement is priced separately ($1,188 per data type, Tier 1). Before the reply, public pages showed: Physician-enhanced files: attending and two 'other (procedure)' physicians with NPI, Wisconsin license, UPIN, name, specialty. (source: https://whainfocenter.com/getmedia/c0823cd4-d962-4929-89c6-ad8729d693ec/Section3_RELLayout.pdf)
 
-Source: Data Set Documentation, Relational Layout (tblPhysician) https://whainfocenter.com/getmedia/c0823cd4-d962-4929-89c6-ad8729d693ec/Section3_RELLayout.pdf
-
-> "OTH1_NPI NPI of Physician"
+Source: Office reply by email, 29 December 2026 (source date 2026-12-29)
 
 ### Wisconsin: Patient linkage
 

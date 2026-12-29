@@ -2,7 +2,7 @@
 
 > We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.
 
-Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 28 December 2026. Version 1.0, built 2026-12-28.
+Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 29 December 2026. Version 1.0, built 2026-12-29.
 
 The marks describe only a file requested from the state or its appointed organization, never the HCUP copy.
 
@@ -34,7 +34,7 @@ Cite as: Kurland DB. State hospital discharge data for researchers: what each st
 
 - [Alabama](https://davidkurland.github.io/state-discharge-data/states/al/): Physician identifier: Partly, unconfirmed; Patient linkage: Unknown; Academic access: Yes
 - [Alaska](https://davidkurland.github.io/state-discharge-data/states/ak/): Physician identifier: No; Patient linkage: Yes; Academic access: Yes
-- [Arizona](https://davidkurland.github.io/state-discharge-data/states/az/): Physician identifier: Partly, unconfirmed; Patient linkage: Partly, unconfirmed; Academic access: Yes
+- [Arizona](https://davidkurland.github.io/state-discharge-data/states/az/): Physician identifier: Yes; Patient linkage: Partly, unconfirmed; Academic access: Yes
 - [Arkansas](https://davidkurland.github.io/state-discharge-data/states/ar/): Physician identifier: No; Patient linkage: No; Academic access: Yes
 - [California](https://davidkurland.github.io/state-discharge-data/states/ca/): Physician identifier: No; Patient linkage: Yes; Academic access: Yes
 - [Colorado](https://davidkurland.github.io/state-discharge-data/states/co/): Physician identifier: Unknown; Patient linkage: Unknown; Academic access: Partly, unconfirmed

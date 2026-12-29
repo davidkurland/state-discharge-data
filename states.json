@@ -2,7 +2,7 @@
  "name": "State discharge data scorecard",
  "url": "https://davidkurland.github.io/state-discharge-data/",
  "version": "1.0",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "caution": "Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay.",
  "citation": "Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://davidkurland.github.io/state-discharge-data/",
  "mark_definitions": {
@@ -410,13 +410,13 @@
    "program": "Arizona Hospital Discharge Data",
    "agency": "Arizona Department of Health Services (ADHS)",
    "url": "https://davidkurland.github.io/state-discharge-data/states/az/",
-   "state_pages_last_read": "2026-12-24",
+   "state_pages_last_read": "2026-12-29",
    "marks": {
     "physician": {
      "label": "Physician identifier",
-     "mark": "Partly",
-     "partly_kind": "unconfirmed",
-     "reason": "Hospitals must submit the operating provider's NPI; its release in the Limited Data Set is not confirmed.",
+     "mark": "Yes",
+     "partly_kind": null,
+     "reason": "Office reply: operating provider NPI can be released in the Limited Data Set",
      "sources_conflict": false
     },
     "linkage": {
@@ -435,9 +435,9 @@
     }
    },
    "operating_physician": {
-    "value": "Partly",
-    "partly_kind": "unconfirmed",
-    "reason": "Operating NPI collected; Limited Data Set release not confirmed"
+    "value": "Yes",
+    "partly_kind": null,
+    "reason": "Office reply: operating provider NPI can be released in the Limited Data Set"
    },
    "dates_between_stays": {
     "value": "Not stated",
@@ -447,12 +447,6 @@
    "turnaround": "Reply aimed within 10 business days",
    "hcup_version": "Sold through the HCUP Central Distributor, 1990-2025. 2023 file: physician number listed, revisit link not listed.",
    "questions_for_the_office": {
-    "physician": {
-     "question": "Does the Limited Data Set include the operating provider NPI, and is a data dictionary available?",
-     "office": "Arizona Department of Health Services, Hospital Discharge Data program",
-     "contact": "602-542-1025; dataportal@azdhs.gov",
-     "url": "https://data.azdhs.gov/data-assets/submit-request"
-    },
     "linkage": {
      "question": "Can a Limited Data Set, or a file approved by a review board, include a key that links one patient across hospitals and years?",
      "office": "Arizona Department of Health Services, Hospital Discharge Data program",
@@ -547,13 +541,13 @@
     },
     "surgeon_id": {
      "label": "Physician identifier",
-     "value": "Collected: operating provider name, NPI and licence number. Release in the Limited Data Set is not confirmed.",
-     "detail": "Hospitals must send the operating NPI for inpatient stays with a procedure. Collected is not released. The Public Use File carries licensing-board codes only, with no physician identifier.",
+     "value": "Yes. The department told us by email on 29 December 2026 that the operating provider NPI can be released to requesters of the Limited Data Set.",
+     "detail": "The department keeps no data dictionary of its own for provider NPI values; it says they can be searched online. The Public Use File carries licensing-board codes only, with no physician identifier. Before the reply, public pages showed: Collected: operating provider name, NPI and license number. Release in the Limited Data Set is not confirmed. (source: https://www.azdhs.gov/documents/preparedness/public-health-statistics/hospital-discharge-data/reporting-requirements/hospital-discharge-data-reporting.pdf)",
      "status": "Read on source",
-     "source_url": "https://www.azdhs.gov/documents/preparedness/public-health-statistics/hospital-discharge-data/reporting-requirements/hospital-discharge-data-reporting.pdf",
-     "source_title": "Arizona Hospital Discharge Data Reporting Specifications Manual",
-     "source_date": "2023 Transmittal, 10/17/23",
-     "quote": "The unique National Provider Identification number assigned to the Operating Provider.",
+     "source_url": null,
+     "source_title": "Office reply by email, 29 December 2026",
+     "source_date": "2026-12-29",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
@@ -5664,7 +5658,7 @@
    "program": "Hospital Universal Billing (UB-04) database, limited data sets; Nevada Compare Care website",
    "agency": "Nevada DHHS / Nevada Health Authority (formerly DHCFP program); data vendor Comagine Health since 2023 (previously UNLV CHIA)",
    "url": "https://davidkurland.github.io/state-discharge-data/states/nv/",
-   "state_pages_last_read": "2026-12-24",
+   "state_pages_last_read": "2026-12-29",
    "marks": {
     "physician": {
      "label": "Physician identifier",
@@ -5684,7 +5678,7 @@
      "label": "Academic access",
      "mark": "Yes",
      "partly_kind": null,
-     "reason": "State report: limited data sets available to researchers",
+     "reason": "State is moving researcher files to HCUP, which sells them",
      "sources_conflict": false
     }
    },
@@ -5717,13 +5711,13 @@
    "fields": {
     "access_route": {
      "label": "Access route",
-     "value": "Limited data set by request to the state, through a data sharing/use agreement. Separate public quarterly claims downloads on Nevada Compare Care.",
-     "detail": "Request contact in the report: data@dhhs.nv.gov. No request form or application page found. The public downloads are described as files for comparing hospitals and surgeons by volume, stay and charges.",
+     "value": "The state told us by email on 29 December 2026 that it will stop providing limited data sets to researchers and is moving them to the federal HCUP program, which will sell them.",
+     "detail": "The reply gave no date for the move. The office signs as the Nevada Health Authority. The office has asked HCUP whether the files carry a physician identifier and a patient key. Before the reply, public pages showed: Limited data set by request to the state, through a data sharing/use agreement. Separate public quarterly claims downloads on Nevada Compare Care. (source: https://www.leg.state.nv.us/Division/Research/Documents/RTTL_NRS449.520_2025.pdf)",
      "status": "Read on source",
-     "source_url": "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_NRS449.520_2025.pdf",
-     "source_title": "Report on Activities and Operations of Nevada Hospitals, October 1, 2025",
-     "source_date": "2025",
-     "quote": "Limited data sets are available to researchers through a data sharing/use agreement (DSA/DUA). To request limited data sets, please contact data@dhhs.nv.gov.",
+     "source_url": null,
+     "source_title": "Office reply by email, 29 December 2026",
+     "source_date": "2026-12-29",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
@@ -8180,7 +8174,7 @@
     "surgeon_id": {
      "label": "Physician identifier",
      "value": "Standard file: specialty code only. Restricted, with DOC approval: actual or encrypted ID for attending and other professionals.",
-     "detail": "The restricted-data application offers Attending and Other, each actual or encrypted; no operating field is listed. Hospitals report Attending, Other and Other by NPI, SC licence or Social Security number. The standard file's specialty code covers attending, surgical and other physicians. In August 2021 the Council approved release of the health care professional NPI to Harvard researchers (https://rfa.sc.gov/media/7336). No document read states that an Other slot is the operating physician.",
+     "detail": "The restricted-data application offers Attending and Other, each actual or encrypted; no operating field is listed. Hospitals report Attending, Other and Other by NPI, SC licence or Social Security number. The standard file's specialty code covers attending, surgical and other physicians. In August 2021 the Council approved release of the health care professional NPI to Harvard researchers (https://rfa.sc.gov/media/7336). No document read states that an Other slot is the operating physician. The office confirmed by email on 29 December 2026 that physician information is restricted and released with Data Oversight Council approval.",
      "status": "Read on source",
      "source_url": "https://rfa.sc.gov/media/10871",
      "source_title": "SC DOC Release Protocol, restricted elements and Appendix A (choices from RFA Application for Restricted Data, https://rfa.sc.gov/media/4033)",
@@ -9843,13 +9837,13 @@
    "program": "WHAIC quarterly discharge data sets (WIpop)",
    "agency": "Wisconsin Hospital Association Information Center (WHAIC), collecting under Wis. Stat. ch. 153",
    "url": "https://davidkurland.github.io/state-discharge-data/states/wi/",
-   "state_pages_last_read": "2026-12-24",
+   "state_pages_last_read": "2026-12-29",
    "marks": {
     "physician": {
      "label": "Physician identifier",
      "mark": "Yes",
      "partly_kind": null,
-     "reason": "Files sold at a separate price carry NPIs for the attending and two other physicians; none labelled operating.",
+     "reason": "Files sold at a separate price carry NPIs for the attending and two procedure physicians; the office says it has the attending or operating physician.",
      "sources_conflict": false
     },
     "linkage": {
@@ -9868,9 +9862,9 @@
     }
    },
    "operating_physician": {
-    "value": "Partly",
-    "partly_kind": "limited",
-    "reason": "Attending and other NPI; none operating"
+    "value": "Yes",
+    "partly_kind": null,
+    "reason": "Office reply: enhanced file has the attending or operating physician; no field is labeled operating"
    },
    "dates_between_stays": {
     "value": "Not stated",
@@ -9879,14 +9873,7 @@
    "cost_one_year": "$3,376 per year; physician files priced separately",
    "turnaround": "Not stated",
    "hcup_version": "Sold through the HCUP Central Distributor, 2012-2025. 2023 file: physician number not listed, revisit link listed. HCUP says Wisconsin 1990-2011 data are not available for purchase.",
-   "questions_for_the_office": {
-    "physician": {
-     "question": "Can the researcher file carry an operating physician identifier, as an NPI or a masked number?",
-     "office": "Wisconsin Hospital Association Information Center",
-     "contact": "whainfocenter@wha.org",
-     "url": "https://www.whainfocenter.com/data-products/data-sets"
-    }
-   },
+   "questions_for_the_office": {},
    "fields": {
     "access_route": {
      "label": "Access route",
@@ -9974,13 +9961,13 @@
     },
     "surgeon_id": {
      "label": "Physician identifier",
-     "value": "Physician-enhanced files: attending and two 'other (procedure)' physicians with NPI, Wisconsin licence, UPIN, name, specialty.",
-     "detail": "Enhancement priced separately ($1,188 per data type, Tier 1). No field labelled operating in the released layout. Standard files carry specialty codes only. tblPhysician note mentions OHO availability from 2023 Q1.",
+     "value": "Yes. The WHA Information Center told us by email on 29 December 2026 that its physician-enhanced data set carries the attending or operating physician's NPI. The layout names the fields attending physician and first and second Other (Procedure) Physician.",
+     "detail": "Each physician field comes with NPI, Wisconsin license number, UPIN, name and specialty code. The layout has no field labeled operating; reading a procedure physician field as the operating physician is an inference from the office's reply. The enhancement is priced separately ($1,188 per data type, Tier 1). Before the reply, public pages showed: Physician-enhanced files: attending and two 'other (procedure)' physicians with NPI, Wisconsin license, UPIN, name, specialty. (source: https://whainfocenter.com/getmedia/c0823cd4-d962-4929-89c6-ad8729d693ec/Section3_RELLayout.pdf)",
      "status": "Read on source",
-     "source_url": "https://whainfocenter.com/getmedia/c0823cd4-d962-4929-89c6-ad8729d693ec/Section3_RELLayout.pdf",
-     "source_title": "Data Set Documentation, Relational Layout (tblPhysician)",
-     "source_date": null,
-     "quote": "OTH1_NPI NPI of Physician",
+     "source_url": null,
+     "source_title": "Office reply by email, 29 December 2026",
+     "source_date": "2026-12-29",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
