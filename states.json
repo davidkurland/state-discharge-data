@@ -410,7 +410,7 @@
    "program": "Arizona Hospital Discharge Data",
    "agency": "Arizona Department of Health Services (ADHS)",
    "url": "https://statedata.davidkurlandmd.com/states/az/",
-   "state_pages_last_read": "2026-12-29",
+   "state_pages_last_read": "2026-12-30",
    "marks": {
     "physician": {
      "label": "Physician identifier",
@@ -422,8 +422,8 @@
     "linkage": {
      "label": "Patient linkage",
      "mark": "Partly",
-     "partly_kind": "unconfirmed",
-     "reason": "Patient identifiers collected; release of linking key not confirmed",
+     "partly_kind": "limited",
+     "reason": "Office reply: a patient linking key can be created; including it needs review board approval",
      "sources_conflict": false
     },
     "academic": {
@@ -446,14 +446,7 @@
    "cost_one_year": "Not published",
    "turnaround": "Reply aimed within 10 business days",
    "hcup_version": "Sold through the HCUP Central Distributor, 1990-2025. 2023 file: physician number listed, revisit link not listed.",
-   "questions_for_the_office": {
-    "linkage": {
-     "question": "Can a Limited Data Set, or a file approved by a review board, include a key that links one patient across hospitals and years?",
-     "office": "Arizona Department of Health Services, Hospital Discharge Data program",
-     "contact": "602-542-1025; dataportal@azdhs.gov",
-     "url": "https://data.azdhs.gov/data-assets/submit-request"
-    }
-   },
+   "questions_for_the_office": {},
    "fields": {
     "access_route": {
      "label": "Access route",
@@ -565,13 +558,13 @@
     },
     "patient_linkage": {
      "label": "Patient linkage",
-     "value": "Collected: name, birth date, medical record number, last four social security digits. Release of a linking key is not confirmed.",
-     "detail": "Collected is not released. A study with ADHS authors matched 2015 discharge records to ambulance records by name and birth date (PMID 30973796, https://doi.org/10.1080/10903127.2019.1604925). The Public Use File lists no patient identifier.",
+     "value": "Partly. The department told us by email on 30 December 2026 that it can create a patient-level key that links one patient's records across hospitals and years. Including the key is not guaranteed: it is subject to review and approval by the Human Subjects Review Board.",
+     "detail": "Before the reply, public pages showed: Collected: name, birth date, medical record number, last four social security digits. Release of a linking key is not confirmed. Collected is not released. A study with ADHS authors matched 2015 discharge records to ambulance records by name and birth date (PMID 30973796, https://doi.org/10.1080/10903127.2019.1604925). The Public Use File lists no patient identifier. (source: https://www.azdhs.gov/documents/preparedness/public-health-statistics/hospital-discharge-data/reporting-requirements/hospital-discharge-data-reporting.pdf)",
      "status": "Read on source",
-     "source_url": "https://www.azdhs.gov/documents/preparedness/public-health-statistics/hospital-discharge-data/reporting-requirements/hospital-discharge-data-reporting.pdf",
-     "source_title": "Arizona Hospital Discharge Data Reporting Specifications Manual",
-     "source_date": "2023 Transmittal, 10/17/23",
-     "quote": "The last 4 digits of the social security number of the patient.",
+     "source_url": null,
+     "source_title": "Office reply by email, 30 December 2026",
+     "source_date": "2026-12-30",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
@@ -2001,7 +1994,7 @@
    "program": "Georgia Discharge Data System (GDDS), run by GHA for state-mandated reporting",
    "agency": "Georgia Department of Public Health (DPH); Georgia Hospital Association (GHA)",
    "url": "https://statedata.davidkurlandmd.com/states/ga/",
-   "state_pages_last_read": "2026-12-24",
+   "state_pages_last_read": "2026-12-30",
    "marks": {
     "physician": {
      "label": "Physician identifier",
@@ -2046,27 +2039,27 @@
     },
     "linkage": {
      "question": "Can a researcher receive the longitudinal patient code that links stays in the discharge data?",
-     "office": "Georgia Department of Community Health, Office of Health Planning",
-     "contact": "404-656-0409; HealthPlanningInfo@dch.ga.gov",
-     "url": "https://dch.georgia.gov/node/7671"
+     "office": "Georgia Hospital Association (the Department of Community Health referred us there by email on 30 December 2026)",
+     "contact": "",
+     "url": "https://www.gha.org"
     },
     "academic": {
      "question": "Can a university researcher sign a data agreement for record-level discharge data, and what are the fee and delivery time?",
-     "office": "Georgia Department of Community Health, Office of Health Planning",
-     "contact": "404-656-0409; HealthPlanningInfo@dch.ga.gov",
-     "url": "https://dch.georgia.gov/node/7671"
+     "office": "Georgia Hospital Association (the Department of Community Health referred us there by email on 30 December 2026)",
+     "contact": "",
+     "url": "https://www.gha.org"
     }
    },
    "fields": {
     "access_route": {
      "label": "Access route",
-     "value": "Community Health lists a hospital marketshare database with discharge data, under a signed agreement. GHA points researchers to HCUP.",
-     "detail": "The form does not say whether the database is record-level or open to academic studies. O.C.G.A. 31-7-284(a) (unofficial Onecle copy, last modified 2016) authorizes disclosure of nonpatient-specific data. PMID 30402557 reports patient-level 2010 to 2014 files obtained from the Department of Public Health. HCUP version: bought through the federal Central Distributor.",
+     "value": "Community Health told us by email on 30 December 2026 that any available information on its market share data is in its online health planning databases, and that the Georgia Hospital Association would have more recent and comprehensive discharge data. GHA's public pages point researchers to HCUP.",
+     "detail": "The department's databases: https://dch.georgia.gov/health-planning-databases . The association: https://www.gha.org . Before the reply, public pages showed: Community Health lists a hospital marketshare database with discharge data, under a signed agreement. GHA points researchers to HCUP. The form does not say whether the database is record-level or open to academic studies. O.C.G.A. 31-7-284(a) (unofficial Onecle copy, last modified 2016) authorizes disclosure of nonpatient-specific data. PMID 30402557 reports patient-level 2010 to 2014 files obtained from the Department of Public Health. HCUP version: bought through the federal Central Distributor. (source: https://dch.georgia.gov/document/document/ohp-open-records-form-2025-8-1-2025-fillable/download)",
      "status": "Read on source",
-     "source_url": "https://dch.georgia.gov/document/document/ohp-open-records-form-2025-8-1-2025-fillable/download",
-     "source_title": "Health Planning/Certificate of Need Open Records Request Form, Georgia DCH",
-     "source_date": "2025-08-01",
-     "quote": "Hospital Marketshare Database - Contains hospital discharge data, requires signed data agreement.",
+     "source_url": null,
+     "source_title": "Office reply by email, 30 December 2026",
+     "source_date": "2026-12-30",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
