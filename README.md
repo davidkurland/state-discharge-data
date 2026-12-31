@@ -2,7 +2,7 @@
 
 What each US state's hospital discharge data program offers researchers, as described on public pages: a physician identifier, patient linkage, access for outside academics, cost and terms, with the source for each fact.
 
-Site: https://davidkurland.github.io/state-discharge-data/
+Site: https://statedata.davidkurlandmd.com/
 
 Unofficial. No state agency or HCUP reviewed or endorsed this site. Confirm every fact with the agency before you apply.
 

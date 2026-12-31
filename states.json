@@ -1,10 +1,10 @@
 {
  "name": "State discharge data scorecard",
- "url": "https://data.davidkurlandmd.com/",
+ "url": "https://statedata.davidkurlandmd.com/",
  "version": "1.0",
  "built": "2026-12-31",
  "caution": "Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay.",
- "citation": "Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://data.davidkurlandmd.com/",
+ "citation": "Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://statedata.davidkurlandmd.com/",
  "mark_definitions": {
   "Physician identifier": "Yes: an official document about the researcher file shows a field that identifies an individual physician, in any role, and a researcher can get it, with or without an extra approval. Partly: hospitals report the field and release is not confirmed, a document says the field is withheld or rarely given, sources conflict, or the kind of identifier is not stated. No: an official document about the researcher file shows the field absent. Terms that bar naming physicians do not lower this mark. We show the operating physician as a separate fact.",
   "Patient linkage": "Yes: a key can link one patient's visits across hospitals, with or without an extra approval. Partly: the key works inside one hospital or a short window, or release is not confirmed. A record number that each hospital assigns, as the only patient key, is Partly. No: an official document about the researcher file shows no key. The mark rates whether one patient can be followed across hospitals over time. A state marked Partly may still serve a short-window readmission study: Virginia's page says how. Each state page also shows, as a separate fact, what the file gives for the dates between stays.",
@@ -16,7 +16,7 @@
    "name": "Alabama",
    "program": "Hospital Discharge Data System",
    "agency": "Alabama Department of Public Health (ADPH)",
-   "url": "https://data.davidkurlandmd.com/states/al/",
+   "url": "https://statedata.davidkurlandmd.com/states/al/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -219,7 +219,7 @@
    "name": "Alaska",
    "program": "Alaska Health Facilities Data Reporting Program (HFDR)",
    "agency": "Alaska Department of Health, Division of Public Health, Health Analytics and Vital Records Section (HAVRS); data clearinghouse: Hospital Industry Data Institute (HIDI)",
-   "url": "https://data.davidkurlandmd.com/states/ak/",
+   "url": "https://statedata.davidkurlandmd.com/states/ak/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -409,7 +409,7 @@
    "name": "Arizona",
    "program": "Arizona Hospital Discharge Data",
    "agency": "Arizona Department of Health Services (ADHS)",
-   "url": "https://data.davidkurlandmd.com/states/az/",
+   "url": "https://statedata.davidkurlandmd.com/states/az/",
    "state_pages_last_read": "2026-12-29",
    "marks": {
     "physician": {
@@ -606,7 +606,7 @@
    "name": "Arkansas",
    "program": "Hospital Discharge Data System (HDDS)",
    "agency": "Arkansas Department of Health (ADH)",
-   "url": "https://data.davidkurlandmd.com/states/ar/",
+   "url": "https://statedata.davidkurlandmd.com/states/ar/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -796,7 +796,7 @@
    "name": "California",
    "program": "HCAI patient-level data: Patient Discharge Data (PDD), Emergency Department (ED), Ambulatory Surgery (AS); Research Data Request",
    "agency": "California Department of Health Care Access and Information (HCAI)",
-   "url": "https://data.davidkurlandmd.com/states/ca/",
+   "url": "https://statedata.davidkurlandmd.com/states/ca/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -986,7 +986,7 @@
    "name": "Colorado",
    "program": "CHA Discharge Data Program (ODHIN); researcher route is CHA Custom Data Requests",
    "agency": "Colorado Hospital Association (CHA)",
-   "url": "https://data.davidkurlandmd.com/states/co/",
+   "url": "https://statedata.davidkurlandmd.com/states/co/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -1195,7 +1195,7 @@
    "name": "Connecticut",
    "program": "Hospital patient discharge and outpatient surgery data (Health Systems Planning)",
    "agency": "Department of Public Health, Health Systems Planning Data Unit (formerly Office of Health Strategy, sunset June 30, 2026)",
-   "url": "https://data.davidkurlandmd.com/states/ct/",
+   "url": "https://statedata.davidkurlandmd.com/states/ct/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -1398,7 +1398,7 @@
    "name": "Delaware",
    "program": "Hospital Discharge Data (Uniform Health Data Act, 16 Del. C. ch. 20)",
    "agency": "Delaware Health Statistics Center, Division of Public Health, DHSS (annual files collated by University of Delaware under contract)",
-   "url": "https://data.davidkurlandmd.com/states/de/",
+   "url": "https://statedata.davidkurlandmd.com/states/de/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -1607,7 +1607,7 @@
    "name": "District of Columbia",
    "program": "No DC Health research release program found; DC files sold through HCUP (partner: District of Columbia Hospital Association)",
    "agency": "DC Health (SHPDA) collects; HCUP Central Distributor sells",
-   "url": "https://data.davidkurlandmd.com/states/dc/",
+   "url": "https://statedata.davidkurlandmd.com/states/dc/",
    "state_pages_last_read": "2026-12-25",
    "marks": {
     "physician": {
@@ -1810,7 +1810,7 @@
    "name": "Florida",
    "program": "Florida hospital inpatient, ambulatory and emergency department patient data (Limited Data Set)",
    "agency": "Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency",
-   "url": "https://data.davidkurlandmd.com/states/fl/",
+   "url": "https://statedata.davidkurlandmd.com/states/fl/",
    "state_pages_last_read": "2026-12-28",
    "marks": {
     "physician": {
@@ -2000,7 +2000,7 @@
    "name": "Georgia",
    "program": "Georgia Discharge Data System (GDDS), run by GHA for state-mandated reporting",
    "agency": "Georgia Department of Public Health (DPH); Georgia Hospital Association (GHA)",
-   "url": "https://data.davidkurlandmd.com/states/ga/",
+   "url": "https://statedata.davidkurlandmd.com/states/ga/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -2209,7 +2209,7 @@
    "name": "Hawaii",
    "program": "Laulima Data Alliance hospital discharge data (voluntary, run by the hospital association)",
    "agency": "Laulima Data Alliance, a nonprofit subsidiary of the Healthcare Association of Hawaii (HAH)",
-   "url": "https://data.davidkurlandmd.com/states/hi/",
+   "url": "https://statedata.davidkurlandmd.com/states/hi/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -2418,7 +2418,7 @@
    "name": "Idaho",
    "program": "None found (no statewide hospital discharge data program located)",
    "agency": "None identified; Idaho Department of Health and Welfare was instructed in 2014 (HCR 49) to investigate creating a database",
-   "url": "https://data.davidkurlandmd.com/states/id/",
+   "url": "https://statedata.davidkurlandmd.com/states/id/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -2627,7 +2627,7 @@
    "name": "Illinois",
    "program": "IDPH Hospital Discharge Data (inpatient and outpatient)",
    "agency": "Illinois Department of Public Health (IDPH), Division of Patient Safety and Quality; collection agent: Illinois Health and Hospital Association (COMPdata)",
-   "url": "https://data.davidkurlandmd.com/states/il/",
+   "url": "https://statedata.davidkurlandmd.com/states/il/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -2824,7 +2824,7 @@
    "name": "Indiana",
    "program": "Indiana Hospital Discharge Data (IC 16-21-6-6)",
    "agency": "Indiana Department of Health (IDOH), Office of Data and Analytics; hospitals submit through the Indiana Hospital Association",
-   "url": "https://data.davidkurlandmd.com/states/in/",
+   "url": "https://statedata.davidkurlandmd.com/states/in/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -3033,7 +3033,7 @@
    "name": "Iowa",
    "program": "IHA statewide inpatient and outpatient discharge databases",
    "agency": "Iowa HHS; data held and sold by the Iowa Hospital Association (IHA)",
-   "url": "https://data.davidkurlandmd.com/states/ia/",
+   "url": "https://statedata.davidkurlandmd.com/states/ia/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -3242,7 +3242,7 @@
    "name": "Kansas",
    "program": "KHA Inpatient/Outpatient Database (Limited Data Set)",
    "agency": "Kansas Hospital Association (KHA), with Hospital Industry Data Institute (HIDI)",
-   "url": "https://data.davidkurlandmd.com/states/ks/",
+   "url": "https://statedata.davidkurlandmd.com/states/ks/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -3445,7 +3445,7 @@
    "name": "Kentucky",
    "program": "Health Facility and Services Data (HFSD) public use data sets",
    "agency": "Cabinet for Health and Family Services, Office of Data Analytics (ODA)",
-   "url": "https://data.davidkurlandmd.com/states/ky/",
+   "url": "https://statedata.davidkurlandmd.com/states/ky/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -3642,7 +3642,7 @@
    "name": "Louisiana",
    "program": "Louisiana Hospital Inpatient Discharge Database (LAHIDD)",
    "agency": "Louisiana Department of Health (LDH)",
-   "url": "https://data.davidkurlandmd.com/states/la/",
+   "url": "https://statedata.davidkurlandmd.com/states/la/",
    "state_pages_last_read": "2026-12-25",
    "marks": {
     "physician": {
@@ -3845,7 +3845,7 @@
    "name": "Maine",
    "program": "MHDO Hospital Encounter Data",
    "agency": "Maine Health Data Organization (MHDO)",
-   "url": "https://data.davidkurlandmd.com/states/me/",
+   "url": "https://statedata.davidkurlandmd.com/states/me/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -4035,7 +4035,7 @@
    "name": "Maryland",
    "program": "HSCRC hospital case mix data (inpatient and outpatient discharge data sets)",
    "agency": "Maryland Health Services Cost Review Commission (HSCRC)",
-   "url": "https://data.davidkurlandmd.com/states/md/",
+   "url": "https://statedata.davidkurlandmd.com/states/md/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -4225,7 +4225,7 @@
    "name": "Massachusetts",
    "program": "Massachusetts Case Mix (HIDD inpatient, OOD observation, ED)",
    "agency": "Center for Health Information and Analysis (CHIA)",
-   "url": "https://data.davidkurlandmd.com/states/ma/",
+   "url": "https://statedata.davidkurlandmd.com/states/ma/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -4415,7 +4415,7 @@
    "name": "Michigan",
    "program": "Michigan Inpatient Database (MIDB)",
    "agency": "Michigan Health & Hospital Association Service Corporation (MHASC), database owner; MDHHS uses it with permission",
-   "url": "https://data.davidkurlandmd.com/states/mi/",
+   "url": "https://statedata.davidkurlandmd.com/states/mi/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -4624,7 +4624,7 @@
    "name": "Minnesota",
    "program": "Minnesota Hospital Discharge Data (MNHDD)",
    "agency": "Minnesota Hospital Association (MHA), maintainer; Minnesota Department of Health (MDH) receives data from MHA",
-   "url": "https://data.davidkurlandmd.com/states/mn/",
+   "url": "https://statedata.davidkurlandmd.com/states/mn/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -4833,7 +4833,7 @@
    "name": "Mississippi",
    "program": "Hospital Discharge Data System (HDDS), Mississippi Healthcare Data Registry System",
    "agency": "Mississippi State Department of Health (MSDH)",
-   "url": "https://data.davidkurlandmd.com/states/ms/",
+   "url": "https://statedata.davidkurlandmd.com/states/ms/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -5036,7 +5036,7 @@
    "name": "Missouri",
    "program": "Patient Abstract System (PAS)",
    "agency": "Missouri Department of Health and Senior Services (DHSS)",
-   "url": "https://data.davidkurlandmd.com/states/mo/",
+   "url": "https://statedata.davidkurlandmd.com/states/mo/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -5245,7 +5245,7 @@
    "name": "Montana",
    "program": "Montana Hospital Discharge Data System (MHDDS)",
    "agency": "Montana DPHHS, Public Health and Safety Division; data supplied by the Montana Hospital Association",
-   "url": "https://data.davidkurlandmd.com/states/mt/",
+   "url": "https://statedata.davidkurlandmd.com/states/mt/",
    "state_pages_last_read": "2026-12-28",
    "marks": {
     "physician": {
@@ -5448,7 +5448,7 @@
    "name": "Nebraska",
    "program": "Hospital discharge data (collected by the Nebraska Hospital Association; DHHS receives a feed)",
    "agency": "Nebraska DHHS, Division of Public Health; Nebraska Hospital Association (NHA)",
-   "url": "https://data.davidkurlandmd.com/states/ne/",
+   "url": "https://statedata.davidkurlandmd.com/states/ne/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -5657,7 +5657,7 @@
    "name": "Nevada",
    "program": "Hospital Universal Billing (UB-04) database, limited data sets; Nevada Compare Care website",
    "agency": "Nevada DHHS / Nevada Health Authority (formerly DHCFP program); data vendor Comagine Health since 2023 (previously UNLV CHIA)",
-   "url": "https://data.davidkurlandmd.com/states/nv/",
+   "url": "https://statedata.davidkurlandmd.com/states/nv/",
    "state_pages_last_read": "2026-12-29",
    "marks": {
     "physician": {
@@ -5860,7 +5860,7 @@
    "name": "New Hampshire",
    "program": "Uniform Healthcare Facility Discharge Data Set (UHFDDS)",
    "agency": "NH Department of Health and Human Services (Health Statistics & Informatics); collection contracted to NH Hospital Association and Connecticut Hospital Association",
-   "url": "https://data.davidkurlandmd.com/states/nh/",
+   "url": "https://statedata.davidkurlandmd.com/states/nh/",
    "state_pages_last_read": "2026-12-25",
    "marks": {
     "physician": {
@@ -6057,7 +6057,7 @@
    "name": "New Jersey",
    "program": "NJ Hospital Discharge Data Collection System (NJDDCS, UB data); research release through NJDOH confidential data or Rutgers iPHD",
    "agency": "New Jersey Department of Health (Office of Health Care Quality Assessment); iPHD operated by Rutgers Center for State Health Policy",
-   "url": "https://data.davidkurlandmd.com/states/nj/",
+   "url": "https://statedata.davidkurlandmd.com/states/nj/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -6254,7 +6254,7 @@
    "name": "New Mexico",
    "program": "Hospital Inpatient Discharge Data (HIDD), Health Information System",
    "agency": "New Mexico Department of Health, Health Systems Epidemiology Program",
-   "url": "https://data.davidkurlandmd.com/states/nm/",
+   "url": "https://statedata.davidkurlandmd.com/states/nm/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -6463,7 +6463,7 @@
    "name": "New York",
    "program": "SPARCS (Statewide Planning and Research Cooperative System)",
    "agency": "New York State Department of Health",
-   "url": "https://data.davidkurlandmd.com/states/ny/",
+   "url": "https://statedata.davidkurlandmd.com/states/ny/",
    "state_pages_last_read": "2026-12-25",
    "marks": {
     "physician": {
@@ -6653,7 +6653,7 @@
    "name": "North Carolina",
    "program": "NC Hospital Discharge Data (research access through UNC Sheps Center)",
    "agency": "NC DHHS Division of Health Service Regulation (certifies statewide data processor); research requests handled by UNC Cecil G. Sheps Center",
-   "url": "https://data.davidkurlandmd.com/states/nc/",
+   "url": "https://statedata.davidkurlandmd.com/states/nc/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -6862,7 +6862,7 @@
    "name": "North Dakota",
    "program": "No state discharge database or researcher release program found",
    "agency": "North Dakota Department of Health and Human Services (formerly Department of Health); no release program found",
-   "url": "https://data.davidkurlandmd.com/states/nd/",
+   "url": "https://statedata.davidkurlandmd.com/states/nd/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -7071,7 +7071,7 @@
    "name": "Ohio",
    "program": "OHA Data Program (Statewide Inpatient and Outpatient Databases)",
    "agency": "Ohio Hospital Association (OHA), a private hospital association",
-   "url": "https://data.davidkurlandmd.com/states/oh/",
+   "url": "https://statedata.davidkurlandmd.com/states/oh/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -7274,7 +7274,7 @@
    "name": "Oklahoma",
    "program": "Discharge Public Use Data Files (PUDF), Health Care Information",
    "agency": "Oklahoma State Department of Health, Center for Health Statistics",
-   "url": "https://data.davidkurlandmd.com/states/ok/",
+   "url": "https://statedata.davidkurlandmd.com/states/ok/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -7464,7 +7464,7 @@
    "name": "Oregon",
    "program": "Hospital and Emergency Department Discharge Data (Hospital Reporting Program)",
    "agency": "Oregon Health Authority, Office of Health Analytics (data vendor: Apprise Health Insights)",
-   "url": "https://data.davidkurlandmd.com/states/or/",
+   "url": "https://statedata.davidkurlandmd.com/states/or/",
    "state_pages_last_read": "2026-12-28",
    "marks": {
     "physician": {
@@ -7654,7 +7654,7 @@
    "name": "Pennsylvania",
    "program": "PHC4 data requests (standard and custom discharge data)",
    "agency": "Pennsylvania Health Care Cost Containment Council (PHC4)",
-   "url": "https://data.davidkurlandmd.com/states/pa/",
+   "url": "https://statedata.davidkurlandmd.com/states/pa/",
    "state_pages_last_read": "2026-12-25",
    "marks": {
     "physician": {
@@ -7844,7 +7844,7 @@
    "name": "Rhode Island",
    "program": "Rhode Island Hospital Discharge Data Program",
    "agency": "Rhode Island Department of Health (RIDOH), Center for Health Data & Analysis",
-   "url": "https://data.davidkurlandmd.com/states/ri/",
+   "url": "https://statedata.davidkurlandmd.com/states/ri/",
    "state_pages_last_read": "2026-12-28",
    "marks": {
     "physician": {
@@ -8041,7 +8041,7 @@
    "name": "South Carolina",
    "program": "Medical encounter data released under Data Oversight Council (DOC) protocol, S.C. Code 44-6-170",
    "agency": "Revenue and Fiscal Affairs Office (RFA), Data Integration and Analysis Division",
-   "url": "https://data.davidkurlandmd.com/states/sc/",
+   "url": "https://statedata.davidkurlandmd.com/states/sc/",
    "state_pages_last_read": "2026-12-25",
    "marks": {
     "physician": {
@@ -8238,7 +8238,7 @@
    "name": "South Dakota",
    "program": "SDAHO Statewide Inpatient and Outpatient Databases (no public research data program found)",
    "agency": "South Dakota Association of Healthcare Organizations (SDAHO), intermediary for the South Dakota Department of Health",
-   "url": "https://data.davidkurlandmd.com/states/sd/",
+   "url": "https://statedata.davidkurlandmd.com/states/sd/",
    "state_pages_last_read": "2026-12-28",
    "marks": {
     "physician": {
@@ -8447,7 +8447,7 @@
    "name": "Tennessee",
    "program": "Hospital Discharge Data System (HDDS)",
    "agency": "Tennessee Department of Health",
-   "url": "https://data.davidkurlandmd.com/states/tn/",
+   "url": "https://statedata.davidkurlandmd.com/states/tn/",
    "state_pages_last_read": "2026-12-25",
    "marks": {
     "physician": {
@@ -8656,7 +8656,7 @@
    "name": "Texas",
    "program": "Texas Health Care Information Collection (THCIC) hospital discharge data",
    "agency": "Texas Department of State Health Services (DSHS), Center for Health Statistics",
-   "url": "https://data.davidkurlandmd.com/states/tx/",
+   "url": "https://statedata.davidkurlandmd.com/states/tx/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -8846,7 +8846,7 @@
    "name": "Utah",
    "program": "Utah Healthcare Facility Database (HFD)",
    "agency": "Utah Department of Health and Human Services, Office of Health Care Statistics (staff to the Utah Health Data Committee)",
-   "url": "https://data.davidkurlandmd.com/states/ut/",
+   "url": "https://statedata.davidkurlandmd.com/states/ut/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -9049,7 +9049,7 @@
    "name": "Vermont",
    "program": "Vermont Uniform Hospital Discharge Data Set (VUHDDS)",
    "agency": "Green Mountain Care Board (GMCB)",
-   "url": "https://data.davidkurlandmd.com/states/vt/",
+   "url": "https://statedata.davidkurlandmd.com/states/vt/",
    "state_pages_last_read": "2026-12-25",
    "marks": {
     "physician": {
@@ -9246,7 +9246,7 @@
    "name": "Virginia",
    "program": "Virginia Patient Level Data System; Hospital Discharge Data (Patient-Level Data, PUF1)",
    "agency": "Virginia Health Information (VHI), the nonprofit appointed under Code of Virginia Title 32.1, Chapter 7.2",
-   "url": "https://data.davidkurlandmd.com/states/va/",
+   "url": "https://statedata.davidkurlandmd.com/states/va/",
    "state_pages_last_read": "2026-12-25",
    "marks": {
     "physician": {
@@ -9443,7 +9443,7 @@
    "name": "Washington",
    "program": "Comprehensive Hospital Abstract Reporting System (CHARS)",
    "agency": "Washington State Department of Health (DOH), Center for Health Statistics",
-   "url": "https://data.davidkurlandmd.com/states/wa/",
+   "url": "https://statedata.davidkurlandmd.com/states/wa/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -9633,7 +9633,7 @@
    "name": "West Virginia",
    "program": "Hospital Inpatient Data System (Uniform Billing data)",
    "agency": "West Virginia Health Care Authority",
-   "url": "https://data.davidkurlandmd.com/states/wv/",
+   "url": "https://statedata.davidkurlandmd.com/states/wv/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
@@ -9836,7 +9836,7 @@
    "name": "Wisconsin",
    "program": "WHAIC quarterly discharge data sets (WIpop)",
    "agency": "Wisconsin Hospital Association Information Center (WHAIC), collecting under Wis. Stat. ch. 153",
-   "url": "https://data.davidkurlandmd.com/states/wi/",
+   "url": "https://statedata.davidkurlandmd.com/states/wi/",
    "state_pages_last_read": "2026-12-29",
    "marks": {
     "physician": {
@@ -10026,7 +10026,7 @@
    "name": "Wyoming",
    "program": "Wyoming Hospital Association Discharge Dataset (hospital reporting voluntary per WDH); no state-run request program found",
    "agency": "Wyoming Hospital Association (holder); Wyoming Department of Health (user of the data)",
-   "url": "https://data.davidkurlandmd.com/states/wy/",
+   "url": "https://statedata.davidkurlandmd.com/states/wy/",
    "state_pages_last_read": "2026-12-24",
    "marks": {
     "physician": {
