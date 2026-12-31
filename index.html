@@ -1147,7 +1147,7 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
         <ul class="props">
           <li><h3>One page per state</h3><p>12 fields on each page, from access route and cost to identifiers and years.</p></li>
           <li><h3>Three marks</h3><p>Physician identifier, patient linkage and academic access. Each state page shows the operating physician as a separate fact. Each mark is a symbol and a word:</p><p class="keyline"><span class="mk"><span class="pip v-yes" aria-hidden="true"><svg class="g"><use href="#g-yes"/></svg></span>Yes</span><span class="mk"><span class="pip v-partial" aria-hidden="true"><svg class="g"><use href="#g-partial"/></svg></span>Partly</span><span class="mk"><span class="pip v-no" aria-hidden="true"><svg class="g"><use href="#g-no"/></svg></span>No</span><span class="mk"><span class="pip v-unknown" aria-hidden="true"><svg class="g"><use href="#g-unknown"/></svg></span>Unknown</span></p></li>
-          <li><h3>A source behind each fact</h3><p>Each field links its source where we found one, and quotes it where a quote exists. Each state page gives the date we last read its pages.</p></li>
+          <li><h3>A source behind each fact</h3><p>Each field links its source where we found one, and quotes it where a quote exists. Each state page gives the date it was last updated.</p></li>
           <li><h3>A question for each gap</h3><p>For most marks left Partly or Unknown, the state page gives the question to ask and the office to ask.</p></li>
         </ul>
         <p class="limits"><b>Limits.</b> This site is unofficial, and nobody has contacted the offices. 609 of 612 fields had a second reading. Some cells rest on a copy or a search preview because the agency page would not open; those cells say so. Prices can be old. Confirm each fact with the agency.</p>
@@ -1299,7 +1299,7 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
   <article class="wrap prose">
     <p class="kicker">Method and limits</p>
     <h1>How to read this site</h1>
-    <p class="lead">We read public pages from state agencies and the bodies that hold their data. Where an agency page would not open, some cells rest on an unofficial copy of a rule or a search-result preview; those cells say so. Each state has 12 fields. Each field has a status, a source where one was found, and a quote where one exists. Each state has a date read.</p>
+    <p class="lead">We read public pages from state agencies and the bodies that hold their data. Where an agency page would not open, some cells rest on an unofficial copy of a rule or a search-result preview; those cells say so. Each state has 12 fields. Each field has a status, a source where one was found, and a quote where one exists. Each state has a date last updated.</p>
 
     <h2>The three marks</h2>
     <p>The marks, cost and turnaround describe only a file requested from the state or its appointed organization.</p>
@@ -1350,7 +1350,7 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
     <p><b>How we read.</b> An AI system (Claude, made by Anthropic) read each state's public pages and documents and recorded what they say, with the source where we found one and a quotation where one exists. A second, separate AI reading then reopened the source behind all but a few fields. Where the two disagreed, we kept the reading the source supports, and where the source could not settle it, the stricter mark. The second reading corrected many fields.</p>
     <p><b>What the author did.</b> The author set the questions, approved the fields and the scoring rules, obtained some agency documents that automated tools could not open, and ruled on the scoring questions put to him. The author did not check each field by hand.</p>
     <p><b>What we did and did not do.</b> For version 1.0 we contacted no state office, bought no data and signed no agreement. Since 26 December 2026 we have put most of the open questions listed on the state pages to the offices that publish a contact address. A fact that comes from an office reply is marked as such, with its date. Otherwise the site describes what public pages say. A program may offer more or less than its pages show.</p>
-    <p><b>Dates and version.</b> Pages were read 24 December 2026 to 30 December 2026. This is version 1.0. Each state page shows when it was last read.</p>
+    <p><b>Dates and version.</b> Pages were read 24 December 2026 to 30 December 2026. This is version 1.0. Each state page shows when it was last updated.</p>
     <p><b>Corrections.</b> If a fact is wrong or out of date, <a href="https://github.com/davidkurland/state-discharge-data/issues/new" target="_blank" rel="noopener noreferrer">send us the source ↗</a>. GitHub issues are public. We open and check each source before the site changes.</p>
     <p><b>Licence.</b> We license the text, marks and data on this site under Creative Commons Attribution-NonCommercial 4.0 (<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC 4.0</a>). You may copy and adapt them for non-commercial use if you credit the site as shown under How to cite. Passages quoted from state and federal documents remain their owners'. For commercial use, ask the author first.</p>
     <p><b>How to cite.</b> Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://statedata.davidkurlandmd.com/</p>
@@ -1899,7 +1899,7 @@ const statusTag = c => `<span class="status s-${c.status}"><span aria-hidden="tr
 function sources(s, c) {
   const title = c.title || (c.url ? 'Source page' : '');
   return `<details><summary>Source and quote</summary><div class="inside"><p><b>Source:</b> ${c.url ? ext(c.url, title) + ` <span class="muted">(${esc(host(c.url))})</span>` : esc(title || 'No source link')}</p>` +
-    `<p class="muted">State pages last read ${esc(day(s.read))} · ${c.two ? 'two readings' : 'one reading'}${c.asof ? c.asof === 'undated' ? ' · source undated' : ' · source date ' + esc(c.asof) : ''}</p>` +
+    `<p class="muted">Last updated ${esc(day(s.read))} · ${c.two ? 'two readings' : 'one reading'}${c.asof ? c.asof === 'undated' ? ' · source undated' : ' · source date ' + esc(c.asof) : ''}</p>` +
     (c.absence ? `<p><b>Reading note:</b> ${esc(c.quote)}</p>` : c.quote ? `<blockquote>“${esc(c.quote)}”</blockquote>` : '<p class="muted">No quote.</p>') + '</div></details>';
 }
 
@@ -1920,7 +1920,7 @@ function drawCompare() {
     h += line('Cost, one year', s => `<p${faint(s.cost)}>${esc(s.cost)}</p>`);
     h += line('Turnaround', s => `<p${faint(s.turnaround)}>${esc(s.turnaround)}</p>`);
     h += line('HCUP version (federal copy)', s => `<p>${esc(s.hcup)}</p>`);
-    h += line('State pages last read', s => `<p>${esc(day(s.read))}</p>`);
+    h += line('Last updated', s => `<p>${esc(day(s.read))}</p>`);
     for (const [, title, keys] of FIELD_GROUPS) {
       h += `<h2 class="band">${title}</h2>` + keys.map(key => line(cellOf(list[0], key).label, s => {
         const c = cellOf(s, key);
@@ -1979,7 +1979,7 @@ function drawState(s) {
   const route = cellOf(s, 'access_route');
   const tally = Object.keys(D.status).map(k => [k, s.cells.filter(c => c.status === k).length]).filter(x => x[1]);
   let h = `<div class="wrap"><div class="crumbs"><span><a href="#/states">← All states</a><span class="cur" aria-current="page">${esc(s.name)}</span></span><span class="pn"><a class="btn small ghost" href="#/state/${prev.code}" aria-label="Previous state: ${esc(prev.name)}">← ${prev.code}</a><a class="btn small ghost" href="#/state/${next.code}" aria-label="Next state: ${esc(next.name)}">${next.code} →</a></span></div>
-  <div class="shead"><div class="stamp" aria-hidden="true">${s.code}</div><div class="about"><h1>${esc(s.name)}</h1><p>${esc(s.program)}</p><p class="read">${esc(s.agency)} · date read ${esc(day(s.read))} · unofficial summary</p></div>
+  <div class="shead"><div class="stamp" aria-hidden="true">${s.code}</div><div class="about"><h1>${esc(s.name)}</h1><p>${esc(s.program)}</p><p class="read">${esc(s.agency)} · last updated ${esc(day(s.read))} · unofficial summary</p></div>
   <div class="hbtns">${addButton(s.code).replace('class="add"', 'class="add btn small"')}<button type="button" class="btn small ghost" data-print>Print</button></div></div>
   <div class="three">` + KEYS.map(k => {
     const v = s.marks[k].v;

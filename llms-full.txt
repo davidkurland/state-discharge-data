@@ -18,7 +18,7 @@ Cite as: Kurland DB. State hospital discharge data for researchers: what each st
 
 ## Alabama
 
-Hospital Discharge Data System. Alabama Department of Public Health (ADPH). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/al/
+Hospital Discharge Data System. Alabama Department of Public Health (ADPH). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/al/
 
 - Physician identifier: Partly, unconfirmed. Attending and other physician numbers are collected by rule; release to researchers is not confirmed.
 - Operating physician: Partly, unconfirmed. Physician IDs collected by rule; release to researchers not confirmed
@@ -149,7 +149,7 @@ Source: Ala. Admin. Code ch. 420-12-1, notice of intended action with marked cha
 
 ## Alaska
 
-Alaska Health Facilities Data Reporting Program (HFDR). Alaska Department of Health, Division of Public Health, Health Analytics and Vital Records Section (HAVRS); data clearinghouse: Hospital Industry Data Institute (HIDI). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ak/
+Alaska Health Facilities Data Reporting Program (HFDR). Alaska Department of Health, Division of Public Health, Health Analytics and Vital Records Section (HAVRS); data clearinghouse: Hospital Industry Data Institute (HIDI). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ak/
 
 - Physician identifier: No. The research file's field list has no physician field, though hospitals submit physician numbers.
 - Operating physician: No. Research file dictionary lists no physician field
@@ -282,7 +282,7 @@ Source: HFDR Program Guidelines V3.1, Appendix B-2 https://health.alaska.gov/med
 
 ## Arizona
 
-Arizona Hospital Discharge Data. Arizona Department of Health Services (ADHS). State pages last read 30 December 2026. Page: https://statedata.davidkurlandmd.com/states/az/
+Arizona Hospital Discharge Data. Arizona Department of Health Services (ADHS). Last updated 30 December 2026. Page: https://statedata.davidkurlandmd.com/states/az/
 
 - Physician identifier: Yes. Office reply: operating provider NPI can be released in the Limited Data Set
 - Operating physician: Yes. Office reply: operating provider NPI can be released in the Limited Data Set
@@ -407,7 +407,7 @@ Source: Hospital Discharge Data Public Use File Data Dictionary https://www.azdh
 
 ## Arkansas
 
-Hospital Discharge Data System (HDDS). Arkansas Department of Health (ADH). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ar/
+Hospital Discharge Data System (HDDS). Arkansas Department of Health (ADH). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ar/
 
 - Physician identifier: No. The request form lists no physician field, and state law bars releasing data that identifies a provider.
 - Operating physician: No. No physician field on request form
@@ -538,7 +538,7 @@ Source: ADH Data Request Form (REDCap), HDDS_Inpatient variable list https://adh
 
 ## California
 
-HCAI patient-level data: Patient Discharge Data (PDD), Emergency Department (ED), Ambulatory Surgery (AS); Research Data Request. California Department of Health Care Access and Information (HCAI). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ca/
+HCAI patient-level data: Patient Discharge Data (PDD), Emergency Department (ED), Ambulatory Surgery (AS); Research Data Request. California Department of Health Care Access and Information (HCAI). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ca/
 
 - Physician identifier: No. The 2025 inpatient, emergency and surgery file dictionaries list no physician field.
 - Operating physician: No. Only the bypass surgery registry
@@ -671,7 +671,7 @@ Source: PDD 2025 Nonpublic Data Dictionary https://hcai.ca.gov/wp-content/upload
 
 ## Colorado
 
-CHA Discharge Data Program (ODHIN); researcher route is CHA Custom Data Requests. Colorado Hospital Association (CHA). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/co/
+CHA Discharge Data Program (ODHIN); researcher route is CHA Custom Data Requests. Colorado Hospital Association (CHA). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/co/
 
 - Physician identifier: Unknown. A 2016 document limits physician identity to hospitals and agencies; no current rule is published.
 - Operating physician: Unknown. A 2016 document limits physician identity to hospitals and agencies; no current rule is published.
@@ -807,7 +807,7 @@ Source: CHA, 2015 Hospital Charges and Average Length of Stay, Appendix E https:
 
 ## Connecticut
 
-Hospital patient discharge and outpatient surgery data (Health Systems Planning). Department of Public Health, Health Systems Planning Data Unit (formerly Office of Health Strategy, sunset June 30, 2026). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ct/
+Hospital patient discharge and outpatient surgery data (Health Systems Planning). Department of Public Health, Health Systems Planning Data Unit (formerly Office of Health Strategy, sunset June 30, 2026). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ct/
 
 - Physician identifier: Partly, unconfirmed. The state database holds attending and operating physicians; release to researchers is not confirmed.
 - Operating physician: Partly, unconfirmed. Principal surgeon licence number held; release to researchers not confirmed
@@ -942,7 +942,7 @@ Source: OHS Data Compendium, third edition https://portal.ct.gov/ohs/-/media/ohs
 
 ## Delaware
 
-Hospital Discharge Data (Uniform Health Data Act, 16 Del. C. ch. 20). Delaware Health Statistics Center, Division of Public Health, DHSS (annual files collated by University of Delaware under contract). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/de/
+Hospital Discharge Data (Uniform Health Data Act, 16 Del. C. ch. 20). Delaware Health Statistics Center, Division of Public Health, DHSS (annual files collated by University of Delaware under contract). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/de/
 
 - Physician identifier: Unknown. Hospitals submit the UB-04 claim form; no document states which physician fields a researcher gets.
 - Operating physician: Unknown. Hospitals submit the UB-04 claim form; release of its operating field not stated
@@ -1076,7 +1076,7 @@ Source: HCUP SID data element RACE, Delaware note https://hcup-us.ahrq.gov/db/va
 
 ## District of Columbia
 
-No DC Health research release program found; DC files sold through HCUP (partner: District of Columbia Hospital Association). DC Health (SHPDA) collects; HCUP Central Distributor sells. State pages last read 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/dc/
+No DC Health research release program found; DC files sold through HCUP (partner: District of Columbia Hospital Association). DC Health (SHPDA) collects; HCUP Central Distributor sells. Last updated 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/dc/
 
 - Physician identifier: Unknown. Rule lists no physician field; no release layout published
 - Operating physician: Unknown. Rule lists no physician field; no release layout published
@@ -1201,7 +1201,7 @@ Source: HCUP SID Overview https://hcup-us.ahrq.gov/sidoverview.jsp
 
 ## Florida
 
-Florida hospital inpatient, ambulatory and emergency department patient data (Limited Data Set). Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency. State pages last read 28 December 2026. Page: https://statedata.davidkurlandmd.com/states/fl/
+Florida hospital inpatient, ambulatory and emergency department patient data (Limited Data Set). Agency for Health Care Administration (AHCA), Florida Center for Health Information and Transparency. Last updated 28 December 2026. Page: https://statedata.davidkurlandmd.com/states/fl/
 
 - Physician identifier: Yes. Operating licence number and NPI
 - Operating physician: Yes. Operating licence number and NPI
@@ -1332,7 +1332,7 @@ Source: Hospital Inpatient Data File, Limited Data Set File Layout https://fhfst
 
 ## Georgia
 
-Georgia Discharge Data System (GDDS), run by GHA for state-mandated reporting. Georgia Department of Public Health (DPH); Georgia Hospital Association (GHA). State pages last read 30 December 2026. Page: https://statedata.davidkurlandmd.com/states/ga/
+Georgia Discharge Data System (GDDS), run by GHA for state-mandated reporting. Georgia Department of Public Health (DPH); Georgia Hospital Association (GHA). Last updated 30 December 2026. Page: https://statedata.davidkurlandmd.com/states/ga/
 
 - Physician identifier: Partly, unconfirmed. Attending and other physician numbers are collected by law; release to researchers is not stated.
 - Operating physician: Partly, unconfirmed. Performing physician number collected by law; release not confirmed
@@ -1458,7 +1458,7 @@ Source: HCUP SID Overview https://hcup-us.ahrq.gov/sidoverview.jsp
 
 ## Hawaii
 
-Laulima Data Alliance hospital discharge data (voluntary, run by the hospital association). Laulima Data Alliance, a nonprofit subsidiary of the Healthcare Association of Hawaii (HAH). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/hi/
+Laulima Data Alliance hospital discharge data (voluntary, run by the hospital association). Laulima Data Alliance, a nonprofit subsidiary of the Healthcare Association of Hawaii (HAH). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/hi/
 
 - Physician identifier: Unknown. No layout published for the Laulima file
 - Operating physician: Unknown. No layout published for the Laulima file
@@ -1582,7 +1582,7 @@ Source: HCUP SID Overview https://hcup-us.ahrq.gov/sidoverview.jsp
 
 ## Idaho
 
-None found (no statewide hospital discharge data program located). None identified; Idaho Department of Health and Welfare was instructed in 2014 (HCR 49) to investigate creating a database. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/id/
+None found (no statewide hospital discharge data program located). None identified; Idaho Department of Health and Welfare was instructed in 2014 (HCR 49) to investigate creating a database. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/id/
 
 - Physician identifier: Unknown. No program or file layout found
 - Operating physician: Unknown. No program or file layout found
@@ -1696,7 +1696,7 @@ Source: No source link
 
 ## Illinois
 
-IDPH Hospital Discharge Data (inpatient and outpatient). Illinois Department of Public Health (IDPH), Division of Patient Safety and Quality; collection agent: Illinois Health and Hospital Association (COMPdata). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/il/
+IDPH Hospital Discharge Data (inpatient and outpatient). Illinois Department of Public Health (IDPH), Division of Patient Safety and Quality; collection agent: Illinois Health and Hospital Association (COMPdata). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/il/
 
 - Physician identifier: No. Physician numbers are collected but appear on none of the published release lists.
 - Operating physician: No. Not on published release lists
@@ -1826,7 +1826,7 @@ Source: IDPH Research Oriented DataSet Element List https://dph.illinois.gov/con
 
 ## Indiana
 
-Indiana Hospital Discharge Data (IC 16-21-6-6). Indiana Department of Health (IDOH), Office of Data and Analytics; hospitals submit through the Indiana Hospital Association. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/in/
+Indiana Hospital Discharge Data (IC 16-21-6-6). Indiana Department of Health (IDOH), Office of Data and Analytics; hospitals submit through the Indiana Hospital Association. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/in/
 
 - Physician identifier: Unknown. No layout found for the state or association file
 - Operating physician: Unknown. No layout found for the state or association file
@@ -1958,7 +1958,7 @@ Source: 2024 Indiana Hospital Discharge Data Files https://www.in.gov/health/oda
 
 ## Iowa
 
-IHA statewide inpatient and outpatient discharge databases. Iowa HHS; data held and sold by the Iowa Hospital Association (IHA). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ia/
+IHA statewide inpatient and outpatient discharge databases. Iowa HHS; data held and sold by the Iowa Hospital Association (IHA). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ia/
 
 - Physician identifier: Partly, unconfirmed. A 2015 layout lists operating, attending and referring NPIs; no current page confirms them.
 - Operating physician: Partly, unconfirmed. 2015 layout; paper shows NPI through June 2021; no current page
@@ -2092,7 +2092,7 @@ Source: IHA Inpatient File Layout https://www.ihaonline.org/wp-content/uploads/2
 
 ## Kansas
 
-KHA Inpatient/Outpatient Database (Limited Data Set). Kansas Hospital Association (KHA), with Hospital Industry Data Institute (HIDI). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ks/
+KHA Inpatient/Outpatient Database (Limited Data Set). Kansas Hospital Association (KHA), with Hospital Industry Data Institute (HIDI). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ks/
 
 - Physician identifier: Partly, limited. Attending physician is on the release list; the kind of identifier is not stated
 - Operating physician: No. Release list names an attending physician and no operating physician
@@ -2225,7 +2225,7 @@ Source: KHA Data Request Information Sheet (2026) https://www.kha-net.org/DataPr
 
 ## Kentucky
 
-Health Facility and Services Data (HFSD) public use data sets. Cabinet for Health and Family Services, Office of Data Analytics (ODA). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ky/
+Health Facility and Services Data (HFSD) public use data sets. Cabinet for Health and Family Services, Office of Data Analytics (ODA). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ky/
 
 - Physician identifier: Partly, unconfirmed (sources conflict). The 2026 file layouts list no physician field, but the 2023 use agreement says records carry one.
 - Operating physician: No. Public layouts list no physician field
@@ -2357,7 +2357,7 @@ Source: PUDFileLayout.xlsx, inpatient and outpatient public use layouts https://
 
 ## Louisiana
 
-Louisiana Hospital Inpatient Discharge Database (LAHIDD). Louisiana Department of Health (LDH). State pages last read 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/la/
+Louisiana Hospital Inpatient Discharge Database (LAHIDD). Louisiana Department of Health (LDH). Last updated 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/la/
 
 - Physician identifier: Partly, unconfirmed. The file lists a physician ID type but no ID field; state rules require special approval to release IDs.
 - Operating physician: Partly, unconfirmed. Physician ID type and provider numbers listed; no operating physician field named
@@ -2488,7 +2488,7 @@ Source: LAHIDD 2025 External Data Dictionary (last updated November 2024) https:
 
 ## Maine
 
-MHDO Hospital Encounter Data. Maine Health Data Organization (MHDO). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/me/
+MHDO Hospital Encounter Data. Maine Health Data Organization (MHDO). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/me/
 
 - Physician identifier: Yes. Operating NPI and name on request
 - Operating physician: Yes. Operating NPI and name on request
@@ -2619,7 +2619,7 @@ Source: 90-590 C.M.R. ch. 120, Release of Data to the Public (MHDO), Appendices 
 
 ## Maryland
 
-HSCRC hospital case mix data (inpatient and outpatient discharge data sets). Maryland Health Services Cost Review Commission (HSCRC). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/md/
+HSCRC hospital case mix data (inpatient and outpatient discharge data sets). Maryland Health Services Cost Review Commission (HSCRC). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/md/
 
 - Physician identifier: Yes. Operating and attending NPI
 - Operating physician: Yes. Operating and attending NPI
@@ -2752,7 +2752,7 @@ Source: Public Use Inpatient Data Dictionary, FY26 sheet https://hscrc.maryland.
 
 ## Massachusetts
 
-Massachusetts Case Mix (HIDD inpatient, OOD observation, ED). Center for Health Information and Analysis (CHIA). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ma/
+Massachusetts Case Mix (HIDD inpatient, OOD observation, ED). Center for Health Information and Analysis (CHIA). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ma/
 
 - Physician identifier: Yes. On approval: operating licence number, a limited data set addition
 - Operating physician: Yes. On approval: operating licence number, a limited data set addition
@@ -2885,7 +2885,7 @@ Source: FY 2025 HIDD User Guide https://www.chiamass.gov/wp-content/uploads/FY25
 
 ## Michigan
 
-Michigan Inpatient Database (MIDB). Michigan Health & Hospital Association Service Corporation (MHASC), database owner; MDHHS uses it with permission. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/mi/
+Michigan Inpatient Database (MIDB). Michigan Health & Hospital Association Service Corporation (MHASC), database owner; MDHHS uses it with permission. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/mi/
 
 - Physician identifier: Unknown. No layout found; HCUP evidence does not count
 - Operating physician: Unknown. No layout found; HCUP evidence does not count
@@ -3013,7 +3013,7 @@ Source: Vulnerability to extreme-heat-associated hospitalization in three counti
 
 ## Minnesota
 
-Minnesota Hospital Discharge Data (MNHDD). Minnesota Hospital Association (MHA), maintainer; Minnesota Department of Health (MDH) receives data from MHA. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/mn/
+Minnesota Hospital Discharge Data (MNHDD). Minnesota Hospital Association (MHA), maintainer; Minnesota Department of Health (MDH) receives data from MHA. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/mn/
 
 - Physician identifier: Unknown. No association layout found; HCUP evidence does not count
 - Operating physician: Unknown. No association layout found; HCUP evidence does not count
@@ -3145,7 +3145,7 @@ Source: HCUP SID: Availability of Data Elements by year, 2025 https://hcup-us.ah
 
 ## Mississippi
 
-Hospital Discharge Data System (HDDS), Mississippi Healthcare Data Registry System. Mississippi State Department of Health (MSDH). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ms/
+Hospital Discharge Data System (HDDS), Mississippi Healthcare Data Registry System. Mississippi State Department of Health (MSDH). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ms/
 
 - Physician identifier: Unknown. Field list sits in a manual not available online
 - Operating physician: Unknown. Field list sits in a manual not available online
@@ -3278,7 +3278,7 @@ Source: MSDH Data Encyclopedia, Mississippi Healthcare Data Registry System entr
 
 ## Missouri
 
-Patient Abstract System (PAS). Missouri Department of Health and Senior Services (DHSS). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/mo/
+Patient Abstract System (PAS). Missouri Department of Health and Senior Services (DHSS). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/mo/
 
 - Physician identifier: Partly, limited. NPI is never released; the state may create a study-only physician number, with no role stated.
 - Operating physician: Partly, limited. Study number allowed by rule; physician role not stated
@@ -3410,7 +3410,7 @@ Source: Patient Abstract System File Specifications https://health.mo.gov/PS10/E
 
 ## Montana
 
-Montana Hospital Discharge Data System (MHDDS). Montana DPHHS, Public Health and Safety Division; data supplied by the Montana Hospital Association. State pages last read 28 December 2026. Page: https://statedata.davidkurlandmd.com/states/mt/
+Montana Hospital Discharge Data System (MHDDS). Montana DPHHS, Public Health and Safety Division; data supplied by the Montana Hospital Association. Last updated 28 December 2026. Page: https://statedata.davidkurlandmd.com/states/mt/
 
 - Physician identifier: Partly, unconfirmed. Hospitals submit attending and operating NPIs; release to researchers is not confirmed.
 - Operating physician: Partly, unconfirmed. Hospitals submit operating NPI; release not confirmed
@@ -3539,7 +3539,7 @@ Source: Emergency Department Utilization, 2019-2020 (MHDDS report) https://dphhs
 
 ## Nebraska
 
-Hospital discharge data (collected by the Nebraska Hospital Association; DHHS receives a feed). Nebraska DHHS, Division of Public Health; Nebraska Hospital Association (NHA). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ne/
+Hospital discharge data (collected by the Nebraska Hospital Association; DHHS receives a feed). Nebraska DHHS, Division of Public Health; Nebraska Hospital Association (NHA). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ne/
 
 - Physician identifier: Unknown. No layout or paper shows a physician field
 - Operating physician: Unknown. No layout or paper shows a physician field
@@ -3667,7 +3667,7 @@ Source: Xu et al., Annals of Global Health 2018 (PMID 30835394) https://doi.org/
 
 ## Nevada
 
-Hospital Universal Billing (UB-04) database, limited data sets; Nevada Compare Care website. Nevada DHHS / Nevada Health Authority (formerly DHCFP program); data vendor Comagine Health since 2023 (previously UNLV CHIA). State pages last read 29 December 2026. Page: https://statedata.davidkurlandmd.com/states/nv/
+Hospital Universal Billing (UB-04) database, limited data sets; Nevada Compare Care website. Nevada DHHS / Nevada Health Authority (formerly DHCFP program); data vendor Comagine Health since 2023 (previously UNLV CHIA). Last updated 29 December 2026. Page: https://statedata.davidkurlandmd.com/states/nv/
 
 - Physician identifier: Partly, unconfirmed. Hospitals submit operating, attending and one other NPI; release to researchers is not confirmed.
 - Operating physician: Partly, unconfirmed. Operating NPI collected; release not confirmed
@@ -3796,7 +3796,7 @@ Source: UB04 Submission Data Dictionary for Hospitals, v01.0 (Comagine Health) h
 
 ## New Hampshire
 
-Uniform Healthcare Facility Discharge Data Set (UHFDDS). NH Department of Health and Human Services (Health Statistics & Informatics); collection contracted to NH Hospital Association and Connecticut Hospital Association. State pages last read 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/nh/
+Uniform Healthcare Facility Discharge Data Set (UHFDDS). NH Department of Health and Human Services (Health Statistics & Informatics); collection contracted to NH Hospital Association and Connecticut Hospital Association. Last updated 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/nh/
 
 - Physician identifier: Yes. On approval: limited use form lists operating provider NPI; each field needs a justification
 - Operating physician: Yes. On approval: limited use form lists operating provider NPI; each field needs a justification
@@ -3926,7 +3926,7 @@ Source: New Hampshire Healthcare Facilities Discharge Data Submission Manual, Ve
 
 ## New Jersey
 
-NJ Hospital Discharge Data Collection System (NJDDCS, UB data); research release through NJDOH confidential data or Rutgers iPHD. New Jersey Department of Health (Office of Health Care Quality Assessment); iPHD operated by Rutgers Center for State Health Policy. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/nj/
+NJ Hospital Discharge Data Collection System (NJDDCS, UB data); research release through NJDOH confidential data or Rutgers iPHD. New Jersey Department of Health (Office of Health Care Quality Assessment); iPHD operated by Rutgers Center for State Health Policy. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/nj/
 
 - Physician identifier: Partly, unconfirmed. A 2008-2016 state layout marks attending and operating numbers as restricted; release is not confirmed.
 - Operating physician: Partly, unconfirmed. Restricted operating NPI; release unconfirmed
@@ -4056,7 +4056,7 @@ Source: iPHD UB Hospital Discharge File variable list (2017 and forward) https:/
 
 ## New Mexico
 
-Hospital Inpatient Discharge Data (HIDD), Health Information System. New Mexico Department of Health, Health Systems Epidemiology Program. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/nm/
+Hospital Inpatient Discharge Data (HIDD), Health Information System. New Mexico Department of Health, Health Systems Epidemiology Program. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/nm/
 
 - Physician identifier: Partly, unconfirmed. The state file holds attending and operating NPIs; release to researchers is not stated.
 - Operating physician: Partly, unconfirmed. Operating NPI in state file; release not confirmed
@@ -4186,7 +4186,7 @@ Source: HIDD Data Element Definitions, Discharge Data File (NMDOH) https://www.n
 
 ## New York
 
-SPARCS (Statewide Planning and Research Cooperative System). New York State Department of Health. State pages last read 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/ny/
+SPARCS (Statewide Planning and Research Cooperative System). New York State Department of Health. Last updated 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/ny/
 
 - Physician identifier: Yes. Limited file has provider NPI typed as operating
 - Operating physician: Yes. Limited file has provider NPI typed as operating
@@ -4319,7 +4319,7 @@ Source: Hospital Inpatient Discharges (SPARCS De-Identified): 2024 https://healt
 
 ## North Carolina
 
-NC Hospital Discharge Data (research access through UNC Sheps Center). NC DHHS Division of Health Service Regulation (certifies statewide data processor); research requests handled by UNC Cecil G. Sheps Center. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/nc/
+NC Hospital Discharge Data (research access through UNC Sheps Center). NC DHHS Division of Health Service Regulation (certifies statewide data processor); research requests handled by UNC Cecil G. Sheps Center. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/nc/
 
 - Physician identifier: Partly, unconfirmed. Attending physician number is collected by law; the 2018 standard file omits it and extras are by inquiry.
 - Operating physician: Unknown. 2018 dictionaries list no operating physician field; release today not confirmed
@@ -4451,7 +4451,7 @@ Source: NC Inpatient Data Dictionary FY2018 https://www.shepscenter.unc.edu/wp-c
 
 ## North Dakota
 
-No state discharge database or researcher release program found. North Dakota Department of Health and Human Services (formerly Department of Health); no release program found. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/nd/
+No state discharge database or researcher release program found. North Dakota Department of Health and Human Services (formerly Department of Health); no release program found. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/nd/
 
 - Physician identifier: Unknown. No state file or layout found
 - Operating physician: Unknown. No state file or layout found
@@ -4567,7 +4567,7 @@ Source: No source link
 
 ## Ohio
 
-OHA Data Program (Statewide Inpatient and Outpatient Databases). Ohio Hospital Association (OHA), a private hospital association. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/oh/
+OHA Data Program (Statewide Inpatient and Outpatient Databases). Ohio Hospital Association (OHA), a private hospital association. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/oh/
 
 - Physician identifier: Unknown. No researcher file or public layout
 - Operating physician: Unknown. No researcher file or public layout
@@ -4692,7 +4692,7 @@ Source: OHA Overdose Data Sharing Program https://www.ohiohospitals.org/health-o
 
 ## Oklahoma
 
-Discharge Public Use Data Files (PUDF), Health Care Information. Oklahoma State Department of Health, Center for Health Statistics. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ok/
+Discharge Public Use Data Files (PUDF), Health Care Information. Oklahoma State Department of Health, Center for Health Statistics. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ok/
 
 - Physician identifier: No. The 2023 inpatient and hospital outpatient surgery file dictionaries list no physician field.
 - Operating physician: No. Public use dictionary lists none
@@ -4825,7 +4825,7 @@ Source: Data Dictionary PUDF Inpatient Hospitalizations (2023) https://oklahoma.
 
 ## Oregon
 
-Hospital and Emergency Department Discharge Data (Hospital Reporting Program). Oregon Health Authority, Office of Health Analytics (data vendor: Apprise Health Insights). State pages last read 28 December 2026. Page: https://statedata.davidkurlandmd.com/states/or/
+Hospital and Emergency Department Discharge Data (Hospital Reporting Program). Oregon Health Authority, Office of Health Analytics (data vendor: Apprise Health Insights). Last updated 28 December 2026. Page: https://statedata.davidkurlandmd.com/states/or/
 
 - Physician identifier: No. Office reply: no operating or attending physician identifier in the limited data set
 - Operating physician: No. Office reply: no operating or attending physician identifier in the limited data set
@@ -4952,7 +4952,7 @@ Source: Hospital Discharge Public Use Data Fact Sheet, record layouts p.3 https:
 
 ## Pennsylvania
 
-PHC4 data requests (standard and custom discharge data). Pennsylvania Health Care Cost Containment Council (PHC4). State pages last read 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/pa/
+PHC4 data requests (standard and custom discharge data). Pennsylvania Health Care Cost Containment Council (PHC4). Last updated 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/pa/
 
 - Physician identifier: Yes. Licence and NPI
 - Operating physician: Yes. Licence and NPI
@@ -5083,7 +5083,7 @@ Source: Inpatient Discharge Data & Supporting Documentation File Layouts, 1990-P
 
 ## Rhode Island
 
-Rhode Island Hospital Discharge Data Program. Rhode Island Department of Health (RIDOH), Center for Health Data & Analysis. State pages last read 28 December 2026. Page: https://statedata.davidkurlandmd.com/states/ri/
+Rhode Island Hospital Discharge Data Program. Rhode Island Department of Health (RIDOH), Center for Health Data & Analysis. Last updated 28 December 2026. Page: https://statedata.davidkurlandmd.com/states/ri/
 
 - Physician identifier: Yes. Surgeon licence number in public use file
 - Operating physician: Yes. Surgeon licence number in public use file
@@ -5215,7 +5215,7 @@ Source: Data Request and Release Assurances Form, Appendix 2: Variables in publi
 
 ## South Carolina
 
-Medical encounter data released under Data Oversight Council (DOC) protocol, S.C. Code 44-6-170. Revenue and Fiscal Affairs Office (RFA), Data Integration and Analysis Division. State pages last read 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/sc/
+Medical encounter data released under Data Oversight Council (DOC) protocol, S.C. Code 44-6-170. Revenue and Fiscal Affairs Office (RFA), Data Integration and Analysis Division. Last updated 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/sc/
 
 - Physician identifier: Yes. On approval: attending and other physician IDs, actual or encrypted, in the restricted file.
 - Operating physician: Partly, limited. NPI releasable for attending and other; operating slot not named
@@ -5345,7 +5345,7 @@ Source: SC DOC Release Protocol https://rfa.sc.gov/media/10871 (source date Febr
 
 ## South Dakota
 
-SDAHO Statewide Inpatient and Outpatient Databases (no public research data program found). South Dakota Association of Healthcare Organizations (SDAHO), intermediary for the South Dakota Department of Health. State pages last read 28 December 2026. Page: https://statedata.davidkurlandmd.com/states/sd/
+SDAHO Statewide Inpatient and Outpatient Databases (no public research data program found). South Dakota Association of Healthcare Organizations (SDAHO), intermediary for the South Dakota Department of Health. Last updated 28 December 2026. Page: https://statedata.davidkurlandmd.com/states/sd/
 
 - Physician identifier: Unknown. Rule lists none; association file unpublished
 - Operating physician: Unknown. Rule lists none; association file unpublished
@@ -5467,7 +5467,7 @@ Source: ARSD 44:66:02 https://sdlegislature.gov/api/Rules/44:66.html?all=true (s
 
 ## Tennessee
 
-Hospital Discharge Data System (HDDS). Tennessee Department of Health. State pages last read 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/tn/
+Hospital Discharge Data System (HDDS). Tennessee Department of Health. Last updated 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/tn/
 
 - Physician identifier: Partly, unconfirmed. Attending and other physician numbers are collected by rule; the purchased file may not carry them.
 - Operating physician: Partly, unconfirmed. Attending and other physician IDs collected by rule; release unconfirmed
@@ -5597,7 +5597,7 @@ Source: Rules of the Tennessee Department of Health, Chapter 1200-7-3, Hospital 
 
 ## Texas
 
-Texas Health Care Information Collection (THCIC) hospital discharge data. Texas Department of State Health Services (DSHS), Center for Health Statistics. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/tx/
+Texas Health Care Information Collection (THCIC) hospital discharge data. Texas Department of State Health Services (DSHS), Center for Health Statistics. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/tx/
 
 - Physician identifier: Yes. State physician ID, not NPI
 - Operating physician: Yes. State physician ID, not NPI
@@ -5728,7 +5728,7 @@ Source: Inpatient RDF User Manual, 2022 to Present https://www.dshs.texas.gov/si
 
 ## Utah
 
-Utah Healthcare Facility Database (HFD). Utah Department of Health and Human Services, Office of Health Care Statistics (staff to the Utah Health Data Committee). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ut/
+Utah Healthcare Facility Database (HFD). Utah Department of Health and Human Services, Office of Health Care Statistics (staff to the Utah Health Data Committee). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/ut/
 
 - Physician identifier: Partly, unconfirmed. The 2024 manual lists an operating provider ID but does not say which file releases it.
 - Operating physician: Partly, unconfirmed. Operating ID in 2024 manual; release tier not stated
@@ -5863,7 +5863,7 @@ Source: HFD Limited Use Data Sets User Manual, 2018 https://healthcarestats.utah
 
 ## Vermont
 
-Vermont Uniform Hospital Discharge Data Set (VUHDDS). Green Mountain Care Board (GMCB). State pages last read 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/vt/
+Vermont Uniform Hospital Discharge Data Set (VUHDDS). Green Mountain Care Board (GMCB). Last updated 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/vt/
 
 - Physician identifier: Partly, unconfirmed (sources conflict). A 2022 list shows hospital-specific codes for performing physicians; a 2026 page says there are none.
 - Operating physician: Partly, unconfirmed. 2022 list shows physician codes; 2026 page says none
@@ -5997,7 +5997,7 @@ Source: 2021 Vermont Hospitals Report, Appendix L https://healthvermont.gov/site
 
 ## Virginia
 
-Virginia Patient Level Data System; Hospital Discharge Data (Patient-Level Data, PUF1). Virginia Health Information (VHI), the nonprofit appointed under Code of Virginia Title 32.1, Chapter 7.2. State pages last read 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/va/
+Virginia Patient Level Data System; Hospital Discharge Data (Patient-Level Data, PUF1). Virginia Health Information (VHI), the nonprofit appointed under Code of Virginia Title 32.1, Chapter 7.2. Last updated 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/va/
 
 - Physician identifier: Yes. Operating NPI in file; identifying providers barred
 - Operating physician: Yes. Operating NPI in file; identifying providers barred
@@ -6129,7 +6129,7 @@ Source: Hospital Discharge Data Directory, data dictionary https://vhi.org/wp-co
 
 ## Washington
 
-Comprehensive Hospital Abstract Reporting System (CHARS). Washington State Department of Health (DOH), Center for Health Statistics. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/wa/
+Comprehensive Hospital Abstract Reporting System (CHARS). Washington State Department of Health (DOH), Center for Health Statistics. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/wa/
 
 - Physician identifier: Yes. Operating NPI, limited file
 - Operating physician: Yes. Operating NPI, limited file
@@ -6262,7 +6262,7 @@ Source: Levels of CHARS Files, DOH 422-321 https://doh.wa.gov/sites/default/file
 
 ## West Virginia
 
-Hospital Inpatient Data System (Uniform Billing data). West Virginia Health Care Authority. State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/wv/
+Hospital Inpatient Data System (Uniform Billing data). West Virginia Health Care Authority. Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/wv/
 
 - Physician identifier: Unknown. A 2018 request form, the one document found, lists no physician field; release today is not confirmed.
 - Operating physician: Unknown. A 2018 request form lists no operating physician; release today not confirmed
@@ -6391,7 +6391,7 @@ Source: Request for Hospital Inpatient Uniform Billing Data https://hca.wv.gov/d
 
 ## Wisconsin
 
-WHAIC quarterly discharge data sets (WIpop). Wisconsin Hospital Association Information Center (WHAIC), collecting under Wis. Stat. ch. 153. State pages last read 29 December 2026. Page: https://statedata.davidkurlandmd.com/states/wi/
+WHAIC quarterly discharge data sets (WIpop). Wisconsin Hospital Association Information Center (WHAIC), collecting under Wis. Stat. ch. 153. Last updated 29 December 2026. Page: https://statedata.davidkurlandmd.com/states/wi/
 
 - Physician identifier: Yes. Files sold at a separate price carry NPIs for the attending and two procedure physicians; the office says it has the attending or operating physician.
 - Operating physician: Yes. Office reply: enhanced file has the attending or operating physician; no field is labeled operating
@@ -6522,7 +6522,7 @@ Source: Data Set Documentation, Relational Layout https://whainfocenter.com/getm
 
 ## Wyoming
 
-Wyoming Hospital Association Discharge Dataset (hospital reporting voluntary per WDH); no state-run request program found. Wyoming Hospital Association (holder); Wyoming Department of Health (user of the data). State pages last read 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/wy/
+Wyoming Hospital Association Discharge Dataset (hospital reporting voluntary per WDH); no state-run request program found. Wyoming Hospital Association (holder); Wyoming Department of Health (user of the data). Last updated 24 December 2026. Page: https://statedata.davidkurlandmd.com/states/wy/
 
 - Physician identifier: Unknown. No layout published
 - Operating physician: Unknown. No layout published
