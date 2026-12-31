@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://gc.zgo.at; connect-src https://davidkurland.goatcounter.com/count; img-src data:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://gc.zgo.at; connect-src https://davidkurland.goatcounter.com/count; img-src 'self' data:">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='6' height='6' fill='%2322509a'/%3E%3Crect x='9' y='1' width='6' height='6' fill='%233f86c4'/%3E%3Crect x='1' y='9' width='6' height='6' fill='%23bf560f'/%3E%3Crect x='9.5' y='9.5' width='5' height='5' fill='none' stroke='%23666' stroke-dasharray='2 1'/%3E%3C/svg%3E">
 <meta name="google-site-verification" content="XD9We3vVPHHwya2PtQBCAqVONtBCaPnetZ2N4NebGRM">
@@ -20,7 +20,7 @@
 <meta name="twitter:description" content="We read the public pages for all 50 states and DC and show what a researcher can request from each state&#x27;s hospital discharge data, with the source where we found one.">
 <link rel="alternate" type="application/json" href="states.json">
 <link rel="alternate" type="text/markdown" href="llms.txt">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://data.davidkurlandmd.com/#website", "name": "State discharge data scorecard", "url": "https://data.davidkurlandmd.com/", "description": "We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.", "inLanguage": "en"}, {"@type": "Dataset", "@id": "https://data.davidkurlandmd.com/#dataset", "name": "State hospital discharge data for researchers: what each state's public pages say", "description": "We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.", "url": "https://data.davidkurlandmd.com/", "creator": {"@type": "Person", "name": "David B. Kurland", "url": "https://davidkurlandmd.com/", "affiliation": {"@type": "Organization", "name": "Department of Neurosurgery, Warren Alpert Medical School of Brown University"}}, "dateModified": "2026-12-29", "version": "1.0", "license": "https://creativecommons.org/licenses/by-nc/4.0/", "isAccessibleForFree": true, "inLanguage": "en", "keywords": ["hospital discharge data", "physician identifier", "patient linkage", "academic access", "HCUP", "all 50 states and DC"], "distribution": [{"@type": "DataDownload", "name": "summary.csv", "contentUrl": "https://data.davidkurlandmd.com/summary.csv", "encodingFormat": "text/csv"}, {"@type": "DataDownload", "name": "states.json", "contentUrl": "https://data.davidkurlandmd.com/states.json", "encodingFormat": "application/json"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://data.davidkurlandmd.com/#website", "name": "State discharge data scorecard", "url": "https://data.davidkurlandmd.com/", "description": "We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.", "inLanguage": "en"}, {"@type": "Dataset", "@id": "https://data.davidkurlandmd.com/#dataset", "name": "State hospital discharge data for researchers: what each state's public pages say", "description": "We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.", "url": "https://data.davidkurlandmd.com/", "creator": {"@type": "Person", "name": "David B. Kurland", "url": "https://davidkurlandmd.com/", "affiliation": {"@type": "Organization", "name": "Department of Neurosurgery, Warren Alpert Medical School of Brown University"}}, "dateModified": "2026-12-30", "version": "1.0", "license": "https://creativecommons.org/licenses/by-nc/4.0/", "isAccessibleForFree": true, "inLanguage": "en", "keywords": ["hospital discharge data", "physician identifier", "patient linkage", "academic access", "HCUP", "all 50 states and DC"], "distribution": [{"@type": "DataDownload", "name": "summary.csv", "contentUrl": "https://data.davidkurlandmd.com/summary.csv", "encodingFormat": "text/csv"}, {"@type": "DataDownload", "name": "states.json", "contentUrl": "https://data.davidkurlandmd.com/states.json", "encodingFormat": "application/json"}]}]}</script>
 <script>
 (function(){var t=null;try{t=localStorage.getItem('sds-theme')}catch(e){}
 if(t!=='dark'&&t!=='light')t='light';
@@ -583,7 +583,7 @@ blockquote{margin:10px 0 2px;padding:0 0 0 16px;border-left:3px solid var(--ink)
   .bar{flex-wrap:wrap;gap:8px;padding-top:10px;padding-bottom:8px;min-height:0}
   .brand{font-size:var(--t2)}
   .tools{margin-left:auto}
-  .top nav{order:3;width:100%;margin:0;justify-content:space-between;gap:0}
+  .top nav{order:3;width:100%;margin:0;justify-content:space-between;gap:0;flex-wrap:wrap}
   .top nav a{padding:6px 6px;font-size:var(--t1)}
   .count{margin-left:3px;min-width:16px;line-height:16px;font-size:10px}
   .crow.names a{font-size:var(--t3);overflow-wrap:normal}
@@ -966,6 +966,17 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
 .linkbtn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media print{.herocite button{display:none}}
 
+
+.exstrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.exs{display:grid;grid-template-rows:auto 1fr auto;gap:10px;padding:12px 12px 14px;background:var(--surface);border:1px solid var(--line-strong);border-radius:14px;color:var(--ink);text-decoration:none;transition:transform var(--t-fast,.15s) var(--ease,ease),box-shadow var(--t-fast,.15s) var(--ease,ease)}
+.exs:hover,.exs:focus-visible{transform:translateY(-2px);box-shadow:var(--shadow)}
+.exs-img{display:block;height:200px;overflow:hidden;border-radius:8px;border:1px solid var(--line);background:#fff}
+.exs-img img{display:block;width:100%;height:auto}
+.exs b{font-size:var(--t3);line-height:1.3}
+.exs i{font-style:normal;color:var(--accent)}
+@media (max-width:860px){.exstrip{grid-template-columns:minmax(0,1fr)}.exs-img{height:220px}}
+@media (prefers-reduced-motion:reduce){.exs{transition:none}.exs:hover,.exs:focus-visible{transform:none}}
+
 @media print{@page{@bottom-left{content:"State discharge data scorecard. Unofficial. Read 24 December 2026 to 29 December 2026.";font:8pt sans-serif}@bottom-right{content:counter(page) " / " counter(pages);font:8pt sans-serif}}}
 </style>
 </head>
@@ -991,6 +1002,7 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
       <a href="#/states" data-nav="states">All 51</a>
       <a href="#/compare" data-nav="compare">Compare<span class="count" id="nav-count" hidden></span></a>
       <a href="#/method" data-nav="method">Method</a>
+      <a href="examples/">Examples</a>
     </nav>
     <div class="tools">
       <button type="button" class="searchbtn" id="open-search" aria-haspopup="dialog">
@@ -1158,9 +1170,19 @@ a.unit:focus-visible,.tile:focus-visible{outline:3px solid var(--ink);outline-of
     </div>
   </section>
 
-  <section class="part wrap" id="start" aria-labelledby="h-start">
+  <section class="part wrap" id="examples" aria-labelledby="h-examples">
     <div class="sec-head">
       <p class="num">04</p>
+      <h2 id="h-examples">What the data can show</h2>
+      <p>Worked examples from files that states release to the public, each with its figure and its code.</p>
+    </div>
+    <div class="exstrip"><a class="exs" href="examples/weight-loss-surgery/"><span class="exs-img"><img src="examples/weight-loss-surgery/thumb.png" alt="" loading="lazy"></span><b>Weight-loss surgery fell in Florida, New York and Washington</b><i aria-hidden="true">&rarr;</i></a><a class="exs" href="examples/cesarean-by-hospital/"><span class="exs-img"><img src="examples/cesarean-by-hospital/thumb.png" alt="" loading="lazy"></span><b>One state, one year: cesarean share runs from 6% to 51% at busy hospitals</b><i aria-hidden="true">&rarr;</i></a><a class="exs" href="examples/weekday-of-operations/"><span class="exs-img"><img src="examples/weekday-of-operations/thumb.png" alt="" loading="lazy"></span><b>Planned surgery keeps to weekdays, and knee replacement to Monday and Tuesday. Emergencies come any day.</b><i aria-hidden="true">&rarr;</i></a></div>
+    <p class="quiet"><a href="examples/">See all seven worked examples</a></p>
+  </section>
+
+  <section class="part wrap" id="start" aria-labelledby="h-start">
+    <div class="sec-head">
+      <p class="num">05</p>
       <h2 id="h-start">Where to start</h2>
       <p>Pick the page that fits your question.</p>
     </div>

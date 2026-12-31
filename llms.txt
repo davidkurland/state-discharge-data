@@ -2,7 +2,7 @@
 
 > We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.
 
-Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 29 December 2026. Version 1.0, built 2026-12-29.
+Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 29 December 2026. Version 1.0, built 2026-12-30.
 
 The marks describe only a file requested from the state or its appointed organization, never the HCUP copy.
 
@@ -23,6 +23,17 @@ Cite as: Kurland DB. State hospital discharge data for researchers: what each st
 - Licence: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Non-commercial reuse with credit; quoted agency passages remain their owners'.
 - [Errors](https://data.davidkurlandmd.com/errors/): 5 errors we see in published work, with sources
 - [Interactive site](https://data.davidkurlandmd.com/): map, study finder and comparison (needs JavaScript)
+
+## Worked examples
+
+- [All worked examples](https://data.davidkurlandmd.com/examples/): Seven short reports, each made from free state hospital data.
+- [Weight-loss surgery fell in Florida, New York and Washington](https://data.davidkurlandmd.com/examples/weight-loss-surgery/): Florida did 47% fewer weight-loss operations in 2025 than in 2023, and same-day surgery did not make up the difference.
+- [Medicare changed its knee rule. Private patients moved the same quarter.](https://data.davidkurlandmd.com/examples/knee-rule-2018/): Outpatient knee replacement went from 3.3% to 11.6% of private cases in Texas in the quarter a Medicare rule changed.
+- [With private insurance, planned surgery piles up at year end. With Medicare, it does not.](https://data.davidkurlandmd.com/examples/deductible-season/): In Texas, ten planned operations ran 36.6% higher in October to December than in January to March with private insurance, and 4.4% higher with Medicare.
+- [One state, one year: cesarean share runs from 6% to 51% at busy hospitals](https://data.davidkurlandmd.com/examples/cesarean-by-hospital/): Among busy New York hospitals in 2024, the share of deliveries by cesarean ran from 5.9% to 51.2%.
+- [Hospital list prices stand at 2.8 times their 2009 level. Consumer prices stand at 1.5 times.](https://data.davidkurlandmd.com/examples/list-price-vs-cost/): The list price of the same mix of New York hospital stays reached 2.82 times its 2009 level in 2024.
+- [Planned surgery keeps to weekdays, and knee replacement to Monday and Tuesday. Emergencies come any day.](https://data.davidkurlandmd.com/examples/weekday-of-operations/): Texas hospitals did 6.4 planned knee replacements on a Monday for each one on a Friday.
+- [Appendectomy without insurance: 1 in 4 in Texas, 1 in 24 in New York](https://data.davidkurlandmd.com/examples/uninsured-appendectomy/): In 2019 the uninsured share of inpatient appendectomies was 24.2% in Texas, 5.0% in Washington and 4.2% in New York.
 
 ## Data
 
