@@ -2,7 +2,7 @@
 
 > We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.
 
-Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 30 December 2026. Version 1.0, built 2026-12-31.
+Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 31 December 2026. Version 1.0, built 2027-01-01.
 
 The marks describe only a file requested from the state or its appointed organization, never the HCUP copy.
 
@@ -3796,17 +3796,16 @@ Source: UB04 Submission Data Dictionary for Hospitals, v01.0 (Comagine Health) h
 
 ## New Hampshire
 
-Uniform Healthcare Facility Discharge Data Set (UHFDDS). NH Department of Health and Human Services (Health Statistics & Informatics); collection contracted to NH Hospital Association and Connecticut Hospital Association. Last updated 25 December 2026. Page: https://statedata.davidkurlandmd.com/states/nh/
+Uniform Healthcare Facility Discharge Data Set (UHFDDS). NH Department of Health and Human Services (Health Statistics & Informatics); collection contracted to NH Hospital Association and Connecticut Hospital Association. Last updated 31 December 2026. Page: https://statedata.davidkurlandmd.com/states/nh/
 
 - Physician identifier: Yes. On approval: limited use form lists operating provider NPI; each field needs a justification
 - Operating physician: Yes. On approval: limited use form lists operating provider NPI; each field needs a justification
-- Patient linkage: Partly, limited. Encrypted medical record number; no cross-hospital key named
+- Patient linkage: Partly, limited. Public form: hospital-assigned encrypted record number; office reply: no key across hospitals at this time
 - Dates between stays: On approval. Admission and discharge dates can be requested with a justification.
 - Academic access: Yes. State posts limited use application; data released for independent study
 - Cost, one year: Not obtained
 - Turnaround: About 6 weeks review, then 12 weeks
 - HCUP version (federal copy): Not sold through the HCUP Central Distributor.
-- Ask the office (patient linkage): Does the limited use data set carry an encrypted patient key that links visits across hospitals and years? Office: New Hampshire Department of Health and Human Services, Health Statistics and Informatics. Contact: 603-271-4988; HealthStatisticsMailFile@dhhs.nh.gov. Page: https://www.dhhs.nh.gov/programs-services/population-health/health-statistics-informatics/hospital-discharge-data
 
 ### New Hampshire: Access route
 
@@ -3872,11 +3871,9 @@ Source: UHFDDS Limited Use Dataset application for health-related research, New 
 
 Status: Read on source
 
-Partly. A researcher can request an encrypted patient medical record number. The form names no key that follows a patient across hospitals. The form offers "Encrypted Patient MRN" as a special additional field and calls it neither a direct nor an indirect identifier. A medical record number is assigned by each hospital. Each record also has DISCHARGE_KEY, a unique encounter identifier. Birth date, ZIP code and admission and discharge dates can be requested with a justification.
+Partly. A researcher can request an encrypted patient medical record number, which a hospital assigns. The department told us by email on 31 December 2026 that it has, at this time, no encrypted patient key that links one patient across hospitals and years. It said a cross-hospital key may be added in the next few years, and could not say whether or when it would be allowed in the limited use data sets. The office said a key of this kind would be listed as a variable on its limited use application. Before the reply, public pages showed: Partly. A researcher can request an encrypted patient medical record number. The form names no key that follows a patient across hospitals. The form offers "Encrypted Patient MRN" as a special additional field and calls it neither a direct nor an indirect identifier. A medical record number is assigned by each hospital. Each record also has DISCHARGE_KEY, a unique encounter identifier. Birth date, ZIP code and admission and discharge dates can be requested with a justification. (source: https://www.dhhs.nh.gov/programs-services/population-health/health-statistics-informatics/hospital-discharge-data)
 
-Source: UHFDDS Limited Use Dataset application for health-related research, New Hampshire DHHS (Word form linked from the hospital discharge data page) https://www.dhhs.nh.gov/programs-services/population-health/health-statistics-informatics/hospital-discharge-data (source undated)
-
-> "Special additional requested data element which is not a direct or indirect identifier: Encrypted Patient MRN"
+Source: Office reply by email, 31 December 2026 (source date 2026-12-31)
 
 ### New Hampshire: Hospital identifier
 

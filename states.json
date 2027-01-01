@@ -2,7 +2,7 @@
  "name": "State discharge data scorecard",
  "url": "https://statedata.davidkurlandmd.com/",
  "version": "1.0",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "caution": "Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay.",
  "citation": "Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://statedata.davidkurlandmd.com/",
  "mark_definitions": {
@@ -5854,7 +5854,7 @@
    "program": "Uniform Healthcare Facility Discharge Data Set (UHFDDS)",
    "agency": "NH Department of Health and Human Services (Health Statistics & Informatics); collection contracted to NH Hospital Association and Connecticut Hospital Association",
    "url": "https://statedata.davidkurlandmd.com/states/nh/",
-   "state_pages_last_read": "2026-12-25",
+   "state_pages_last_read": "2026-12-31",
    "marks": {
     "physician": {
      "label": "Physician identifier",
@@ -5867,7 +5867,7 @@
      "label": "Patient linkage",
      "mark": "Partly",
      "partly_kind": "limited",
-     "reason": "Encrypted medical record number; no cross-hospital key named",
+     "reason": "Public form: hospital-assigned encrypted record number; office reply: no key across hospitals at this time",
      "sources_conflict": false
     },
     "academic": {
@@ -5890,14 +5890,7 @@
    "cost_one_year": "Not obtained",
    "turnaround": "About 6 weeks review, then 12 weeks",
    "hcup_version": "Not sold through the HCUP Central Distributor.",
-   "questions_for_the_office": {
-    "linkage": {
-     "question": "Does the limited use data set carry an encrypted patient key that links visits across hospitals and years?",
-     "office": "New Hampshire Department of Health and Human Services, Health Statistics and Informatics",
-     "contact": "603-271-4988; HealthStatisticsMailFile@dhhs.nh.gov",
-     "url": "https://www.dhhs.nh.gov/programs-services/population-health/health-statistics-informatics/hospital-discharge-data"
-    }
-   },
+   "questions_for_the_office": {},
    "fields": {
     "access_route": {
      "label": "Access route",
@@ -6009,13 +6002,13 @@
     },
     "patient_linkage": {
      "label": "Patient linkage",
-     "value": "Partly. A researcher can request an encrypted patient medical record number. The form names no key that follows a patient across hospitals.",
-     "detail": "The form offers \"Encrypted Patient MRN\" as a special additional field and calls it neither a direct nor an indirect identifier. A medical record number is assigned by each hospital. Each record also has DISCHARGE_KEY, a unique encounter identifier. Birth date, ZIP code and admission and discharge dates can be requested with a justification.",
+     "value": "Partly. A researcher can request an encrypted patient medical record number, which a hospital assigns. The department told us by email on 31 December 2026 that it has, at this time, no encrypted patient key that links one patient across hospitals and years. It said a cross-hospital key may be added in the next few years, and could not say whether or when it would be allowed in the limited use data sets.",
+     "detail": "The office said a key of this kind would be listed as a variable on its limited use application. Before the reply, public pages showed: Partly. A researcher can request an encrypted patient medical record number. The form names no key that follows a patient across hospitals. The form offers \"Encrypted Patient MRN\" as a special additional field and calls it neither a direct nor an indirect identifier. A medical record number is assigned by each hospital. Each record also has DISCHARGE_KEY, a unique encounter identifier. Birth date, ZIP code and admission and discharge dates can be requested with a justification. (source: https://www.dhhs.nh.gov/programs-services/population-health/health-statistics-informatics/hospital-discharge-data)",
      "status": "Read on source",
-     "source_url": "https://www.dhhs.nh.gov/programs-services/population-health/health-statistics-informatics/hospital-discharge-data",
-     "source_title": "UHFDDS Limited Use Dataset application for health-related research, New Hampshire DHHS (Word form linked from the hospital discharge data page)",
-     "source_date": "undated",
-     "quote": "Special additional requested data element which is not a direct or indirect identifier: Encrypted Patient MRN",
+     "source_url": null,
+     "source_title": "Office reply by email, 31 December 2026",
+     "source_date": "2026-12-31",
+     "quote": null,
      "reading_note": null,
      "readings": 2
     },
