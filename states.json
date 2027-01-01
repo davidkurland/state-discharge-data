@@ -1,10 +1,10 @@
 {
  "name": "State discharge data scorecard",
  "url": "https://statedata.davidkurlandmd.com/",
- "version": "1.0",
+ "version": "1.1",
  "built": "2027-01-01",
  "caution": "Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay.",
- "citation": "Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://statedata.davidkurlandmd.com/",
+ "citation": "Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.1, January 2027. https://statedata.davidkurlandmd.com/",
  "mark_definitions": {
   "Physician identifier": "Yes: an official document about the researcher file shows a field that identifies an individual physician, in any role, and a researcher can get it, with or without an extra approval. Partly: hospitals report the field and release is not confirmed, a document says the field is withheld or rarely given, sources conflict, or the kind of identifier is not stated. No: an official document about the researcher file shows the field absent. Terms that bar naming physicians do not lower this mark. We show the operating physician as a separate fact.",
   "Patient linkage": "Yes: a key can link one patient's visits across hospitals, with or without an extra approval. Partly: the key works inside one hospital or a short window, or release is not confirmed. A record number that each hospital assigns, as the only patient key, is Partly. No: an official document about the researcher file shows no key. The mark rates whether one patient can be followed across hospitals over time. A state marked Partly may still serve a short-window readmission study: Virginia's page says how. Each state page also shows, as a separate fact, what the file gives for the dates between stays.",

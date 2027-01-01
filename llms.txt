@@ -2,7 +2,7 @@
 
 > We read the public pages for all 50 states and DC and show what a researcher can request from each state's hospital discharge data, with the source where we found one.
 
-Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 31 December 2026. Version 1.0, built 2027-01-01.
+Unofficial. Unknown does not mean no. Prices can be old. Confirm each fact with the agency before you plan a study or pay. No state agency or HCUP reviewed or endorsed this site. Pages were read 24 December 2026 to 31 December 2026. Version 1.1, built 2027-01-01.
 
 The marks describe only a file requested from the state or its appointed organization, never the HCUP copy.
 
@@ -14,7 +14,7 @@ The marks describe only a file requested from the state or its appointed organiz
 
 8 of 51 show all three marks as Yes: Maine, Maryland, Massachusetts, New York, Pennsylvania, South Carolina, Texas, Washington.
 
-Cite as: Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.0, December 2026. https://statedata.davidkurlandmd.com/
+Cite as: Kurland DB. State hospital discharge data for researchers: what each state's public pages say. Version 1.1, January 2027. https://statedata.davidkurlandmd.com/
 
 ## Site
 
